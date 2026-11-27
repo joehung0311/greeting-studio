@@ -145,7 +145,6 @@ BH.COLORS = [
 BH.LANGS = [
   { id: 'zh', label: '華語（繁體中文）', short: '繁體中文' },
   { id: 'taigi', label: '台語', short: '台語' },
-  { id: 'kinmen', label: '金門話', short: '金門話' },
   { id: 'en', label: '英文', short: '英文' },
   { id: 'ja', label: '日文', short: '日文' },
   { id: 'ko', label: '韓文', short: '韓文' },

@@ -19,6 +19,11 @@
     };
   }
   BH.state = Object.assign(freshState(), BH.Store.loadState() || {});
+  /* V1.1.1：金門話暫停開放（還沒有足夠的祝福語語料），之前選金門話的改回繁體中文 */
+  const LANG_OK = id => BH.LANGS.some(l => l.id === id);
+  if (!LANG_OK(BH.state.lang)) { BH.state.lang = 'zh'; BH.state.textMode = 'pick'; BH.state.text = ''; BH.state.series = []; BH.state.seriesSig = ''; }
+  if (BH.state.pendingLang && !LANG_OK(BH.state.pendingLang)) BH.state.pendingLang = null;
+  if (BH.state.editor && BH.state.editor.lang && !LANG_OK(BH.state.editor.lang) && BH.state.editor.lang !== 'none') BH.state.editor.lang = 'zh';
   const S = () => BH.state;
 
   function persist() { S().updatedAt = Date.now(); BH.Store.saveState(S()); }
