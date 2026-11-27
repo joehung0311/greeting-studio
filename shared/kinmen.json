@@ -1,0 +1,2543 @@
+{
+ "schema": "baihua-lang-corpus/1.0",
+ "lang": "kinmen",
+ "name": "金門話",
+ "updated": "2026-11-27",
+ "about": "白話實驗室共用金門話語料：全部取自教育部《臺灣台語常用詞辭典》詞彙方言差調查的「金門」點。是單詞，不是整句；臺羅為金門腔。",
+ "checkLevels": {
+  "headword": "辭典詞目",
+  "example": "辭典例句",
+  "words": "逐詞查核",
+  "manual": "人工確認",
+  "dialect": "教育部詞彙方言差（金門點）",
+  "pending": "待覆核"
+ },
+ "stickerMeta": {
+  "version": "1.0.0",
+  "updated": "2026-11-26",
+  "about": "金門話詞庫：全部取自教育部《臺灣台語常用詞辭典》「詞彙方言差」調查資料中「金門」點的說法。這是調查詞彙（單詞），不是整句；臺羅為金門腔讀音。",
+  "reference": {
+   "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+   "url": "https://sutian.moe.edu.tw/",
+   "checkedWith": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）"
+  },
+  "categories": [
+   {
+    "id": "k1",
+    "name": "問候禮貌",
+    "emoji": "🙏"
+   },
+   {
+    "id": "k2",
+    "name": "回應語氣",
+    "emoji": "💬"
+   },
+   {
+    "id": "k3",
+    "name": "情緒反應",
+    "emoji": "😤"
+   },
+   {
+    "id": "k4",
+    "name": "吃喝日常",
+    "emoji": "🍚"
+   },
+   {
+    "id": "k5",
+    "name": "生活動作",
+    "emoji": "🛁"
+   },
+   {
+    "id": "k6",
+    "name": "時間地點",
+    "emoji": "🕒"
+   },
+   {
+    "id": "k7",
+    "name": "家人稱呼",
+    "emoji": "👨‍👩‍👧"
+   },
+   {
+    "id": "k8",
+    "name": "冷熱感覺",
+    "emoji": "🌡️"
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "km001",
+   "lang": "kinmen",
+   "text": "勞力",
+   "zh": "謝謝",
+   "tl": "lóo-la̍t",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0556"
+   },
+   "sticker": {
+    "cat": "k1",
+    "taipei": [
+     "多謝",
+     "勞力"
+    ],
+    "differs": false,
+    "code": "[方1]0556"
+   },
+   "greeting": {
+    "themes": [
+     "thanks"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "km002",
+   "lang": "kinmen",
+   "text": "多謝",
+   "zh": "謝謝",
+   "tl": "to-siā",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0556"
+   },
+   "sticker": {
+    "cat": "k1",
+    "taipei": [
+     "多謝",
+     "勞力"
+    ],
+    "differs": false,
+    "code": "[方1]0556"
+   },
+   "greeting": {
+    "themes": [
+     "thanks",
+     "mother",
+     "father"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "km003",
+   "lang": "kinmen",
+   "text": "歹勢",
+   "zh": "不好意思",
+   "tl": "phái-sè",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0557"
+   },
+   "sticker": {
+    "cat": "k1",
+    "taipei": [
+     "歹勢"
+    ],
+    "differs": false,
+    "code": "[方1]0557"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km004",
+   "lang": "kinmen",
+   "text": "無愛",
+   "zh": "不要",
+   "tl": "bô ài",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0869"
+   },
+   "sticker": {
+    "cat": "k2",
+    "taipei": [
+     "莫"
+    ],
+    "differs": true,
+    "code": "[方1]0869"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km005",
+   "lang": "kinmen",
+   "text": "袂",
+   "zh": "不會",
+   "tl": "buē",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0818"
+   },
+   "sticker": {
+    "cat": "k2",
+    "taipei": [
+     "袂",
+     "袂曉"
+    ],
+    "differs": false,
+    "code": "[方1]0818"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km006",
+   "lang": "kinmen",
+   "text": "會使",
+   "zh": "可以",
+   "tl": "ē-sái",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0819"
+   },
+   "sticker": {
+    "cat": "k2",
+    "taipei": [
+     "會使",
+     "會當"
+    ],
+    "differs": false,
+    "code": "[方1]0819"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km007",
+   "lang": "kinmen",
+   "text": "會當",
+   "zh": "可以",
+   "tl": "ē-tàng",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0819"
+   },
+   "sticker": {
+    "cat": "k2",
+    "taipei": [
+     "會使",
+     "會當"
+    ],
+    "differs": false,
+    "code": "[方1]0819"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km008",
+   "lang": "kinmen",
+   "text": "袂使",
+   "zh": "不可以",
+   "tl": "buē sái",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0820"
+   },
+   "sticker": {
+    "cat": "k2",
+    "taipei": [
+     "袂使",
+     "袂當"
+    ],
+    "differs": false,
+    "code": "[方1]0820"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km009",
+   "lang": "kinmen",
+   "text": "毋是",
+   "zh": "不是",
+   "tl": "m̄-sī",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0821"
+   },
+   "sticker": {
+    "cat": "k2",
+    "taipei": [
+     "毋是"
+    ],
+    "differs": false,
+    "code": "[方1]0821"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km010",
+   "lang": "kinmen",
+   "text": "欲",
+   "zh": "要",
+   "tl": "beh",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0816"
+   },
+   "sticker": {
+    "cat": "k2",
+    "taipei": [
+     "欲"
+    ],
+    "differs": false,
+    "code": "[方1]0816"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km011",
+   "lang": "kinmen",
+   "text": "有",
+   "zh": "有",
+   "tl": "ū",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0815"
+   },
+   "sticker": {
+    "cat": "k2",
+    "taipei": [
+     "有"
+    ],
+    "differs": false,
+    "code": "[方1]0815"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km012",
+   "lang": "kinmen",
+   "text": "足",
+   "zh": "很",
+   "tl": "tsok",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0822"
+   },
+   "sticker": {
+    "cat": "k2",
+    "taipei": [
+     "真",
+     "誠"
+    ],
+    "differs": true,
+    "code": "[方1]0822"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km013",
+   "lang": "kinmen",
+   "text": "誠",
+   "zh": "很",
+   "tl": "tsiânn",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0822"
+   },
+   "sticker": {
+    "cat": "k2",
+    "taipei": [
+     "真",
+     "誠"
+    ],
+    "differs": false,
+    "code": "[方1]0822"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km014",
+   "lang": "kinmen",
+   "text": "會",
+   "zh": "會",
+   "tl": "uē; ē",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0817"
+   },
+   "sticker": {
+    "cat": "k2",
+    "taipei": [
+     "會",
+     "會曉"
+    ],
+    "differs": false,
+    "code": "[方1]0817"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km015",
+   "lang": "kinmen",
+   "text": "受氣",
+   "zh": "生氣",
+   "tl": "siū-khì",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0849"
+   },
+   "sticker": {
+    "cat": "k3",
+    "taipei": [
+     "受氣"
+    ],
+    "differs": false,
+    "code": "[方1]0849"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km016",
+   "lang": "kinmen",
+   "text": "吼",
+   "zh": "哭",
+   "tl": "háu",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0720"
+   },
+   "sticker": {
+    "cat": "k3",
+    "taipei": [
+     "吼",
+     "哭"
+    ],
+    "differs": false,
+    "code": "[方1]0720"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km017",
+   "lang": "kinmen",
+   "text": "笑",
+   "zh": "笑",
+   "tl": "tshiò",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0719"
+   },
+   "sticker": {
+    "cat": "k3",
+    "taipei": [
+     "笑"
+    ],
+    "differs": false,
+    "code": "[方1]0719"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km018",
+   "lang": "kinmen",
+   "text": "相罵",
+   "zh": "吵架",
+   "tl": "sann-mā",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0840"
+   },
+   "sticker": {
+    "cat": "k3",
+    "taipei": [
+     "相罵",
+     "冤家"
+    ],
+    "differs": false,
+    "code": "[方1]0840"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km019",
+   "lang": "kinmen",
+   "text": "相拍",
+   "zh": "打架",
+   "tl": "sann-phah",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0839"
+   },
+   "sticker": {
+    "cat": "k3",
+    "taipei": [
+     "相拍"
+    ],
+    "differs": false,
+    "code": "[方1]0839"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km020",
+   "lang": "kinmen",
+   "text": "白賊",
+   "zh": "說謊",
+   "tl": "pe̍h-tsha̍t",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0084"
+   },
+   "sticker": {
+    "cat": "k3",
+    "taipei": [
+     "白賊"
+    ],
+    "differs": false,
+    "code": "[方1]0084"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km021",
+   "lang": "kinmen",
+   "text": "呺六",
+   "zh": "說謊",
+   "tl": "hau-la̍k",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0084"
+   },
+   "sticker": {
+    "cat": "k3",
+    "taipei": [
+     "白賊"
+    ],
+    "differs": true,
+    "code": "[方1]0084"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km022",
+   "lang": "kinmen",
+   "text": "歕雞胿",
+   "zh": "吹牛、亂說",
+   "tl": "pûn-kue-kui",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0740"
+   },
+   "sticker": {
+    "cat": "k3",
+    "taipei": [
+     "歕雞胿"
+    ],
+    "differs": false,
+    "code": "[方1]0740"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km023",
+   "lang": "kinmen",
+   "text": "答喙鼓",
+   "zh": "聊天",
+   "tl": "tap-tshuì-kóo",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0089"
+   },
+   "sticker": {
+    "cat": "k3",
+    "taipei": [
+     "開講",
+     "敲虎𡳞"
+    ],
+    "differs": true,
+    "code": "[方1]0089"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km024",
+   "lang": "kinmen",
+   "text": "開講",
+   "zh": "聊天",
+   "tl": "khai-káng",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0089"
+   },
+   "sticker": {
+    "cat": "k3",
+    "taipei": [
+     "開講",
+     "敲虎𡳞"
+    ],
+    "differs": false,
+    "code": "[方1]0089"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km025",
+   "lang": "kinmen",
+   "text": "食",
+   "zh": "吃",
+   "tl": "tsia̍h",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0697"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "囫",
+     "孝孤",
+     "食"
+    ],
+    "differs": false,
+    "code": "[方1]0697"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km026",
+   "lang": "kinmen",
+   "text": "囫",
+   "zh": "吃",
+   "tl": "hut",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0697"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "囫",
+     "孝孤",
+     "食"
+    ],
+    "differs": false,
+    "code": "[方1]0697"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km027",
+   "lang": "kinmen",
+   "text": "喋",
+   "zh": "吃",
+   "tl": "sah",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0697"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "囫",
+     "孝孤",
+     "食"
+    ],
+    "differs": true,
+    "code": "[方1]0697"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km028",
+   "lang": "kinmen",
+   "text": "啉",
+   "zh": "喝",
+   "tl": "lim",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0698"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "啉"
+    ],
+    "differs": false,
+    "code": "[方1]0698"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km029",
+   "lang": "kinmen",
+   "text": "枵",
+   "zh": "肚子餓",
+   "tl": "iau",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0706"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "枵",
+     "餓"
+    ],
+    "differs": false,
+    "code": "[方1]0706"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km030",
+   "lang": "kinmen",
+   "text": "餓",
+   "zh": "肚子餓",
+   "tl": "gō",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0706"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "枵",
+     "餓"
+    ],
+    "differs": false,
+    "code": "[方1]0706"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km031",
+   "lang": "kinmen",
+   "text": "飯",
+   "zh": "飯",
+   "tl": "pn̄g",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0349"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "飯"
+    ],
+    "differs": false,
+    "code": "[方1]0349"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km032",
+   "lang": "kinmen",
+   "text": "凊飯",
+   "zh": "冷飯",
+   "tl": "tshìn-pn̄g",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0350"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "凊飯"
+    ],
+    "differs": false,
+    "code": "[方1]0350"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km033",
+   "lang": "kinmen",
+   "text": "滾水",
+   "zh": "開水",
+   "tl": "kún-tsuí",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0365"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "白茶",
+     "滾水"
+    ],
+    "differs": false,
+    "code": "[方1]0365"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km034",
+   "lang": "kinmen",
+   "text": "茶心",
+   "zh": "茶葉",
+   "tl": "tê-sim",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0364"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "茶心",
+     "茶米"
+    ],
+    "differs": false,
+    "code": "[方1]0364"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km035",
+   "lang": "kinmen",
+   "text": "食菜",
+   "zh": "吃素",
+   "tl": "tsia̍h-tshài",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0368"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "食菜"
+    ],
+    "differs": false,
+    "code": "[方1]0368"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km036",
+   "lang": "kinmen",
+   "text": "高粱酒",
+   "zh": "高粱酒",
+   "tl": "kau-liâng-tsiú",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0371"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "高粱酒"
+    ],
+    "differs": false,
+    "code": "[方1]0371"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km037",
+   "lang": "kinmen",
+   "text": "麥仔酒",
+   "zh": "啤酒",
+   "tl": "be̍h-á-tsiú",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0370"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "ビール",
+     "麥仔酒"
+    ],
+    "differs": false,
+    "code": "[方1]0370"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km038",
+   "lang": "kinmen",
+   "text": "啤酒",
+   "zh": "啤酒",
+   "tl": "pî-tsiú",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0370"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "ビール",
+     "麥仔酒"
+    ],
+    "differs": true,
+    "code": "[方1]0370"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km039",
+   "lang": "kinmen",
+   "text": "水果",
+   "zh": "水果",
+   "tl": "tsuí-kó",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0304"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "水果",
+     "果子"
+    ],
+    "differs": false,
+    "code": "[方1]0304"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km040",
+   "lang": "kinmen",
+   "text": "果子",
+   "zh": "水果",
+   "tl": "kér-tsí",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0304"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "水果",
+     "果子"
+    ],
+    "differs": false,
+    "code": "[方1]0304"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km041",
+   "lang": "kinmen",
+   "text": "貯飯",
+   "zh": "裝飯",
+   "tl": "tué-pn̄g",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0717"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "添飯"
+    ],
+    "differs": true,
+    "code": "[方1]0717"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km042",
+   "lang": "kinmen",
+   "text": "添飯",
+   "zh": "裝飯",
+   "tl": "thinn-pn̄g",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0717"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "添飯"
+    ],
+    "differs": false,
+    "code": "[方1]0717"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km043",
+   "lang": "kinmen",
+   "text": "斟茶",
+   "zh": "倒茶",
+   "tl": "thîn-tê",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0730"
+   },
+   "sticker": {
+    "cat": "k4",
+    "taipei": [
+     "倒茶",
+     "斟茶"
+    ],
+    "differs": false,
+    "code": "[方1]0730"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km044",
+   "lang": "kinmen",
+   "text": "歇睏",
+   "zh": "休息",
+   "tl": "hioh-khùn",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0842"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "歇",
+     "歇睏"
+    ],
+    "differs": false,
+    "code": "[方1]0842"
+   },
+   "greeting": {
+    "themes": [
+     "night",
+     "weekend"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "km045",
+   "lang": "kinmen",
+   "text": "洗身軀",
+   "zh": "洗澡",
+   "tl": "sué-sing-khu",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0838"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "洗身軀"
+    ],
+    "differs": false,
+    "code": "[方1]0838"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km046",
+   "lang": "kinmen",
+   "text": "盹瞌睡",
+   "zh": "打瞌睡",
+   "tl": "tuh-ka-tsēr",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0773"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "盹瞌睡",
+     "啄龜",
+     "盹龜"
+    ],
+    "differs": false,
+    "code": "[方1]0773"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km047",
+   "lang": "kinmen",
+   "text": "哈唏",
+   "zh": "打哈欠",
+   "tl": "hah-hì",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0735"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "哈唏"
+    ],
+    "differs": false,
+    "code": "[方1]0735"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km048",
+   "lang": "kinmen",
+   "text": "拍咳啾",
+   "zh": "打噴嚏",
+   "tl": "phah-ka-tshiùnn",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0738"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "拍咳啾"
+    ],
+    "differs": false,
+    "code": "[方1]0738"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km049",
+   "lang": "kinmen",
+   "text": "吐呃",
+   "zh": "打嗝",
+   "tl": "thóo-èr",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0734"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "吐呃"
+    ],
+    "differs": false,
+    "code": "[方1]0734"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km050",
+   "lang": "kinmen",
+   "text": "穿",
+   "zh": "穿衣服",
+   "tl": "tshīng",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0714"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "穿"
+    ],
+    "differs": false,
+    "code": "[方1]0714"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km051",
+   "lang": "kinmen",
+   "text": "披",
+   "zh": "晾衣服",
+   "tl": "phi",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0745"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "披",
+     "晾"
+    ],
+    "differs": false,
+    "code": "[方1]0745"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km052",
+   "lang": "kinmen",
+   "text": "晾",
+   "zh": "晾衣服",
+   "tl": "nî",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0745"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "披",
+     "晾"
+    ],
+    "differs": false,
+    "code": "[方1]0745"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km053",
+   "lang": "kinmen",
+   "text": "頭路",
+   "zh": "工作",
+   "tl": "thâu-lōo",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0571"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "頭路"
+    ],
+    "differs": false,
+    "code": "[方1]0571"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km054",
+   "lang": "kinmen",
+   "text": "工課",
+   "zh": "工作",
+   "tl": "khang-khèr; khang-khìr",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0571"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "頭路"
+    ],
+    "differs": true,
+    "code": "[方1]0571"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km055",
+   "lang": "kinmen",
+   "text": "儉錢",
+   "zh": "存錢",
+   "tl": "khiām-tsînn",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0592"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "儉錢"
+    ],
+    "differs": false,
+    "code": "[方1]0592"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km056",
+   "lang": "kinmen",
+   "text": "找錢",
+   "zh": "找錢",
+   "tl": "tsāu-tsînn",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0593"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "找錢"
+    ],
+    "differs": false,
+    "code": "[方1]0593"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km057",
+   "lang": "kinmen",
+   "text": "做生理",
+   "zh": "做生意",
+   "tl": "tsuè-sing-lí",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0657"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "做生理"
+    ],
+    "differs": false,
+    "code": "[方1]0657"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km058",
+   "lang": "kinmen",
+   "text": "相佮",
+   "zh": "一起",
+   "tl": "sann-kap",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0870"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "鬥陣",
+     "做伙"
+    ],
+    "differs": true,
+    "code": "[方1]0870"
+   },
+   "greeting": {
+    "themes": [
+     "valentine"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "km059",
+   "lang": "kinmen",
+   "text": "顧囡仔",
+   "zh": "帶小孩",
+   "tl": "kòo-gín--á",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0841"
+   },
+   "sticker": {
+    "cat": "k5",
+    "taipei": [
+     "育飼"
+    ],
+    "differs": true,
+    "code": "[方1]0841"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km060",
+   "lang": "kinmen",
+   "text": "早頭",
+   "zh": "早上",
+   "tl": "tsá-thâu",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0219"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "下早",
+     "早起時",
+     "早晡"
+    ],
+    "differs": true,
+    "code": "[方1]0219"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km061",
+   "lang": "kinmen",
+   "text": "此早起",
+   "zh": "早上",
+   "tl": "tsiùnn-tsái-khí",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0219"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "下早",
+     "早起時",
+     "早晡"
+    ],
+    "differs": true,
+    "code": "[方1]0219"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km062",
+   "lang": "kinmen",
+   "text": "中晝",
+   "zh": "中午",
+   "tl": "tiong-tàu",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0113"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "中晝",
+     "透中晝"
+    ],
+    "differs": false,
+    "code": "[方1]0113"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km063",
+   "lang": "kinmen",
+   "text": "此中晝",
+   "zh": "中午",
+   "tl": "tsiùnn-tiong-tàu",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0113"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "中晝",
+     "透中晝"
+    ],
+    "differs": true,
+    "code": "[方1]0113"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km064",
+   "lang": "kinmen",
+   "text": "暗時",
+   "zh": "晚上",
+   "tl": "àm-sî",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0220"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "下昏",
+     "下昏暗時",
+     "暗時",
+     "暗頭仔"
+    ],
+    "differs": false,
+    "code": "[方1]0220"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km065",
+   "lang": "kinmen",
+   "text": "下昏時",
+   "zh": "晚上",
+   "tl": "ing-sî",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0220"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "下昏",
+     "下昏暗時",
+     "暗時",
+     "暗頭仔"
+    ],
+    "differs": true,
+    "code": "[方1]0220"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km066",
+   "lang": "kinmen",
+   "text": "昨昏",
+   "zh": "昨天",
+   "tl": "tsa-hng",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0111"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "昨昏",
+     "昨暗"
+    ],
+    "differs": false,
+    "code": "[方1]0111"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km067",
+   "lang": "kinmen",
+   "text": "佗",
+   "zh": "哪裡",
+   "tl": "tio̍h",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0227"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "佗位"
+    ],
+    "differs": true,
+    "code": "[方1]0227"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km068",
+   "lang": "kinmen",
+   "text": "遮",
+   "zh": "這裡",
+   "tl": "tsiô",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0827"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "遮"
+    ],
+    "differs": false,
+    "code": "[方1]0827"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km069",
+   "lang": "kinmen",
+   "text": "日頭",
+   "zh": "太陽",
+   "tl": "li̍t-thâu",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0165"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "日頭"
+    ],
+    "differs": false,
+    "code": "[方1]0165"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km070",
+   "lang": "kinmen",
+   "text": "月娘",
+   "zh": "月亮",
+   "tl": "ge̍rh-niû",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0166"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "月娘"
+    ],
+    "differs": false,
+    "code": "[方1]0166"
+   },
+   "greeting": {
+    "themes": [
+     "midautumn"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "km071",
+   "lang": "kinmen",
+   "text": "落雨",
+   "zh": "下雨",
+   "tl": "lo̍h-hōo",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0171"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "落雨"
+    ],
+    "differs": false,
+    "code": "[方1]0171"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km072",
+   "lang": "kinmen",
+   "text": "霆雷",
+   "zh": "打雷",
+   "tl": "tân-luî",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0101"
+   },
+   "sticker": {
+    "cat": "k6",
+    "taipei": [
+     "霆雷"
+    ],
+    "differs": false,
+    "code": "[方1]0101"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km073",
+   "lang": "kinmen",
+   "text": "俺姊",
+   "zh": "姊姊",
+   "tl": "án-tsé",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0621"
+   },
+   "sticker": {
+    "cat": "k7",
+    "taipei": [
+     "阿姊"
+    ],
+    "differs": true,
+    "code": "[方1]0621"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km074",
+   "lang": "kinmen",
+   "text": "後生",
+   "zh": "兒子",
+   "tl": "hāu-sinn",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0623"
+   },
+   "sticker": {
+    "cat": "k7",
+    "taipei": [
+     "囝",
+     "後生"
+    ],
+    "differs": false,
+    "code": "[方1]0623"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km075",
+   "lang": "kinmen",
+   "text": "囝",
+   "zh": "兒子",
+   "tl": "kiánn",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0623"
+   },
+   "sticker": {
+    "cat": "k7",
+    "taipei": [
+     "囝",
+     "後生"
+    ],
+    "differs": false,
+    "code": "[方1]0623"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km076",
+   "lang": "kinmen",
+   "text": "查某囡仔",
+   "zh": "女兒",
+   "tl": "tsa-bóo-gín--á",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0495"
+   },
+   "sticker": {
+    "cat": "k7",
+    "taipei": [
+     "查某囝"
+    ],
+    "differs": true,
+    "code": "[方1]0495"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km077",
+   "lang": "kinmen",
+   "text": "囡仔",
+   "zh": "小孩子",
+   "tl": "gín--á",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0585"
+   },
+   "sticker": {
+    "cat": "k7",
+    "taipei": [
+     "囡仔"
+    ],
+    "differs": false,
+    "code": "[方1]0585"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km078",
+   "lang": "kinmen",
+   "text": "小叔",
+   "zh": "丈夫的弟弟",
+   "tl": "sió-tsik",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0510"
+   },
+   "sticker": {
+    "cat": "k7",
+    "taipei": [
+     "阿叔仔"
+    ],
+    "differs": true,
+    "code": "[方1]0510"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km079",
+   "lang": "kinmen",
+   "text": "燒",
+   "zh": "熱",
+   "tl": "sio",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0859"
+   },
+   "sticker": {
+    "cat": "k8",
+    "taipei": [
+     "燒"
+    ],
+    "differs": false,
+    "code": "[方1]0859"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km080",
+   "lang": "kinmen",
+   "text": "拉溫仔燒",
+   "zh": "不冷不熱",
+   "tl": "ba-un-á-sio",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0860"
+   },
+   "sticker": {
+    "cat": "k8",
+    "taipei": [
+     "半燒冷"
+    ],
+    "differs": true,
+    "code": "[方1]0860"
+   },
+   "greeting": null
+  },
+  {
+   "id": "km081",
+   "lang": "kinmen",
+   "text": "交懍恂",
+   "zh": "發冷顫",
+   "tl": "ka-nńg-sún",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0600"
+   },
+   "sticker": {
+    "cat": "k8",
+    "taipei": [
+     "交懍恂"
+    ],
+    "differs": false,
+    "code": "[方1]0600"
+   },
+   "greeting": null
+  },
+  {
+   "id": "kmx01",
+   "lang": "kinmen",
+   "text": "清明",
+   "zh": "清明節",
+   "tl": "tshinn-miâ",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0183"
+   },
+   "extra": {
+    "taipei": [
+     "三日節",
+     "清明"
+    ],
+    "differs": false
+   },
+   "greeting": {
+    "themes": [
+     "qingming"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "kmx02",
+   "lang": "kinmen",
+   "text": "三月節",
+   "zh": "清明節",
+   "tl": "sann-ge̍rh-tsueh",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0183"
+   },
+   "extra": {
+    "taipei": [
+     "三日節",
+     "清明"
+    ],
+    "differs": true
+   },
+   "greeting": {
+    "themes": [
+     "qingming"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "kmx03",
+   "lang": "kinmen",
+   "text": "五月節",
+   "zh": "端午節",
+   "tl": "gōo-ge̍rh-tsueh",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0184"
+   },
+   "extra": {
+    "taipei": [
+     "五日節"
+    ],
+    "differs": true
+   },
+   "greeting": {
+    "themes": [
+     "dragonboat"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "kmx04",
+   "lang": "kinmen",
+   "text": "肉粽",
+   "zh": "粽子",
+   "tl": "bah-tsàng",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0363"
+   },
+   "extra": {
+    "taipei": [
+     "肉粽"
+    ],
+    "differs": false
+   },
+   "greeting": {
+    "themes": [
+     "dragonboat"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "kmx05",
+   "lang": "kinmen",
+   "text": "菜粽",
+   "zh": "粽子",
+   "tl": "tshài-tsàng",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0363"
+   },
+   "extra": {
+    "taipei": [
+     "肉粽"
+    ],
+    "differs": true
+   },
+   "greeting": {
+    "themes": [
+     "dragonboat"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "kmx06",
+   "lang": "kinmen",
+   "text": "重陽節",
+   "zh": "重陽節",
+   "tl": "tiông-iông-tsueh",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0185"
+   },
+   "extra": {
+    "taipei": [
+     "重陽節"
+    ],
+    "differs": false
+   },
+   "greeting": {
+    "themes": [
+     "chongyang"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "kmx07",
+   "lang": "kinmen",
+   "text": "冬節",
+   "zh": "冬至",
+   "tl": "tang-tsueh",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0186"
+   },
+   "extra": {
+    "taipei": [
+     "冬節"
+    ],
+    "differs": false
+   },
+   "greeting": {
+    "themes": [
+     "winter"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "kmx08",
+   "lang": "kinmen",
+   "text": "俺娘仔",
+   "zh": "母親（當面稱呼）",
+   "tl": "án-niâ--á",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0969"
+   },
+   "extra": {
+    "taipei": [
+     "阿母",
+     "阿娘",
+     "媽媽"
+    ],
+    "differs": true
+   },
+   "greeting": {
+    "themes": [
+     "mother"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "kmx09",
+   "lang": "kinmen",
+   "text": "俺爹",
+   "zh": "父親（當面稱呼）",
+   "tl": "án-tia",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0492"
+   },
+   "extra": {
+    "taipei": [
+     "爸爸",
+     "阿爸"
+    ],
+    "differs": true
+   },
+   "greeting": {
+    "themes": [
+     "father"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "kmx10",
+   "lang": "kinmen",
+   "text": "俺爸",
+   "zh": "父親（當面稱呼）",
+   "tl": "án-pâ",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0492"
+   },
+   "extra": {
+    "taipei": [
+     "爸爸",
+     "阿爸"
+    ],
+    "differs": true
+   },
+   "greeting": {
+    "themes": [
+     "father"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "kmx11",
+   "lang": "kinmen",
+   "text": "俺公",
+   "zh": "祖父",
+   "tl": "án-kong",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0489"
+   },
+   "extra": {
+    "taipei": [
+     "阿公",
+     "俺公"
+    ],
+    "differs": false
+   },
+   "greeting": {
+    "themes": [
+     "chongyang"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "kmx12",
+   "lang": "kinmen",
+   "text": "俺媽",
+   "zh": "祖母",
+   "tl": "án-má",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0490"
+   },
+   "extra": {
+    "taipei": [
+     "阿媽"
+    ],
+    "differs": true
+   },
+   "greeting": {
+    "themes": [
+     "chongyang"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "kmx13",
+   "lang": "kinmen",
+   "text": "爸母",
+   "zh": "爸母",
+   "tl": "pē-bú",
+   "check": "dialect",
+   "unit": "word",
+   "origin": "greeting-studio v1.0.2（教育部詞彙方言差補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典・詞彙方言差",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg raw/詞彙方言差.csv（CC BY-ND 3.0 TW）",
+    "code": "[方1]0618"
+   },
+   "extra": {
+    "taipei": [
+     "爸母"
+    ],
+    "differs": false
+   },
+   "greeting": {
+    "themes": [
+     "mother",
+     "father"
+    ],
+    "style": "w"
+   }
+  }
+ ]
+}

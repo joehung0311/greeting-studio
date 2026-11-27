@@ -1,0 +1,68 @@
+{
+ "stickerRecheck": [],
+ "removed": [
+  "阿伯𠢕早。",
+  "代誌做了真順序。",
+  "你愛較拍拚咧。",
+  "時間猶閣真早，慢慢仔來。",
+  "外口真寒，你愛加穿一領衫。",
+  "閣來就是寒人矣，寒衫愛先準備予好。",
+  "今仔日親情族孫攏來矣，阿媽足歡喜的。"
+ ],
+ "dedup": [
+  "𠢕早！",
+  "暗安！",
+  "身體勇健！",
+  "恭喜發財！",
+  "生日快樂！",
+  "食飽未？",
+  "新年快樂！",
+  "中秋節快樂！",
+  "平安順序！"
+ ],
+ "taigi": {
+  "total": 262,
+  "byOrigin": {
+   "sticker-studio v1.4.1（commit deeea0e）": 151,
+   "greeting-studio v1.0.2（教育部辭典詞目補充）": 6,
+   "greeting-studio v1.0.1": 105
+  },
+  "byCheck": {
+   "words": 103,
+   "headword": 48,
+   "example": 8,
+   "manual": 1,
+   "pending": 102
+  },
+  "greeting": 167,
+  "greetingByOrigin": {
+   "sticker-studio v1.4.1（commit deeea0e）": 56,
+   "greeting-studio v1.0.2（教育部辭典詞目補充）": 6,
+   "greeting-studio v1.0.1": 105
+  },
+  "greetingByCheck": {
+   "words": 38,
+   "headword": 23,
+   "example": 4,
+   "pending": 102
+  }
+ },
+ "kinmen": {
+  "total": 94,
+  "byOrigin": {
+   "sticker-studio v1.4.1（commit deeea0e）": 81,
+   "greeting-studio v1.0.2（教育部詞彙方言差補充）": 13
+  },
+  "byCheck": {
+   "dialect": 94
+  },
+  "greeting": 18,
+  "greetingByOrigin": {
+   "sticker-studio v1.4.1（commit deeea0e）": 5,
+   "greeting-studio v1.0.2（教育部詞彙方言差補充）": 13
+  },
+  "greetingByCheck": {
+   "dialect": 18
+  }
+ }
+}

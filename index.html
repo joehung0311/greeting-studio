@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>日日好圖｜baihua 長輩圖工作室</title>
+  <meta name="description" content="日日好圖（baihua 長輩圖工作室）：不用註冊，點一點就能做早安、晚安、節日祝福圖。白話實驗室出品。">
+  <meta name="theme-color" content="#FFF8EE">
+  <meta property="og:title" content="日日好圖｜baihua 長輩圖工作室">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:description" content="簡單點一點，每天送祝福。">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/icons/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="日日好圖">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="application-name" content="日日好圖">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans:wght@500&family=LXGW+WenKai+TC:wght@700&family=Noto+Sans+TC:wght@500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="回到首頁">
+      <img src="assets/icons/icon-96.png" alt="" width="44" height="44" class="brand-icon">
+      <span><strong>日日好圖</strong><small>baihua 長輩圖工作室</small></span>
+    </a>
+    <a class="btn btn-ghost btn-small" href="#home" id="topHome" hidden>🏠 首頁</a>
+  </header>
+
+  <main id="main">
+    <!-- ========== 首頁 ========== -->
+    <section id="view-home" class="view" aria-labelledby="homeTitle">
+      <div class="hero">
+        <picture class="cover">
+          <source srcset="assets/cover.webp" type="image/webp">
+          <img src="assets/cover.png" alt="日日好圖：戴眼鏡的笑咪咪阿嬤和黑貓一起喝茶，背景是日出山景與櫻花" width="720" height="720">
+        </picture>
+        <p class="slogan">簡單點一點，每天送祝福。</p>
+        <h1 id="homeTitle">今天想送誰一句祝福？</h1>
+        <p class="lead">不用註冊、不用懂電腦，跟著步驟點一點就好。</p>
+      </div>
+      <div class="entries">
+        <a class="entry entry-main" href="#make" id="entryStart">
+          <span class="entry-num">01</span>
+          <span class="entry-icon" aria-hidden="true">🌅</span>
+          <span class="entry-text"><strong>開始製作長輩圖</strong><span>早安、晚安、平安健康、節日祝福，輕鬆製作專屬圖片。</span></span>
+        </a>
+        <button class="entry" type="button" id="entryContinue">
+          <span class="entry-num">02</span>
+          <span class="entry-icon" aria-hidden="true">⏯️</span>
+          <span class="entry-text"><strong>繼續上次製作</strong><span id="continueHint">自動儲存上次製作進度，關閉網頁後重新開啟仍可繼續。</span></span>
+        </button>
+        <a class="entry" href="#gallery" id="entryGallery">
+          <span class="entry-num">03</span>
+          <span class="entry-icon" aria-hidden="true">🖼️</span>
+          <span class="entry-text"><strong>我的圖片</strong><span>查看已儲存的圖片及創作紀錄，可以重新編輯與下載。</span></span>
+        </a>
+      </div>
+      <section class="install-box" id="installBox" hidden aria-label="放到手機桌面"></section>
+    </section>
+
+    <!-- ========== 六步驟製作 ========== -->
+    <section id="view-maker" class="view" hidden aria-label="製作長輩圖">
+      <div class="maker-bar">
+        <div class="progress" aria-live="polite">
+          <span id="progressText">第 1 步／共 6 步</span>
+          <span class="progress-track" aria-hidden="true"><span id="progressFill"></span></span>
+        </div>
+        <div class="maker-tools">
+          <button type="button" class="btn btn-sage" id="btnQuick">🪄 全部幫我搭配</button>
+          <button type="button" class="btn btn-ghost" id="btnRestart">🔄 重新製作</button>
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li class="step" id="step1" data-step="1">
+          <button type="button" class="step-head"><span class="step-no">1</span><span class="step-title">今天想送什麼祝福？</span><span class="step-sum"></span><span class="step-edit">修改</span></button>
+          <div class="step-body" id="body1"></div>
+        </li>
+        <li class="step" id="step2" data-step="2">
+          <button type="button" class="step-head"><span class="step-no">2</span><span class="step-title">想用什麼圖片？</span><span class="step-sum"></span><span class="step-edit">修改</span></button>
+          <div class="step-body" id="body2"></div>
+        </li>
+        <li class="step" id="step3" data-step="3">
+          <button type="button" class="step-head"><span class="step-no">3</span><span class="step-title">喜歡哪一種畫風？</span><span class="step-sum"></span><span class="step-edit">修改</span></button>
+          <div class="step-body" id="body3"></div>
+        </li>
+        <li class="step" id="step4" data-step="4">
+          <button type="button" class="step-head"><span class="step-no">4</span><span class="step-title">想說什麼話？</span><span class="step-sum"></span><span class="step-edit">修改</span></button>
+          <div class="step-body" id="body4"></div>
+        </li>
+        <li class="step" id="step5" data-step="5">
+          <button type="button" class="step-head"><span class="step-no">5</span><span class="step-title">想做幾張圖片？</span><span class="step-sum"></span><span class="step-edit">修改</span></button>
+          <div class="step-body" id="body5"></div>
+        </li>
+        <li class="step" id="step6" data-step="6">
+          <button type="button" class="step-head"><span class="step-no">6</span><span class="step-title">完成！開始製作</span><span class="step-sum"></span><span class="step-edit">查看</span></button>
+          <div class="step-body" id="body6"></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ========== 現成底圖製作（加字編輯器） ========== -->
+    <section id="view-editor" class="view" hidden aria-labelledby="editorTitle">
+      <div class="view-head">
+        <a class="btn btn-ghost btn-small" href="#make" id="editorBack">← 回到製作步驟</a>
+        <h1 id="editorTitle">🖼️ 用現成底圖製作</h1>
+        <p class="lead">不用登入、不用 AI，選好底圖、打上祝福語，就能存成圖片。</p>
+      </div>
+      <div class="editor">
+        <div class="preview-wrap">
+          <canvas id="editorCanvas" width="1080" height="1080" aria-label="圖片預覽"></canvas>
+          <p class="hint center">↑ 這就是存下來的樣子</p>
+        </div>
+        <div class="editor-controls" id="editorControls"></div>
+      </div>
+    </section>
+
+    <!-- ========== 我的圖片 ========== -->
+    <section id="view-gallery" class="view" hidden aria-labelledby="galleryTitle">
+      <div class="view-head">
+        <h1 id="galleryTitle">🖼️ 我的圖片</h1>
+        <p class="notice">📌 圖片和紀錄只存在這台手機或電腦的瀏覽器裡。清除瀏覽器資料或換一台裝置，紀錄可能會消失，重要的圖片請記得下載。</p>
+      </div>
+      <h2 class="sec-title">已儲存的圖片</h2>
+      <div class="gallery" id="galleryGrid"></div>
+      <h2 class="sec-title">創作紀錄</h2>
+      <p class="hint">按「用這組設定再做一次」，就會帶著當時的選擇回到製作步驟。</p>
+      <ul class="history" id="historyList"></ul>
+      <div class="danger-zone">
+        <button type="button" class="btn btn-danger" id="btnClearAll">🗑️ 清除全部紀錄</button>
+        <p class="hint" id="clearConfirmHint" hidden>確定要全部清除嗎？清除後無法復原。再按一次「確定清除」才會刪除。</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <footer class="footer">
+    <p>© 2026 baihua 白話實驗室</p>
+    <p>世界很吵，我們只說人話。</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/greetings/core.js"></script>
+  <script src="js/greetings/greetings-zh.js"></script>
+  <script src="js/greetings/greetings-taigi.js"></script>
+  <script src="js/greetings/greetings-kinmen.js"></script>
+  <script src="js/greetings/greetings-en.js"></script>
+  <script src="js/greetings/greetings-ja.js"></script>
+  <script src="js/greetings/greetings-ko.js"></script>
+  <script src="js/greetings/greetings-bilingual.js"></script>
+  <script src="js/templates.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/prompt.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pwa.js"></script>
+</body>
+</html>

@@ -1,0 +1,5723 @@
+{
+ "schema": "baihua-lang-corpus/1.0",
+ "lang": "taigi",
+ "name": "台語",
+ "updated": "2026-11-27",
+ "about": "白話實驗室共用台語語料。貼圖工作室與長輩圖工作室共用；每筆保留原始查核層級與來源。",
+ "checkLevels": {
+  "headword": "辭典詞目",
+  "example": "辭典例句",
+  "words": "逐詞查核",
+  "manual": "人工確認",
+  "dialect": "教育部詞彙方言差（金門點）",
+  "pending": "待覆核"
+ },
+ "stickerMeta": {
+  "version": "1.0.0",
+  "updated": "2026-11-25",
+  "about": "台語貼圖專區用語資料。台語正字依教育部《臺灣台語常用詞辭典》推薦用字撰寫；趣味諧音為網路常見寫法，非標準台語。",
+  "reference": {
+   "name": "教育部臺灣台語常用詞辭典",
+   "url": "https://sutian.moe.edu.tw/",
+   "checkedWith": "g0v/moedict-data-twblg（教育部臺灣閩南語常用詞辭典開放資料，CC BY-ND 3.0 TW）"
+  },
+  "checkLevels": {
+   "headword": "整句為辭典詞目或俗諺條目",
+   "example": "整句見於辭典例句",
+   "words": "每個詞都是辭典詞目（整句為常用口語組合）",
+   "manual": "含辭典未收字詞，需人工確認"
+  },
+  "modes": {
+   "hanji": "台語正字",
+   "pun": "趣味諧音",
+   "zh": "華語",
+   "mix": "台華混搭"
+  },
+  "categories": [
+   {
+    "id": "c01",
+    "name": "日常問候",
+    "emoji": "👋",
+    "expressions": [
+     "甜甜微笑",
+     "開心大笑"
+    ],
+    "actions": [
+     "揮手打招呼",
+     "鞠躬"
+    ]
+   },
+   {
+    "id": "c02",
+    "name": "日常回覆",
+    "emoji": "💬",
+    "expressions": [
+     "甜甜微笑",
+     "認真",
+     "眨眼"
+    ],
+    "actions": [
+     "比讚",
+     "敬禮",
+     "指向前方"
+    ]
+   },
+   {
+    "id": "c03",
+    "name": "驚訝傻眼",
+    "emoji": "😳",
+    "expressions": [
+     "驚訝",
+     "傻眼",
+     "心虛冒汗"
+    ],
+    "actions": [
+     "雙手捧臉",
+     "抱頭",
+     "開心跳起來"
+    ]
+   },
+   {
+    "id": "c04",
+    "name": "搞笑吐槽",
+    "emoji": "🤣",
+    "expressions": [
+     "無言",
+     "得意",
+     "傻眼"
+    ],
+    "actions": [
+     "指向前方",
+     "雙手叉腰",
+     "拍手"
+    ]
+   },
+   {
+    "id": "c05",
+    "name": "上班族崩潰",
+    "emoji": "💼",
+    "expressions": [
+     "疲累",
+     "崩潰吶喊",
+     "想睡"
+    ],
+    "actions": [
+     "趴在地上",
+     "抱頭",
+     "躺平"
+    ]
+   },
+   {
+    "id": "c06",
+    "name": "生氣不爽",
+    "emoji": "😤",
+    "expressions": [
+     "生氣鼓臉",
+     "無言"
+    ],
+    "actions": [
+     "雙手叉腰",
+     "舉牌",
+     "轉圈圈"
+    ]
+   },
+   {
+    "id": "c07",
+    "name": "撒嬌可愛",
+    "emoji": "🥺",
+    "expressions": [
+     "害羞臉紅",
+     "愛心眼",
+     "哭哭"
+    ],
+    "actions": [
+     "比愛心",
+     "張開雙手抱抱",
+     "雙手捧臉"
+    ]
+   },
+   {
+    "id": "c08",
+    "name": "鼓勵安慰",
+    "emoji": "💪",
+    "expressions": [
+     "甜甜微笑",
+     "認真",
+     "崇拜發光"
+    ],
+    "actions": [
+     "比讚",
+     "張開雙手抱抱",
+     "拍手"
+    ]
+   },
+   {
+    "id": "c09",
+    "name": "感謝道歉",
+    "emoji": "🙏",
+    "expressions": [
+     "感動落淚",
+     "害羞臉紅",
+     "心虛冒汗"
+    ],
+    "actions": [
+     "鞠躬",
+     "雙手合十"
+    ]
+   },
+   {
+    "id": "c10",
+    "name": "吃喝玩樂",
+    "emoji": "🍜",
+    "expressions": [
+     "愛心眼",
+     "開心大笑"
+    ],
+    "actions": [
+     "雙手捧臉",
+     "開心跳起來",
+     "指向前方"
+    ]
+   },
+   {
+    "id": "c11",
+    "name": "耍廢躺平",
+    "emoji": "🛋️",
+    "expressions": [
+     "想睡",
+     "疲累",
+     "無言"
+    ],
+    "actions": [
+     "躺平",
+     "趴在地上"
+    ]
+   },
+   {
+    "id": "c12",
+    "name": "長輩問候",
+    "emoji": "🌸",
+    "expressions": [
+     "甜甜微笑",
+     "開心大笑"
+    ],
+    "actions": [
+     "揮手打招呼",
+     "雙手合十",
+     "撒花"
+    ]
+   },
+   {
+    "id": "c13",
+    "name": "節日祝福",
+    "emoji": "🧧",
+    "expressions": [
+     "開心大笑",
+     "甜甜微笑"
+    ],
+    "actions": [
+     "撒花",
+     "鞠躬",
+     "拍手"
+    ]
+   },
+   {
+    "id": "c14",
+    "name": "台灣在地流行用語",
+    "emoji": "🧋",
+    "expressions": [
+     "得意",
+     "眨眼",
+     "開心大笑"
+    ],
+    "actions": [
+     "比讚",
+     "指向前方",
+     "舉牌"
+    ]
+   },
+   {
+    "id": "c15",
+    "name": "台灣俗語金句",
+    "emoji": "📜",
+    "expressions": [
+     "認真",
+     "得意",
+     "甜甜微笑"
+    ],
+    "actions": [
+     "舉牌",
+     "指向前方",
+     "雙手叉腰"
+    ]
+   }
+  ],
+  "themes": [
+   {
+    "name": "阿嬤的日常問候",
+    "desc": "溫暖的阿嬤式關心",
+    "cats": [
+     "c01",
+     "c12"
+    ]
+   },
+   {
+    "name": "台灣上班族崩潰日記",
+    "desc": "上班族的日常崩潰",
+    "cats": [
+     "c05",
+     "c11",
+     "c06"
+    ]
+   },
+   {
+    "name": "台味搞笑吐槽",
+    "desc": "朋友間的台味吐槽",
+    "cats": [
+     "c04",
+     "c03",
+     "c14"
+    ]
+   },
+   {
+    "name": "台語撒嬌大全",
+    "desc": "撒嬌討拍專用",
+    "cats": [
+     "c07",
+     "c09"
+    ]
+   },
+   {
+    "name": "台灣菜市場人生",
+    "desc": "菜市場、小吃與夜市",
+    "cats": [
+     "c10"
+    ]
+   },
+   {
+    "name": "台語長輩祝福",
+    "desc": "節慶與長輩祝福",
+    "cats": [
+     "c12",
+     "c13"
+    ]
+   },
+   {
+    "name": "台灣人聊天必備",
+    "desc": "每天都用得到",
+    "cats": [
+     "c02",
+     "c01",
+     "c03"
+    ]
+   },
+   {
+    "name": "台味厭世人生",
+    "desc": "厭世但還是要活下去",
+    "cats": [
+     "c11",
+     "c05",
+     "c06"
+    ]
+   },
+   {
+    "name": "台語金句系列",
+    "desc": "台灣俗語金句",
+    "cats": [
+     "c15",
+     "c08"
+    ]
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "t001",
+   "lang": "taigi",
+   "text": "食飽未？",
+   "zh": "吃飽了嗎？",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c01",
+    "pun": "呷飽沒？",
+    "mix": "你吃飽未？"
+   },
+   "greeting": {
+    "themes": [
+     "noon",
+     "care"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "t002",
+   "lang": "taigi",
+   "text": "你好",
+   "zh": "你好",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c01",
+    "pun": "哩賀"
+   },
+   "greeting": {
+    "themes": [
+     "_general"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "t003",
+   "lang": "taigi",
+   "text": "早安",
+   "zh": "早安",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c01"
+   },
+   "greeting": {
+    "themes": [
+     "morning"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "t004",
+   "lang": "taigi",
+   "text": "暗安",
+   "zh": "晚安",
+   "tl": "àm-an",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c01"
+   },
+   "greeting": {
+    "themes": [
+     "night"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "t005",
+   "lang": "taigi",
+   "text": "好久無看著",
+   "zh": "好久不見",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c01",
+    "mix": "好久無看著你"
+   },
+   "greeting": {
+    "themes": [
+     "care"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t006",
+   "lang": "taigi",
+   "text": "你近來好無？",
+   "zh": "你最近好嗎？",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c01",
+    "mix": "最近好無？"
+   },
+   "greeting": {
+    "themes": [
+     "care"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t007",
+   "lang": "taigi",
+   "text": "欲去佗位？",
+   "zh": "要去哪裡？",
+   "tl": "",
+   "check": "example",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c01",
+    "mix": "你要去佗位？"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t008",
+   "lang": "taigi",
+   "text": "我轉來矣",
+   "zh": "我回來了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c01",
+    "mix": "我回來矣"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t009",
+   "lang": "taigi",
+   "text": "好好仔睏",
+   "zh": "好好睡",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c01",
+    "mix": "晚安好好仔睏"
+   },
+   "greeting": {
+    "themes": [
+     "night"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t010",
+   "lang": "taigi",
+   "text": "好啦",
+   "zh": "好啦",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c02",
+    "pun": "吼啦"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t011",
+   "lang": "taigi",
+   "text": "是啦",
+   "zh": "是啦",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c02"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t012",
+   "lang": "taigi",
+   "text": "無問題",
+   "zh": "沒問題",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c02",
+    "pun": "謀問題"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t013",
+   "lang": "taigi",
+   "text": "我知矣",
+   "zh": "我知道了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c02",
+    "pun": "哇災啊",
+    "mix": "好，我知矣"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t014",
+   "lang": "taigi",
+   "text": "我毋知",
+   "zh": "我不知道",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c02",
+    "pun": "哇母災",
+    "mix": "我真的毋知"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t015",
+   "lang": "taigi",
+   "text": "免客氣",
+   "zh": "不用客氣",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c02"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t016",
+   "lang": "taigi",
+   "text": "隨來",
+   "zh": "馬上來",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c02"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t017",
+   "lang": "taigi",
+   "text": "等一下",
+   "zh": "等一下",
+   "tl": "tán--tsi̍t-ē",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c02"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t018",
+   "lang": "taigi",
+   "text": "有影",
+   "zh": "真的",
+   "tl": "ū-iánn",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c02",
+    "mix": "有影喔"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t019",
+   "lang": "taigi",
+   "text": "看覓咧",
+   "zh": "試試看",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c02",
+    "mix": "我試看覓咧"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t020",
+   "lang": "taigi",
+   "text": "敢按呢？",
+   "zh": "真的嗎？",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c03",
+    "pun": "甘安捏？",
+    "mix": "真的敢按呢？"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t021",
+   "lang": "taigi",
+   "text": "啥物？",
+   "zh": "什麼？",
+   "tl": "siánn-mih",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c03",
+    "pun": "蝦咪？",
+    "mix": "你說啥物？"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t022",
+   "lang": "taigi",
+   "text": "驚死人",
+   "zh": "嚇死人",
+   "tl": "kiann-sí-lâng",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c03",
+    "pun": "驚死郎",
+    "mix": "真的驚死人"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t023",
+   "lang": "taigi",
+   "text": "哪會按呢？",
+   "zh": "怎麼會這樣？",
+   "tl": "Ná ē án-ne?",
+   "check": "example",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c03",
+    "pun": "哪ㄟ安捏？",
+    "mix": "怎麼會按呢？"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t024",
+   "lang": "taigi",
+   "text": "有影無影？",
+   "zh": "真的假的？",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c03",
+    "mix": "真的有影無影？"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t025",
+   "lang": "taigi",
+   "text": "害矣",
+   "zh": "糟了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c03",
+    "pun": "害啊",
+    "mix": "完了害矣"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t026",
+   "lang": "taigi",
+   "text": "我煞袂記得",
+   "zh": "我竟然忘了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c03",
+    "mix": "我竟然袂記得"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t027",
+   "lang": "taigi",
+   "text": "袂輸咧眠夢",
+   "zh": "好像在做夢",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c03",
+    "mix": "好像咧眠夢"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t028",
+   "lang": "taigi",
+   "text": "毋是啦",
+   "zh": "不是啦",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c03",
+    "pun": "母係啦"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t029",
+   "lang": "taigi",
+   "text": "你咧講啥？",
+   "zh": "你在說什麼？",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c04",
+    "pun": "哩咧共蝦？",
+    "mix": "你在講啥？"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t030",
+   "lang": "taigi",
+   "text": "頭殼歹去",
+   "zh": "腦袋壞掉",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c04",
+    "pun": "頭殼壞去",
+    "mix": "你頭殼歹去喔"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t031",
+   "lang": "taigi",
+   "text": "莫鬧",
+   "zh": "別鬧",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c04",
+    "pun": "麥鬧"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t032",
+   "lang": "taigi",
+   "text": "烏白講",
+   "zh": "亂講",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c04",
+    "pun": "黑白講",
+    "mix": "你又烏白講"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t033",
+   "lang": "taigi",
+   "text": "臭彈",
+   "zh": "吹牛",
+   "tl": "tshàu-tuānn",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c04",
+    "mix": "又在臭彈"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t034",
+   "lang": "taigi",
+   "text": "想傷濟",
+   "zh": "想太多",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c04",
+    "mix": "你想傷濟啦"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t035",
+   "lang": "taigi",
+   "text": "莫閣講矣",
+   "zh": "別再說了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c04",
+    "pun": "麥夠共啊",
+    "mix": "拜託莫閣講矣"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t036",
+   "lang": "taigi",
+   "text": "莫按呢",
+   "zh": "別這樣",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c04",
+    "pun": "麥安捏",
+    "mix": "你不要按呢"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t037",
+   "lang": "taigi",
+   "text": "起痟",
+   "zh": "發瘋",
+   "tl": "khí-siáu",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c04",
+    "pun": "起肖",
+    "mix": "你起痟喔"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t038",
+   "lang": "taigi",
+   "text": "足忝",
+   "zh": "好累",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c05",
+    "pun": "揪甜",
+    "mix": "今天足忝"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t039",
+   "lang": "taigi",
+   "text": "閣愛加班",
+   "zh": "又要加班",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c05"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t040",
+   "lang": "taigi",
+   "text": "欲落班矣",
+   "zh": "要下班了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c05",
+    "mix": "終於欲落班矣"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t041",
+   "lang": "taigi",
+   "text": "頭殼疼",
+   "zh": "頭痛",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c05",
+    "mix": "老闆讓我頭殼疼"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t042",
+   "lang": "taigi",
+   "text": "做袂了",
+   "zh": "做不完",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c05",
+    "mix": "工作做袂了"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t043",
+   "lang": "taigi",
+   "text": "拍拚趁錢",
+   "zh": "努力賺錢",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c05",
+    "mix": "為了生活拍拚趁錢"
+   },
+   "greeting": {
+    "themes": [
+     "wealth"
+    ],
+    "style": "p"
+   }
+  },
+  {
+   "id": "t044",
+   "lang": "taigi",
+   "text": "歇睏一下",
+   "zh": "休息一下",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c05",
+    "mix": "先歇睏一下"
+   },
+   "greeting": {
+    "themes": [
+     "noon",
+     "weekend"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t045",
+   "lang": "taigi",
+   "text": "我欲辭頭路",
+   "zh": "我要辭職",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c05",
+    "mix": "我要辭頭路"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t046",
+   "lang": "taigi",
+   "text": "薪水傷少",
+   "zh": "薪水太少",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c05",
+    "mix": "薪水真的傷少"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t047",
+   "lang": "taigi",
+   "text": "氣死我",
+   "zh": "氣死我了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c06",
+    "mix": "真的氣死我"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t048",
+   "lang": "taigi",
+   "text": "毋插你",
+   "zh": "不理你",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c06",
+    "pun": "母插哩",
+    "mix": "哼，毋插你"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t049",
+   "lang": "taigi",
+   "text": "真受氣",
+   "zh": "很生氣",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c06",
+    "mix": "我真的真受氣"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t050",
+   "lang": "taigi",
+   "text": "鬱卒",
+   "zh": "鬱悶",
+   "tl": "ut-tsut",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c06",
+    "mix": "心情足鬱卒"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t051",
+   "lang": "taigi",
+   "text": "足煩",
+   "zh": "好煩",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c06",
+    "pun": "揪煩",
+    "mix": "真的足煩"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t052",
+   "lang": "taigi",
+   "text": "好膽莫走",
+   "zh": "有種別跑",
+   "tl": "Hó-tánn mài tsáu!",
+   "check": "example",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c06",
+    "pun": "厚膽麥走"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t053",
+   "lang": "taigi",
+   "text": "冤家",
+   "zh": "吵架",
+   "tl": "uan-ke",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c06",
+    "mix": "又在冤家"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t054",
+   "lang": "taigi",
+   "text": "你閣按呢",
+   "zh": "你又這樣",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c06",
+    "mix": "你又按呢"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t055",
+   "lang": "taigi",
+   "text": "莫插我",
+   "zh": "別管我",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c06",
+    "pun": "麥插哇",
+    "mix": "先別插我"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t056",
+   "lang": "taigi",
+   "text": "足古錐",
+   "zh": "好可愛",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c07",
+    "pun": "金勾錐",
+    "mix": "真的足古錐"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t057",
+   "lang": "taigi",
+   "text": "愛你",
+   "zh": "愛你",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c07",
+    "mix": "最愛你"
+   },
+   "greeting": {
+    "themes": [
+     "valentine",
+     "mother",
+     "father"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t058",
+   "lang": "taigi",
+   "text": "抱一下",
+   "zh": "抱一下",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c07",
+    "mix": "來抱一下"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t059",
+   "lang": "taigi",
+   "text": "陪我啦",
+   "zh": "陪我啦",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c07"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t060",
+   "lang": "taigi",
+   "text": "毋管啦",
+   "zh": "我不管啦",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c07",
+    "pun": "母管啦"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t061",
+   "lang": "taigi",
+   "text": "你上好",
+   "zh": "你最好了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c07"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t062",
+   "lang": "taigi",
+   "text": "想你矣",
+   "zh": "想你了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c07",
+    "mix": "好想你矣"
+   },
+   "greeting": {
+    "themes": [
+     "valentine",
+     "care"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t063",
+   "lang": "taigi",
+   "text": "好啦好啦",
+   "zh": "好啦好啦",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c07",
+    "pun": "吼啦吼啦"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t064",
+   "lang": "taigi",
+   "text": "我欲食",
+   "zh": "我要吃",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c07",
+    "pun": "哇欲呷",
+    "mix": "我要食"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t065",
+   "lang": "taigi",
+   "text": "莫煩惱",
+   "zh": "別擔心",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c08",
+    "pun": "麥煩惱",
+    "mix": "不要煩惱"
+   },
+   "greeting": {
+    "themes": [
+     "cheer"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t066",
+   "lang": "taigi",
+   "text": "你上讚",
+   "zh": "你最棒",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c08"
+   },
+   "greeting": {
+    "themes": [
+     "cheer"
+    ],
+    "style": "p"
+   }
+  },
+  {
+   "id": "t067",
+   "lang": "taigi",
+   "text": "慢慢仔來",
+   "zh": "慢慢來",
+   "tl": "",
+   "check": "example",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c08"
+   },
+   "greeting": {
+    "themes": [
+     "cheer",
+     "wisdom"
+    ],
+    "style": "z"
+   }
+  },
+  {
+   "id": "t068",
+   "lang": "taigi",
+   "text": "無要緊",
+   "zh": "沒關係",
+   "tl": "bô iàu-kín",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c08",
+    "mix": "沒事無要緊"
+   },
+   "greeting": {
+    "themes": [
+     "cheer"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t069",
+   "lang": "taigi",
+   "text": "我陪你",
+   "zh": "我陪你",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c08"
+   },
+   "greeting": {
+    "themes": [
+     "cheer",
+     "care"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t070",
+   "lang": "taigi",
+   "text": "一定會好",
+   "zh": "一定會好",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c08"
+   },
+   "greeting": {
+    "themes": [
+     "cheer"
+    ],
+    "style": "p"
+   }
+  },
+  {
+   "id": "t071",
+   "lang": "taigi",
+   "text": "你做會到",
+   "zh": "你做得到",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c08"
+   },
+   "greeting": {
+    "themes": [
+     "cheer"
+    ],
+    "style": "p"
+   }
+  },
+  {
+   "id": "t072",
+   "lang": "taigi",
+   "text": "莫驚",
+   "zh": "別怕",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c08",
+    "pun": "麥驚",
+    "mix": "不要驚"
+   },
+   "greeting": {
+    "themes": [
+     "cheer"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t073",
+   "lang": "taigi",
+   "text": "拍拚喔",
+   "zh": "加油喔",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c08"
+   },
+   "greeting": {
+    "themes": [
+     "cheer"
+    ],
+    "style": "p"
+   }
+  },
+  {
+   "id": "t074",
+   "lang": "taigi",
+   "text": "照顧家己",
+   "zh": "照顧自己",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c08",
+    "mix": "要照顧家己"
+   },
+   "greeting": {
+    "themes": [
+     "care",
+     "health"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t075",
+   "lang": "taigi",
+   "text": "多謝",
+   "zh": "謝謝",
+   "tl": "to-siā",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c09",
+    "mix": "多謝你喔"
+   },
+   "greeting": {
+    "themes": [
+     "thanks",
+     "mother",
+     "father"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t076",
+   "lang": "taigi",
+   "text": "感謝",
+   "zh": "感謝",
+   "tl": "kám-siā",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c09"
+   },
+   "greeting": {
+    "themes": [
+     "thanks"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t077",
+   "lang": "taigi",
+   "text": "歹勢啦",
+   "zh": "不好意思",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c09",
+    "pun": "拍謝啦",
+    "mix": "真的歹勢啦"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t078",
+   "lang": "taigi",
+   "text": "失禮",
+   "zh": "失禮了；對不起",
+   "tl": "sit-lé",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c09",
+    "mix": "真失禮"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t079",
+   "lang": "taigi",
+   "text": "勞力",
+   "zh": "謝謝（勞駕）",
+   "tl": "lóo-la̍t",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c09",
+    "mix": "勞力喔"
+   },
+   "greeting": {
+    "themes": [
+     "thanks"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "t080",
+   "lang": "taigi",
+   "text": "予你費氣",
+   "zh": "麻煩你了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c09"
+   },
+   "greeting": {
+    "themes": [
+     "thanks"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t081",
+   "lang": "taigi",
+   "text": "足感心",
+   "zh": "好感動",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c09",
+    "pun": "揪甘心",
+    "mix": "真的足感心"
+   },
+   "greeting": {
+    "themes": [
+     "thanks"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t082",
+   "lang": "taigi",
+   "text": "毋是故意的",
+   "zh": "不是故意的",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c09",
+    "pun": "母係故意ㄟ"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t083",
+   "lang": "taigi",
+   "text": "請原諒",
+   "zh": "請原諒",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c09"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t084",
+   "lang": "taigi",
+   "text": "好食",
+   "zh": "好吃",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10",
+    "pun": "厚呷",
+    "mix": "真的好食"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t085",
+   "lang": "taigi",
+   "text": "足好食",
+   "zh": "超好吃",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10",
+    "pun": "揪厚呷",
+    "mix": "超級足好食"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t086",
+   "lang": "taigi",
+   "text": "來去食",
+   "zh": "去吃吧",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10",
+    "pun": "來企呷",
+    "mix": "走，來去食"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t087",
+   "lang": "taigi",
+   "text": "食飯囉",
+   "zh": "吃飯囉",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10",
+    "pun": "呷崩囉"
+   },
+   "greeting": {
+    "themes": [
+     "noon"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "t088",
+   "lang": "taigi",
+   "text": "腹肚枵",
+   "zh": "肚子餓",
+   "tl": "pak-tóo-iau",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10",
+    "mix": "我腹肚枵矣"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t089",
+   "lang": "taigi",
+   "text": "食飽矣",
+   "zh": "吃飽了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t090",
+   "lang": "taigi",
+   "text": "閣一碗",
+   "zh": "再一碗",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10",
+    "mix": "老闆閣一碗"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t091",
+   "lang": "taigi",
+   "text": "啉茶",
+   "zh": "喝茶",
+   "tl": "lim tê",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10",
+    "mix": "來啉茶"
+   },
+   "greeting": {
+    "themes": [
+     "noon"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "t092",
+   "lang": "taigi",
+   "text": "來去夜市",
+   "zh": "去夜市",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t093",
+   "lang": "taigi",
+   "text": "出去耍",
+   "zh": "出去玩",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10",
+    "mix": "週末出去耍"
+   },
+   "greeting": {
+    "themes": [
+     "weekend"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "t094",
+   "lang": "taigi",
+   "text": "來去菜市仔",
+   "zh": "去菜市場",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t095",
+   "lang": "taigi",
+   "text": "頭家，算較俗咧",
+   "zh": "老闆，算便宜一點",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10",
+    "mix": "老闆，算較俗咧"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t096",
+   "lang": "taigi",
+   "text": "一斤偌濟？",
+   "zh": "一斤多少錢？",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t097",
+   "lang": "taigi",
+   "text": "俗閣大碗",
+   "zh": "便宜又大碗",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c10",
+    "pun": "俗擱大碗"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t098",
+   "lang": "taigi",
+   "text": "我欲睏矣",
+   "zh": "我要睡了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c11",
+    "pun": "哇欲睏啊"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t099",
+   "lang": "taigi",
+   "text": "懶屍",
+   "zh": "懶散",
+   "tl": "lán-si",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c11",
+    "mix": "今天足懶屍"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t100",
+   "lang": "taigi",
+   "text": "無愛振動",
+   "zh": "不想動",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c11",
+    "mix": "我就是無愛振動"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t101",
+   "lang": "taigi",
+   "text": "今仔日毋做",
+   "zh": "今天不做",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c11",
+    "mix": "今天毋做"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t102",
+   "lang": "taigi",
+   "text": "免啦",
+   "zh": "不用了啦",
+   "tl": "Bián--lah!",
+   "check": "example",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c11"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t103",
+   "lang": "taigi",
+   "text": "規工倒咧",
+   "zh": "整天躺著",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c11",
+    "mix": "週末規工倒咧"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t104",
+   "lang": "taigi",
+   "text": "睏飽才講",
+   "zh": "睡飽再說",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c11"
+   },
+   "greeting": {
+    "themes": [
+     "weekend",
+     "funny"
+    ],
+    "style": "f"
+   }
+  },
+  {
+   "id": "t105",
+   "lang": "taigi",
+   "text": "戇神",
+   "zh": "放空發呆",
+   "tl": "gōng-sîn",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c11",
+    "mix": "我先戇神一下"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t106",
+   "lang": "taigi",
+   "text": "莫吵我",
+   "zh": "別吵我",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c11",
+    "pun": "麥吵哇"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t107",
+   "lang": "taigi",
+   "text": "平安",
+   "zh": "平安",
+   "tl": "pîng-an",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c12"
+   },
+   "greeting": {
+    "themes": [
+     "health",
+     "_general"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t108",
+   "lang": "taigi",
+   "text": "身體勇健",
+   "zh": "身體健康",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c12",
+    "mix": "祝你身體勇健"
+   },
+   "greeting": {
+    "themes": [
+     "health",
+     "chongyang"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t109",
+   "lang": "taigi",
+   "text": "食百二",
+   "zh": "長命百歲",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c12",
+    "pun": "呷百二",
+    "mix": "祝你食百二"
+   },
+   "greeting": {
+    "themes": [
+     "birthday",
+     "chongyang",
+     "health"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t110",
+   "lang": "taigi",
+   "text": "出門愛細膩",
+   "zh": "出門要小心",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c12"
+   },
+   "greeting": {
+    "themes": [
+     "care",
+     "weather",
+     "qingming"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t111",
+   "lang": "taigi",
+   "text": "天寒愛穿衫",
+   "zh": "天冷要穿衣",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c12",
+    "mix": "天冷愛穿衫"
+   },
+   "greeting": {
+    "themes": [
+     "weather",
+     "winter"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t112",
+   "lang": "taigi",
+   "text": "愛食較濟咧",
+   "zh": "要多吃一點",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c12"
+   },
+   "greeting": {
+    "themes": [
+     "care"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t113",
+   "lang": "taigi",
+   "text": "早睏",
+   "zh": "早點睡",
+   "tl": "tsá-khùn",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c12",
+    "mix": "早點睏"
+   },
+   "greeting": {
+    "themes": [
+     "night"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t114",
+   "lang": "taigi",
+   "text": "歡喜就好",
+   "zh": "開心就好",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c12"
+   },
+   "greeting": {
+    "themes": [
+     "happy",
+     "funny"
+    ],
+    "style": "z"
+   }
+  },
+  {
+   "id": "t115",
+   "lang": "taigi",
+   "text": "好天",
+   "zh": "好天氣",
+   "tl": "hó-thinn",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c12",
+    "mix": "今天好天"
+   },
+   "greeting": {
+    "themes": [
+     "niceday",
+     "weather"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "t116",
+   "lang": "taigi",
+   "text": "呵咾",
+   "zh": "稱讚",
+   "tl": "o-ló",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c12",
+    "mix": "給你呵咾"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t117",
+   "lang": "taigi",
+   "text": "新年快樂",
+   "zh": "新年快樂",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c13"
+   },
+   "greeting": {
+    "themes": [
+     "newyear",
+     "cny"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t118",
+   "lang": "taigi",
+   "text": "恭喜發財",
+   "zh": "恭喜發財",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c13"
+   },
+   "greeting": {
+    "themes": [
+     "cny",
+     "newyear",
+     "wealth"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t119",
+   "lang": "taigi",
+   "text": "新正如意",
+   "zh": "新春如意",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c13"
+   },
+   "greeting": {
+    "themes": [
+     "cny"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t120",
+   "lang": "taigi",
+   "text": "年年有賰",
+   "zh": "年年有餘",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c13"
+   },
+   "greeting": {
+    "themes": [
+     "cny",
+     "wealth"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t121",
+   "lang": "taigi",
+   "text": "大趁錢",
+   "zh": "賺大錢",
+   "tl": "tuā-thàn-tsînn",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c13",
+    "mix": "祝你大趁錢"
+   },
+   "greeting": {
+    "themes": [
+     "wealth"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t122",
+   "lang": "taigi",
+   "text": "平安順序",
+   "zh": "平安順利",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c13"
+   },
+   "greeting": {
+    "themes": [
+     "wish",
+     "_general",
+     "newyear"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t123",
+   "lang": "taigi",
+   "text": "好年冬",
+   "zh": "豐收好年",
+   "tl": "hó-nî-tang",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c13"
+   },
+   "greeting": {
+    "themes": [
+     "cny"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t124",
+   "lang": "taigi",
+   "text": "生日快樂",
+   "zh": "生日快樂",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c13"
+   },
+   "greeting": {
+    "themes": [
+     "birthday"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "t125",
+   "lang": "taigi",
+   "text": "中秋節快樂",
+   "zh": "中秋節快樂",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c13"
+   },
+   "greeting": {
+    "themes": [
+     "midautumn"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t126",
+   "lang": "taigi",
+   "text": "萬事如意",
+   "zh": "萬事如意",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c13"
+   },
+   "greeting": {
+    "themes": [
+     "wish",
+     "_general"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "t127",
+   "lang": "taigi",
+   "text": "足龜毛",
+   "zh": "很龜毛",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "pun": "揪龜毛",
+    "mix": "你真的足龜毛"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t128",
+   "lang": "taigi",
+   "text": "起毛䆀",
+   "zh": "不爽",
+   "tl": "khí-moo bái",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "mix": "今天起毛䆀"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t129",
+   "lang": "taigi",
+   "text": "白目",
+   "zh": "白目；不識相",
+   "tl": "pe̍h-ba̍k",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t130",
+   "lang": "taigi",
+   "text": "毋通",
+   "zh": "不行；不可以",
+   "tl": "m̄-thang",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "pun": "母湯",
+    "mix": "這樣毋通啦"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t131",
+   "lang": "taigi",
+   "text": "烏白來",
+   "zh": "亂來",
+   "tl": "oo-pe̍h-lâi",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "pun": "歐北來",
+    "mix": "不要烏白來"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t132",
+   "lang": "taigi",
+   "text": "媠",
+   "zh": "漂亮",
+   "tl": "suí",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "pun": "水",
+    "mix": "今天真媠"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t133",
+   "lang": "taigi",
+   "text": "足讚",
+   "zh": "超讚",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "pun": "揪讚",
+    "mix": "真的足讚"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t134",
+   "lang": "taigi",
+   "text": "真的抑假的",
+   "zh": "真的假的",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "pun": "真ㄟ假ㄟ"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t135",
+   "lang": "taigi",
+   "text": "拚矣",
+   "zh": "拚了",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "pun": "拚啊",
+    "mix": "衝啦拚矣"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t136",
+   "lang": "taigi",
+   "text": "有夠衰",
+   "zh": "有夠倒楣",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "mix": "今天有夠衰"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t137",
+   "lang": "taigi",
+   "text": "厚工",
+   "zh": "費工；麻煩",
+   "tl": "kāu-kang",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "mix": "真的厚工"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t138",
+   "lang": "taigi",
+   "text": "鬥陣",
+   "zh": "一起；作伴",
+   "tl": "tàu-tīn",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "mix": "我們鬥陣"
+   },
+   "greeting": {
+    "themes": [
+     "valentine"
+    ],
+    "style": "w"
+   }
+  },
+  {
+   "id": "t139",
+   "lang": "taigi",
+   "text": "臺灣上讚",
+   "zh": "台灣最棒",
+   "tl": "",
+   "check": "manual",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c14",
+    "mix": "台灣上讚",
+    "note": "「臺」為教育部推薦用字；比對用的開放資料未單獨收錄此字，已人工確認。"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t140",
+   "lang": "taigi",
+   "text": "食果子拜樹頭",
+   "zh": "飲水思源，不忘本",
+   "tl": "",
+   "check": "words",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": {
+    "themes": [
+     "wisdom",
+     "thanks",
+     "qingming"
+    ],
+    "style": "z"
+   }
+  },
+  {
+   "id": "t141",
+   "lang": "taigi",
+   "text": "歹竹出好筍。",
+   "zh": "環境不好也能成材",
+   "tl": "Pháinn tik tshut hó sún. ",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t142",
+   "lang": "taigi",
+   "text": "人兩跤，錢四跤。",
+   "zh": "賺錢辛苦不容易",
+   "tl": "Lâng nn̄g kha, tsînn sì kha. ",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t143",
+   "lang": "taigi",
+   "text": "一兼二顧，摸蜊仔兼洗褲。",
+   "zh": "一舉兩得",
+   "tl": "It kiam jī kòo, bong lâ-á kiam sé khòo. ",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t144",
+   "lang": "taigi",
+   "text": "食米毋知米價。",
+   "zh": "只會享受不知疾苦",
+   "tl": "Tsia̍h bí m̄ tsai bí kè. ",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t145",
+   "lang": "taigi",
+   "text": "天公疼戇人。",
+   "zh": "老天爺疼老實人",
+   "tl": "Thinn-kong thiànn gōng-lâng. ",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": {
+    "themes": [
+     "wisdom"
+    ],
+    "style": "z"
+   }
+  },
+  {
+   "id": "t146",
+   "lang": "taigi",
+   "text": "戲棚跤徛久就是你的。",
+   "zh": "堅持久了就會成功",
+   "tl": "Hì-pênn kha khiā kú tō sī lí ê. ",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": {
+    "themes": [
+     "cheer",
+     "wisdom"
+    ],
+    "style": "z"
+   }
+  },
+  {
+   "id": "t147",
+   "lang": "taigi",
+   "text": "食好鬥相報。",
+   "zh": "好東西要分享",
+   "tl": "Tsia̍h hó tàu sio-pò. ",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": {
+    "themes": [
+     "wisdom"
+    ],
+    "style": "z"
+   }
+  },
+  {
+   "id": "t148",
+   "lang": "taigi",
+   "text": "臺灣錢淹跤目。",
+   "zh": "台灣遍地是機會",
+   "tl": "Tâi-uân tsînn, im kha-ba̍k. ",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t149",
+   "lang": "taigi",
+   "text": "做牛著拖，做人著磨。",
+   "zh": "做人就得吃苦磨練",
+   "tl": "Tsò gû tio̍h thua, tsò-lâng tio̍h buâ. ",
+   "check": "headword",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": null
+  },
+  {
+   "id": "t150",
+   "lang": "taigi",
+   "text": "毋通食緊挵破碗",
+   "zh": "欲速則不達",
+   "tl": "",
+   "check": "example",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": {
+    "themes": [
+     "wisdom"
+    ],
+    "style": "z"
+   }
+  },
+  {
+   "id": "t151",
+   "lang": "taigi",
+   "text": "輸人毋輸陣",
+   "zh": "輸人不能輸氣勢",
+   "tl": "",
+   "check": "example",
+   "origin": "sticker-studio v1.4.1（commit deeea0e）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "sticker": {
+    "cat": "c15"
+   },
+   "greeting": {
+    "themes": [
+     "cheer"
+    ],
+    "style": "p"
+   }
+  },
+  {
+   "id": "tx01",
+   "lang": "taigi",
+   "text": "𠢕早",
+   "zh": "早安。問候語。",
+   "tl": "gâu-tsá",
+   "check": "headword",
+   "origin": "greeting-studio v1.0.2（教育部辭典詞目補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "greeting": {
+    "themes": [
+     "morning"
+    ],
+    "style": "s"
+   },
+   "note": "含 Unicode 擴充 B 區罕用字，部分手機缺字；長輩圖工作室會偵測並建議改用辭典異用字「賢早」。"
+  },
+  {
+   "id": "tx02",
+   "lang": "taigi",
+   "text": "歇睏日",
+   "zh": "假日",
+   "tl": "hioh-khùn-ji̍t/hioh-khùn-li̍t",
+   "check": "headword",
+   "origin": "greeting-studio v1.0.2（教育部辭典詞目補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "greeting": {
+    "themes": [
+     "weekend"
+    ],
+    "style": "s"
+   }
+  },
+  {
+   "id": "tx03",
+   "lang": "taigi",
+   "text": "五日節",
+   "zh": "端午節",
+   "tl": "Gōo-ji̍t-tseh/Gōo-li̍t-tsueh",
+   "check": "headword",
+   "origin": "greeting-studio v1.0.2（教育部辭典詞目補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "greeting": {
+    "themes": [
+     "dragonboat"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "tx04",
+   "lang": "taigi",
+   "text": "元宵",
+   "zh": "元宵節",
+   "tl": "Guân-siau",
+   "check": "headword",
+   "origin": "greeting-studio v1.0.2（教育部辭典詞目補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "greeting": {
+    "themes": [
+     "lantern"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "tx05",
+   "lang": "taigi",
+   "text": "中秋",
+   "zh": "中秋節",
+   "tl": "Tiong-tshiu",
+   "check": "headword",
+   "origin": "greeting-studio v1.0.2（教育部辭典詞目補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "greeting": {
+    "themes": [
+     "midautumn"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "tx06",
+   "lang": "taigi",
+   "text": "重陽節",
+   "zh": "重陽節",
+   "tl": "Tiông-iông-tseh/Tiông-iông-tsueh",
+   "check": "headword",
+   "origin": "greeting-studio v1.0.2（教育部辭典詞目補充）",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "greeting": {
+    "themes": [
+     "chongyang"
+    ],
+    "style": "t"
+   }
+  },
+  {
+   "id": "tg001",
+   "lang": "taigi",
+   "text": "𠢕早，祝你今仔日平安順序。",
+   "zh": "早安，祝你今天平安順利。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "morning"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg002",
+   "lang": "taigi",
+   "text": "𠢕早，早起頓食了未？",
+   "zh": "早安，早餐吃了沒？",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "morning"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg003",
+   "lang": "taigi",
+   "text": "透早心情好，規工攏順序。",
+   "zh": "一早心情好，整天都順利。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "morning"
+    ],
+    "style": "p"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg004",
+   "lang": "taigi",
+   "text": "𠢕早！日頭都起來矣，你嘛緊起來喔！",
+   "zh": "早安！太陽都起來了，你也快起床喔！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "morning"
+    ],
+    "style": "f"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg005",
+   "lang": "taigi",
+   "text": "中晝食飽，歇一下仔。",
+   "zh": "中午吃飽，休息一下。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "noon"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg006",
+   "lang": "taigi",
+   "text": "中晝矣，食飽未？",
+   "zh": "中午了，吃飽了嗎？",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "noon"
+    ],
+    "style": "s"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg007",
+   "lang": "taigi",
+   "text": "歇晝一下，下晡較有精神。",
+   "zh": "午休一下，下午比較有精神。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "noon"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg008",
+   "lang": "taigi",
+   "text": "下晡嘛順順利利。",
+   "zh": "下午也順順利利。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "noon"
+    ],
+    "style": "p"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg009",
+   "lang": "taigi",
+   "text": "暗安，睏一个好眠。",
+   "zh": "晚安，睡個好覺。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "night"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg010",
+   "lang": "taigi",
+   "text": "今仔日辛苦矣，早睏喔。",
+   "zh": "今天辛苦了，早點睡喔。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "night"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg011",
+   "lang": "taigi",
+   "text": "暗安，明仔載閣是好日子。",
+   "zh": "晚安，明天又是好日子。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "night"
+    ],
+    "style": "p"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg012",
+   "lang": "taigi",
+   "text": "手機仔嘛愛歇睏，咱嘛來去睏。",
+   "zh": "手機也要休息，我們也去睡吧。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "night"
+    ],
+    "style": "f"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg013",
+   "lang": "taigi",
+   "text": "祝你今仔日心情好。",
+   "zh": "祝你今天心情好。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "niceday"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg014",
+   "lang": "taigi",
+   "text": "好心情，好日子。",
+   "zh": "好心情，好日子。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "niceday"
+    ],
+    "style": "p"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg015",
+   "lang": "taigi",
+   "text": "願你今仔日歡歡喜喜。",
+   "zh": "願你今天開開心心。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "niceday"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg016",
+   "lang": "taigi",
+   "text": "歇睏日，好好仔歇睏。",
+   "zh": "假日好好休息。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "weekend"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg017",
+   "lang": "taigi",
+   "text": "歇睏日佮厝內人鬥陣出去行行咧。",
+   "zh": "假日和家人一起出去走走。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "weekend"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg018",
+   "lang": "taigi",
+   "text": "歇睏日：食予飽、睏予飽、笑予飽。",
+   "zh": "假日：吃飽、睡飽、笑飽。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "weekend"
+    ],
+    "style": "f"
+   },
+   "check": "pending",
+   "autoCheck": "manual",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg019",
+   "lang": "taigi",
+   "text": "拜一𠢕早，這禮拜嘛愛拍拚喔！",
+   "zh": "星期一早安，這星期也要加油喔！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd1"
+    ],
+    "style": "p"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg020",
+   "lang": "taigi",
+   "text": "拜一，祝你這禮拜攏順序。",
+   "zh": "星期一，祝你這星期都順利。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd1"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg021",
+   "lang": "taigi",
+   "text": "拜一𠢕早！",
+   "zh": "星期一早安！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd1"
+    ],
+    "style": "s"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg022",
+   "lang": "taigi",
+   "text": "拜二𠢕早，身體健康上要緊。",
+   "zh": "星期二早安，身體健康最重要。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd2"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg023",
+   "lang": "taigi",
+   "text": "拜二，慢慢仔來，免著急。",
+   "zh": "星期二，慢慢來，不用急。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd2"
+    ],
+    "style": "z"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg024",
+   "lang": "taigi",
+   "text": "拜二𠢕早！",
+   "zh": "星期二早安！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd2"
+    ],
+    "style": "s"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg025",
+   "lang": "taigi",
+   "text": "拜三𠢕早，一禮拜過一半矣，加油！",
+   "zh": "星期三早安，一週過一半了，加油！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd3"
+    ],
+    "style": "p"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg026",
+   "lang": "taigi",
+   "text": "拜三，啉一杯茶，歇一下仔。",
+   "zh": "星期三，喝杯茶，休息一下。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd3"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg027",
+   "lang": "taigi",
+   "text": "拜三𠢕早！",
+   "zh": "星期三早安！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd3"
+    ],
+    "style": "s"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg028",
+   "lang": "taigi",
+   "text": "拜四𠢕早，好運一直來。",
+   "zh": "星期四早安，好運一直來。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd4"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg029",
+   "lang": "taigi",
+   "text": "拜四，愛會記得啉水喔。",
+   "zh": "星期四，要記得喝水喔。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd4"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg030",
+   "lang": "taigi",
+   "text": "拜四𠢕早！",
+   "zh": "星期四早安！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd4"
+    ],
+    "style": "s"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg031",
+   "lang": "taigi",
+   "text": "拜五𠢕早，歇睏日欲到矣！",
+   "zh": "星期五早安，假日快到了！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd5"
+    ],
+    "style": "p"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg032",
+   "lang": "taigi",
+   "text": "拜五，辛苦一禮拜，愛好好仔歇睏。",
+   "zh": "星期五，辛苦一週，要好好休息。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd5"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg033",
+   "lang": "taigi",
+   "text": "拜五𠢕早！",
+   "zh": "星期五早安！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd5"
+    ],
+    "style": "s"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg034",
+   "lang": "taigi",
+   "text": "拜六𠢕早，歇睏日快樂！",
+   "zh": "星期六早安，假日快樂！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd6"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg035",
+   "lang": "taigi",
+   "text": "拜六睏甲自然精神，上好命。",
+   "zh": "星期六睡到自然醒，最好命。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd6"
+    ],
+    "style": "f"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg036",
+   "lang": "taigi",
+   "text": "拜六𠢕早！",
+   "zh": "星期六早安！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd6"
+    ],
+    "style": "s"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg037",
+   "lang": "taigi",
+   "text": "禮拜日𠢕早，好好仔歇睏。",
+   "zh": "星期日早安，好好休息。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd7"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg038",
+   "lang": "taigi",
+   "text": "禮拜日，祝你厝內大細攏平安。",
+   "zh": "星期日，祝你全家大小都平安。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd7"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg039",
+   "lang": "taigi",
+   "text": "禮拜日𠢕早！",
+   "zh": "星期日早安！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wd7"
+    ],
+    "style": "s"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg040",
+   "lang": "taigi",
+   "text": "好額毋值著會食，好命毋值著勇健。",
+   "zh": "富有不如能享口福，命好不如身體健康。",
+   "tl": "Hó-gia̍h m̄-ta̍t-tio̍h ē tsia̍h, hó miā m̄-ta̍t-tio̍h ióng-kiānn. ",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "health"
+    ],
+    "style": "z"
+   },
+   "check": "headword",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "note": "俗諺詞目"
+  },
+  {
+   "id": "tg041",
+   "lang": "taigi",
+   "text": "祝你身體勇健，平安順序。",
+   "zh": "祝你身體健康，平安順利。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "health"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg042",
+   "lang": "taigi",
+   "text": "愛顧身體，三頓愛食予飽。",
+   "zh": "要照顧身體，三餐要吃飽。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "health"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg043",
+   "lang": "taigi",
+   "text": "食百二，勇健閣長壽。",
+   "zh": "活到一百二十歲，健康又長壽。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "health"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg044",
+   "lang": "taigi",
+   "text": "好食睏，就是福氣。",
+   "zh": "吃得下、睡得好，就是福氣。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "health"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg045",
+   "lang": "taigi",
+   "text": "歡歡喜喜一工，煩煩惱惱也一工。",
+   "zh": "快樂也是過一天，憂愁也是過一天。",
+   "tl": "Huann-huann-hí-hí tsi̍t kang, huân-huân-ló-ló iā tsi̍t kang. ",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "happy"
+    ],
+    "style": "z"
+   },
+   "check": "headword",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "note": "俗諺詞目"
+  },
+  {
+   "id": "tg046",
+   "lang": "taigi",
+   "text": "祝福你幸福美滿。",
+   "zh": "祝福你幸福美滿。",
+   "tl": "Tsiok-hok lí hīng-hok bí-buán.",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "happy"
+    ],
+    "style": "w"
+   },
+   "check": "example",
+   "source": {
+    "name": "教育部臺灣台語常用詞辭典",
+    "url": "https://sutian.moe.edu.tw/",
+    "dataset": "g0v/moedict-data-twblg dict-twblg.json（CC BY-ND 3.0 TW）"
+   },
+   "note": "辭典例句，本身就是祝福語"
+  },
+  {
+   "id": "tg047",
+   "lang": "taigi",
+   "text": "逐工歡喜！",
+   "zh": "每天開心！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "happy"
+    ],
+    "style": "s"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg048",
+   "lang": "taigi",
+   "text": "祝你逐工歡頭喜面。",
+   "zh": "祝你每天歡天喜地。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "happy"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg049",
+   "lang": "taigi",
+   "text": "笑咍咍，日子較好過。",
+   "zh": "笑呵呵，日子比較好過。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "happy"
+    ],
+    "style": "f"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg050",
+   "lang": "taigi",
+   "text": "多謝你！",
+   "zh": "謝謝你！",
+   "tl": "To-siā--lí!",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "thanks"
+    ],
+    "style": "s"
+   },
+   "check": "pending",
+   "autoCheck": "example",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg051",
+   "lang": "taigi",
+   "text": "感謝你一直佇咧。",
+   "zh": "感謝你一直都在。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "thanks"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg052",
+   "lang": "taigi",
+   "text": "有你佇咧，真好。",
+   "zh": "有你在，真好。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "thanks"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg053",
+   "lang": "taigi",
+   "text": "知足感恩，福氣就來。",
+   "zh": "知足感恩，福氣就來。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "thanks"
+    ],
+    "style": "z"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg054",
+   "lang": "taigi",
+   "text": "萬事如意，心想事成。",
+   "zh": "萬事如意，心想事成。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wish"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg055",
+   "lang": "taigi",
+   "text": "祝你代誌攏順序。",
+   "zh": "祝你事事順利。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wish"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg056",
+   "lang": "taigi",
+   "text": "順順利利，好運綴你來。",
+   "zh": "順順利利，好運跟著你。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wish"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg057",
+   "lang": "taigi",
+   "text": "祝你趁大錢，好額閣好命。",
+   "zh": "祝你賺大錢，富有又好命。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wealth"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg058",
+   "lang": "taigi",
+   "text": "錢袋仔一工比一工較飽。",
+   "zh": "錢包一天比一天更飽。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wealth"
+    ],
+    "style": "f"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg059",
+   "lang": "taigi",
+   "text": "生理興旺，趁錢順序。",
+   "zh": "生意興旺，賺錢順利。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wealth"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg060",
+   "lang": "taigi",
+   "text": "加油！你一定做會到。",
+   "zh": "加油！你一定做得到。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "cheer"
+    ],
+    "style": "p"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg061",
+   "lang": "taigi",
+   "text": "拍拚就有希望。",
+   "zh": "努力就有希望。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "cheer"
+    ],
+    "style": "p"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg062",
+   "lang": "taigi",
+   "text": "莫煩惱，阮攏佇你身軀邊。",
+   "zh": "別煩惱，我們都在你身邊。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "cheer"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg063",
+   "lang": "taigi",
+   "text": "生日快樂，食百二！",
+   "zh": "生日快樂，長命百歲！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "birthday"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg064",
+   "lang": "taigi",
+   "text": "祝你生日快樂，逐工歡喜。",
+   "zh": "祝你生日快樂，每天開心。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "birthday"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg065",
+   "lang": "taigi",
+   "text": "祝你福氣滿滿，身體勇健。",
+   "zh": "祝你福氣滿滿，身體健康。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "birthday"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg066",
+   "lang": "taigi",
+   "text": "真久無看著你，你好無？",
+   "zh": "好久不見，你好嗎？",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "care"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg067",
+   "lang": "taigi",
+   "text": "愛會記得啉水喔。",
+   "zh": "要記得喝水喔。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "care"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg068",
+   "lang": "taigi",
+   "text": "有閒來泡茶開講。",
+   "zh": "有空來泡茶聊天。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "care"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg069",
+   "lang": "taigi",
+   "text": "天氣熱，愛加啉水。",
+   "zh": "天氣熱，要多喝水。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "weather"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg070",
+   "lang": "taigi",
+   "text": "落雨天，出門愛紮雨傘。",
+   "zh": "下雨天，出門要帶雨傘。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "weather"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg071",
+   "lang": "taigi",
+   "text": "天氣變化大，愛細膩，莫寒著。",
+   "zh": "天氣變化大，要小心，別著涼。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "weather"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg072",
+   "lang": "taigi",
+   "text": "食予飽，睏予飽，煩惱攏走了了。",
+   "zh": "吃飽睡飽，煩惱全跑光。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "funny"
+    ],
+    "style": "f"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg073",
+   "lang": "taigi",
+   "text": "笑一下，少年十歲。",
+   "zh": "笑一笑，年輕十歲。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "funny"
+    ],
+    "style": "f"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg074",
+   "lang": "taigi",
+   "text": "今仔日的任務：歡喜就好。",
+   "zh": "今天的任務：開心就好。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "funny"
+    ],
+    "style": "f"
+   },
+   "check": "pending",
+   "autoCheck": "manual",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg075",
+   "lang": "taigi",
+   "text": "慢慢仔來，較緊。",
+   "zh": "慢慢來，比較快。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wisdom"
+    ],
+    "style": "z"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg076",
+   "lang": "taigi",
+   "text": "知足常樂。",
+   "zh": "知足常樂。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wisdom"
+    ],
+    "style": "z"
+   },
+   "check": "pending",
+   "autoCheck": "manual",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg077",
+   "lang": "taigi",
+   "text": "平安就是福。",
+   "zh": "平安就是福。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wisdom"
+    ],
+    "style": "z"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg078",
+   "lang": "taigi",
+   "text": "心肝放予開，日子就好過。",
+   "zh": "心胸放開，日子就好過。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "wisdom"
+    ],
+    "style": "z"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg079",
+   "lang": "taigi",
+   "text": "新年快樂，恭喜發財！",
+   "zh": "新年快樂，恭喜發財！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "newyear"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg080",
+   "lang": "taigi",
+   "text": "新的一年，平安順序。",
+   "zh": "新的一年，平安順利。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "newyear"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg081",
+   "lang": "taigi",
+   "text": "恭喜發財，新年快樂！",
+   "zh": "恭喜發財，新年快樂！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "cny"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg082",
+   "lang": "taigi",
+   "text": "新正如意，年年有餘。",
+   "zh": "新年如意，年年有餘。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "cny"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "manual",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg083",
+   "lang": "taigi",
+   "text": "過年團圓，厝內大細攏平安。",
+   "zh": "過年團圓，全家大小都平安。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "cny"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg084",
+   "lang": "taigi",
+   "text": "元宵節快樂！",
+   "zh": "元宵節快樂！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "lantern"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg085",
+   "lang": "taigi",
+   "text": "食圓仔，人團圓。",
+   "zh": "吃湯圓，人團圓。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "lantern"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg086",
+   "lang": "taigi",
+   "text": "清明掛紙，飲水思源。",
+   "zh": "清明掃墓，飲水思源。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "qingming"
+    ],
+    "style": "z"
+   },
+   "check": "pending",
+   "autoCheck": "manual",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg087",
+   "lang": "taigi",
+   "text": "清明培墓，路裡愛細膩。",
+   "zh": "清明掃墓，路上要小心。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "qingming"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "manual",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg088",
+   "lang": "taigi",
+   "text": "五日節快樂！",
+   "zh": "端午節快樂！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "dragonboat"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg089",
+   "lang": "taigi",
+   "text": "食粽，保平安。",
+   "zh": "吃粽子，保平安。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "dragonboat"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg090",
+   "lang": "taigi",
+   "text": "月娘圓圓，人嘛團圓。",
+   "zh": "月亮圓圓，人也團圓。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "midautumn"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg091",
+   "lang": "taigi",
+   "text": "重陽節快樂，食百二！",
+   "zh": "重陽節快樂，長命百歲！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "chongyang"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg092",
+   "lang": "taigi",
+   "text": "祝序大人身體勇健。",
+   "zh": "祝父母身體健康。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "chongyang"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg093",
+   "lang": "taigi",
+   "text": "冬節食圓仔，加一歲。",
+   "zh": "冬至吃湯圓，多一歲。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "winter"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg094",
+   "lang": "taigi",
+   "text": "冬節到矣，愛穿予燒。",
+   "zh": "冬至到了，要穿暖和。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "winter"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg095",
+   "lang": "taigi",
+   "text": "母親節快樂，阿母辛苦矣！",
+   "zh": "母親節快樂，媽媽辛苦了！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "mother"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg096",
+   "lang": "taigi",
+   "text": "阿母，我愛你。",
+   "zh": "媽媽，我愛你。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "mother"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg097",
+   "lang": "taigi",
+   "text": "父親節快樂，阿爸辛苦矣！",
+   "zh": "父親節快樂，爸爸辛苦了！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "father"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg098",
+   "lang": "taigi",
+   "text": "阿爸，多謝你。",
+   "zh": "爸爸，謝謝你。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "father"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg099",
+   "lang": "taigi",
+   "text": "聖誕節快樂！",
+   "zh": "聖誕節快樂！",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "xmas"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "manual",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg100",
+   "lang": "taigi",
+   "text": "祝你聖誕節平安歡喜。",
+   "zh": "祝你聖誕節平安快樂。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "xmas"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "manual",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg101",
+   "lang": "taigi",
+   "text": "情人節快樂，有你真好。",
+   "zh": "情人節快樂，有你真好。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "valentine"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg102",
+   "lang": "taigi",
+   "text": "牽手一世人。",
+   "zh": "牽手一輩子。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "valentine"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg103",
+   "lang": "taigi",
+   "text": "祝你平安順序，身體勇健。",
+   "zh": "祝你平安順利，身體健康。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "_general"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg104",
+   "lang": "taigi",
+   "text": "祝你佮厝內人攏平安。",
+   "zh": "祝你和家人都平安。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "_general"
+    ],
+    "style": "w"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  },
+  {
+   "id": "tg105",
+   "lang": "taigi",
+   "text": "好運一直來。",
+   "zh": "好運一直來。",
+   "tl": "",
+   "origin": "greeting-studio v1.0.1",
+   "greeting": {
+    "themes": [
+     "_general"
+    ],
+    "style": "t"
+   },
+   "check": "pending",
+   "autoCheck": "words",
+   "source": {
+    "name": "開發者依教育部辭典推薦用字撰寫（未經母語者覆核）",
+    "url": "https://sutian.moe.edu.tw/"
+   }
+  }
+ ]
+}
