@@ -1,4 +1,4 @@
-# 日日好圖｜baihua 長輩圖工作室（baihua Greeting Studio）V1.1.1
+# 日日好圖｜baihua 長輩圖工作室（baihua Greeting Studio）V1.2.0
 
 > 簡單點一點，每天送祝福。｜白話實驗室出品
 
@@ -108,6 +108,10 @@ python3 -m http.server 8000
 - 網站不會呼叫任何 AI API，也不會假裝已經產生圖片。
 
 ---
+
+## 四之零、Android App（APK）
+
+見 **ANDROID.md**：GitHub 會自動打包，試用者從 Releases 下載 `rrht.apk` 安裝。
 
 ## 四之一、App（PWA）說明
 

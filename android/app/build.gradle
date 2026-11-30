@@ -1,0 +1,44 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'tw.baihua.rrht'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'tw.baihua.rrht'
+        minSdk 24
+        targetSdk 34
+        versionCode 120
+        versionName '1.2.0'
+    }
+
+    /* 試用版簽章：金鑰放在專案裡，讓每次自動打包出來的 APK 都能「覆蓋安裝」更新。
+     * 這把金鑰是公開的，只適合試用分享；要上架 Google Play 時，請另外建立私人金鑰。 */
+    signingConfigs {
+        trial {
+            storeFile file('trial.keystore')
+            storePassword 'rrht-trial'
+            keyAlias 'rrht'
+            keyPassword 'rrht-trial'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.trial
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.11.0'
+    implementation 'androidx.core:core:1.13.1'
+}

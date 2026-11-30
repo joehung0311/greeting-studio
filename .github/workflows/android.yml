@@ -1,0 +1,62 @@
+# 日日好圖：自動打包 Android App（APK）
+# 每次推送到 main，GitHub 會把網站檔案包進 Android App，並更新「Android 試用版」下載頁。
+name: 打包 Android App
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-apk
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: 把網站檔案放進 App
+        run: |
+          WWW=android/app/src/main/assets/www
+          rm -rf "$WWW" && mkdir -p "$WWW"
+          cp -r index.html manifest.webmanifest css js assets "$WWW"/
+
+      - name: 打包 APK
+        working-directory: android
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: 整理檔名
+        run: |
+          VER=$(grep versionName android/app/build.gradle | sed -E "s/.*'(.*)'.*/\1/")
+          cp android/app/build/outputs/apk/release/app-release.apk rrht.apk
+          cp rrht.apk "rrht-v${VER}.apk"
+          echo "VER=$VER" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rrht-apk
+          path: rrht*.apk
+
+      - name: 更新「Android 試用版」下載頁
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete android-latest --yes --cleanup-tag || true
+          gh release create android-latest rrht.apk "rrht-v${VER}.apk" \
+            --title "日日好圖 Android 試用版 v${VER}" \
+            --notes "下載 rrht.apk，用 Android 手機打開安裝。第一次安裝時，手機會詢問是否允許安裝「不明來源」的 App，請選允許。iPhone 無法安裝 APK。" \
+            --latest

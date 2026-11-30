@@ -2,6 +2,7 @@
 (function () {
   const { h, toast } = BH.UI;
   const ua = navigator.userAgent || '';
+  const inApp0 = !!window.AndroidBridge; /* 已經是 Android App，不需要安裝說明與離線快取 */
   const inFrame = (() => { try { return window.top !== window.self; } catch (e) { return true; } })();
   const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   const isIOS = BH.UI.isIOS;
@@ -12,7 +13,7 @@
   let deferred = null;
 
   /* 1. 離線快取 */
-  const canSW = 'serviceWorker' in navigator && !inFrame &&
+  const canSW = 'serviceWorker' in navigator && !inFrame && !inApp0 &&
     (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1');
   if (canSW) {
     window.addEventListener('load', () => {
@@ -38,7 +39,7 @@
     const box = document.getElementById('installBox');
     if (!box) return;
     box.innerHTML = '';
-    if (standalone || inFrame) { box.hidden = true; return; }
+    if (standalone || inFrame || inApp0) { box.hidden = true; return; }
     box.hidden = false;
     const title = h('h2', null, '📲 把「日日好圖」放到手機桌面');
     const lead = h('p', null, '放到桌面後，像 App 一樣點圖示就能打開，沒有網路也能用現成底圖做圖。');

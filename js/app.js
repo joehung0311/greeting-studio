@@ -36,6 +36,7 @@
     setTimeout(() => { if (btn.dataset.armed === '1') { btn.dataset.armed = ''; btn.textContent = btn.dataset.old; } }, 5000);
   }
   async function copyText(text) {
+    if (window.AndroidBridge) { try { if (window.AndroidBridge.copyText(text)) return true; } catch (e) {} }
     try {
       if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); return true; }
     } catch (e) { /* 改用備用方式 */ }
@@ -687,7 +688,7 @@
         h('img', { src: u, alt: rec.title || '祝福圖', loading: 'lazy' }),
         h('div', { class: 'g-meta' }, `${d.getFullYear()}/${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}｜${rec.title || ''}`),
         h('div', { class: 'g-actions' },
-          h('button', { type: 'button', class: 'btn', onclick: async () => { try { const r = await downloadBlob(rec.blob, `baihua-祝福圖-${stamp()}.png`); toast(r === 'declined' ? '已取消下載。' : '✅ 已開始下載。'); } catch (e) { toast('❌ 下載沒有成功，請再試一次。', true); } } }, '⬇️ 下載'),
+          h('button', { type: 'button', class: 'btn', onclick: async () => { try { const r = await downloadBlob(rec.blob, `baihua-祝福圖-${stamp()}.png`); toast(r === 'declined' ? '已取消下載。' : r === 'gallery' ? '✅ 已存到手機相簿的「日日好圖」資料夾。' : r === 'shared' ? '請在分享選單選擇要存到哪裡。' : '✅ 已開始下載。'); } catch (e) { toast('❌ 下載沒有成功，請再試一次。', true); } } }, '⬇️ 下載'),
           h('button', { type: 'button', class: 'btn btn-sage', onclick: async () => { await BH.Editor.loadRecord(rec); persist(); location.hash = '#editor'; } }, '✏️ 重新編輯'),
           h('button', { type: 'button', class: 'btn btn-danger wide', onclick: ev => twoTap(ev.currentTarget, '再按一次確定刪除', async () => {
             try { await BH.Store.deleteImage(rec.id); toast('🗑️ 已刪除這張圖片。'); } catch (e) { toast('刪除沒有成功，請再試一次。', true); }

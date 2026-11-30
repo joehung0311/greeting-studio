@@ -1,5 +1,19 @@
 # 修改紀錄
 
+## V1.2.0（2026-11-30）Android App（APK）
+
+- 新增 `android/`：日日好圖 Android App。把網站檔案包在 App 裡，**不用連到網站也能開**（前往 ChatGPT／Gemini 仍需要網路）。
+- App 專屬功能（網頁偵測到 `window.AndroidBridge` 時啟用）：
+  - 「存成 PNG／JPG」直接存到手機相簿的「日日好圖」資料夾（Android 10 以上；Android 9 以下改用分享選單）
+  - 「直接分享」打開手機分享選單，可直接傳 LINE
+  - 複製繪圖指令改用手機剪貼簿，更穩定
+  - 選照片、按「前往 ChatGPT／Gemini」會打開手機的相簿和瀏覽器
+  - 首頁不再顯示「放到手機桌面」說明
+- 新增 `.github/workflows/android.yml`：每次推送到 main，GitHub 自動打包 APK，更新「Android 試用版」下載頁（Releases → android-latest）。
+- App 圖示使用「日日好圖」插畫（含 Android 自適應圖示）。
+- 試用版簽章金鑰 `android/app/trial.keystore` 放在專案中（公開），只適合試用分享；上架 Google Play 前要換成私人金鑰。
+- `sw.js` 版本改為 v1.2.0。
+
 ## V1.1.1（2026-11-27）暫停金門話
 
 - 第 4 步的語言選單暫時移除「金門話」：目前金門話語料只有教育部方言差的單詞，早安、星期問候、生日、多數節日都沒有適合的祝福用語。

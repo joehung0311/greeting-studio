@@ -33,7 +33,21 @@ window.BH = window.BH || {};
     return dlNs;
   }
   getDownloads();
+  /* Android App（日日好圖 APK）：透過 AndroidBridge 直接存到相簿、打開分享選單 */
+  const App = window.AndroidBridge || null;
+  const blobToB64 = blob => new Promise((resolve, reject) => {
+    const r = new FileReader();
+    r.onload = () => resolve(String(r.result).split(',')[1]);
+    r.onerror = () => reject(r.error);
+    r.readAsDataURL(blob);
+  });
   async function downloadBlob(blob, name) {
+    if (App) {
+      const res = App.saveImage(await blobToB64(blob), name, blob.type || 'image/png');
+      if (res === 'ok') return 'gallery';
+      if (res === 'shared') return 'shared';
+      throw new Error(res);
+    }
     const d = await getDownloads();
     if (d) {
       try { await d.save({ filename: name, data: blob }); return 'saved'; }
@@ -51,7 +65,7 @@ window.BH = window.BH || {};
       h('span', null, label, small ? h('small', null, small) : null));
   }
   const isIOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  BH.UI = { h, toast, stamp, downloadBlob, opt, isIOS };
+  BH.UI = { h, toast, stamp, downloadBlob, opt, isIOS, isApp: !!App };
 
   /* ---------- 編輯器 ---------- */
   const INK_COLORS = ['#FFFFFF', '#33281F', '#C0262D', '#D84315', '#F2B705', '#2E7D5B', '#255FA8', '#B02E5A', '#6B3E1E', '#7B4BB7'];
@@ -219,7 +233,7 @@ window.BH = window.BH || {};
     root.append(section('⑦ 圖片形狀', ratios));
 
     /* 8. 儲存 */
-    const canShare = !window.claude && !!(navigator.canShare && navigator.share && window.File && navigator.canShare({ files: [new File([new Blob(['x'], { type: 'image/png' })], 'x.png', { type: 'image/png' })] }));
+    const canShare = !!App || !window.claude && !!(navigator.canShare && navigator.share && window.File && navigator.canShare({ files: [new File([new Blob(['x'], { type: 'image/png' })], 'x.png', { type: 'image/png' })] }));
     root.append(section('⑧ 完成！儲存圖片',
       h('div', { class: 'save-row' },
         h('button', { type: 'button', class: 'btn', onclick: () => save('png') }, '⬇️ 存成 PNG'),
@@ -239,6 +253,8 @@ window.BH = window.BH || {};
       const blob = await exportBlob(type);
       const r = await downloadBlob(blob, `baihua-祝福圖-${stamp()}.${type}`);
       if (r === 'declined') { toast('已取消儲存。'); return; }
+      if (r === 'gallery') { BH.App && BH.App.logHistory('editor'); toast('✅ 已存到手機相簿的「日日好圖」資料夾。'); return; }
+      if (r === 'shared') { BH.App && BH.App.logHistory('editor'); toast('請在分享選單選擇要存到哪裡，或直接傳給親友。'); return; }
       BH.App && BH.App.logHistory('editor');
       toast(`✅ 圖片已存好（${type.toUpperCase()}），可以到手機的「下載」或相簿找找看。`);
     } catch (err) {
@@ -262,6 +278,11 @@ window.BH = window.BH || {};
   async function share() {
     try {
       const blob = await exportBlob('jpg');
+      if (App) {
+        const res = App.shareImage(await blobToB64(blob), `rrht-${stamp()}.jpg`, 'image/jpeg');
+        if (res !== 'ok') throw new Error(res);
+        return;
+      }
       const file = new File([blob], `baihua-祝福圖-${stamp()}.jpg`, { type: 'image/jpeg' });
       await navigator.share({ files: [file] });
       toast('✅ 已開啟分享。');
