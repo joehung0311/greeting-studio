@@ -31,7 +31,7 @@
       <img src="assets/icons/icon-96.png" alt="" width="44" height="44" class="brand-icon">
       <span><strong>日日好圖</strong><small>baihua 長輩圖工作室</small></span>
     </a>
-    <a class="btn btn-ghost btn-small" href="#home" id="topHome" hidden>🏠 首頁</a>
+    <a class="btn btn-ghost btn-small nowrap" href="#home" id="topHome" hidden>🏠 首頁</a>
   </header>
 
   <main id="main">
@@ -109,17 +109,27 @@
 
     <!-- ========== 現成底圖製作（加字編輯器） ========== -->
     <section id="view-editor" class="view" hidden aria-labelledby="editorTitle">
-      <div class="view-head">
-        <a class="btn btn-ghost btn-small" href="#make" id="editorBack">← 回到製作步驟</a>
+      <div class="view-head compact">
+        <a class="btn btn-ghost btn-small nowrap" href="#make" id="editorBack">← 回到步驟</a>
         <h1 id="editorTitle">🖼️ 用現成底圖製作</h1>
-        <p class="lead">不用登入、不用 AI，選好底圖、打上祝福語，就能存成圖片。</p>
       </div>
       <div class="editor">
-        <div class="preview-wrap">
-          <canvas id="editorCanvas" width="1080" height="1080" aria-label="圖片預覽"></canvas>
-          <p class="hint center">↑ 這就是存下來的樣子</p>
+        <div class="preview-card" id="previewCard">
+          <div class="pv-head">
+            <span class="pv-title">👀 預覽</span>
+            <button type="button" class="btn btn-ghost btn-small nowrap" id="pvToggle" aria-expanded="true">收起預覽</button>
+          </div>
+          <button type="button" class="pv-canvas" id="pvZoom" aria-label="點一下放大預覽">
+            <canvas id="editorCanvas" width="1080" height="1080" aria-hidden="true"></canvas>
+            <span class="pv-zoom-hint">🔍 點圖放大</span>
+          </button>
         </div>
         <div class="editor-controls" id="editorControls"></div>
+      </div>
+      <div class="action-bar" id="editorBar" role="toolbar" aria-label="儲存與分享">
+        <button type="button" class="btn btn-ghost" id="barPreview">👀 看圖</button>
+        <button type="button" class="btn" id="barSave">💾 存圖</button>
+        <button type="button" class="btn btn-sage" id="barShare">📤 分享</button>
       </div>
     </section>
 
@@ -140,6 +150,11 @@
       </div>
     </section>
   </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="放大預覽" hidden>
+    <img id="lbImg" alt="祝福圖放大預覽">
+    <button type="button" class="btn btn-block" id="lbClose">✕ 關閉放大</button>
+  </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 

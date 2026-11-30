@@ -1,4 +1,4 @@
-# 日日好圖｜baihua 長輩圖工作室（baihua Greeting Studio）V1.2.0
+# 日日好圖｜baihua 長輩圖工作室（baihua Greeting Studio）V1.2.1
 
 > 簡單點一點，每天送祝福。｜白話實驗室出品
 

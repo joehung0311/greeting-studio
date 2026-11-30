@@ -21,7 +21,11 @@
   BH.state = Object.assign(freshState(), BH.Store.loadState() || {});
   /* V1.1.1：金門話暫停開放（還沒有足夠的祝福語語料），之前選金門話的改回繁體中文 */
   const LANG_OK = id => BH.LANGS.some(l => l.id === id);
-  if (!LANG_OK(BH.state.lang)) { BH.state.lang = 'zh'; BH.state.textMode = 'pick'; BH.state.text = ''; BH.state.series = []; BH.state.seriesSig = ''; }
+  if (!LANG_OK(BH.state.lang)) {
+    const old = { kinmen: '金門話', matsu: '馬祖語' }[BH.state.lang] || '原本選的語言';
+    BH.state.langNotice = `${old}目前暫停開放，這次先改用繁體中文。你可以在第 4 步改選台語、英文等其他語言，或用「自己輸入」打任何語言。`;
+    BH.state.lang = 'zh'; BH.state.textMode = 'pick'; BH.state.text = ''; BH.state.series = []; BH.state.seriesSig = '';
+  }
   if (BH.state.pendingLang && !LANG_OK(BH.state.pendingLang)) BH.state.pendingLang = null;
   if (BH.state.editor && BH.state.editor.lang && !LANG_OK(BH.state.editor.lang) && BH.state.editor.lang !== 'none') BH.state.editor.lang = 'zh';
   const S = () => BH.state;
@@ -72,6 +76,7 @@
     if (!VIEWS.includes(v)) v = 'home';
     VIEWS.forEach(n => { document.getElementById('view-' + (n === 'make' ? 'maker' : n)).hidden = n !== v; });
     document.getElementById('topHome').hidden = v === 'home';
+    document.body.classList.toggle('has-bar', v === 'editor');
     if (v === 'home') renderHome();
     if (v === 'make') { S().view = 'make'; renderMaker(); }
     if (v === 'editor') { S().view = 'editor'; S().started = true; BH.Editor.open(); persist(); }
@@ -83,6 +88,7 @@
   /* ---------- 首頁 ---------- */
   function renderHome() {
     const st = S();
+    if (st.langNotice && !renderHome.told) { renderHome.told = true; setTimeout(() => toast('📌 ' + st.langNotice), 400); }
     const btn = document.getElementById('entryContinue');
     const hint = document.getElementById('continueHint');
     const has = st.started && (st.theme || st.editor);
@@ -316,6 +322,8 @@
     const st = S();
     st.gStyle = st.gStyle || 'auto'; st.gLen = st.gLen || 'all';
     if (st.textMode === 'pick' && !st.text && st.theme && st.lang !== 'none') resetText();
+    if (st.langNotice) body.append(h('div', { class: 'warn ask', role: 'status' }, h('p', null, '📌 ' + st.langNotice),
+      h('button', { type: 'button', class: 'btn btn-ghost btn-small', onclick: () => { st.langNotice = ''; persist(); renderMaker(); } }, '知道了')));
     body.append(h('span', { class: 'field-label' }, '🗣️ 用什麼語言？'));
     const lg = h('div', { class: 'opts' });
     BH.LANGS.forEach(l => lg.append(opt(l.label, (st.pendingLang || st.lang) === l.id, () => requestLang(l.id))));

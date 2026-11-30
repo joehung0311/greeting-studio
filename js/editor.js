@@ -128,7 +128,15 @@ window.BH = window.BH || {};
     return h('label', { class: 'btn file-btn ' + (cls || 'btn-ghost') }, label, input);
   }
 
-  function section(title, ...kids) { return h('div', { class: 'ed-sec' }, h('h2', null, title), ...kids); }
+  /* 每個區塊都可以收合；記住使用者打開或收起的狀態，重畫時不會跳回去 */
+  const OPEN_DEFAULT = { '① 選一張底圖': true, '② 祝福文字': true };
+  const openState = (() => { try { return JSON.parse(localStorage.getItem('bhgs.edOpen.v1')) || {}; } catch (e) { return {}; } })();
+  function section(title, ...kids) {
+    const d = h('details', { class: 'ed-sec' }, h('summary', null, title), h('div', { class: 'ed-body' }, ...kids));
+    d.open = title in openState ? openState[title] : !!OPEN_DEFAULT[title];
+    d.addEventListener('toggle', () => { openState[title] = d.open; try { localStorage.setItem('bhgs.edOpen.v1', JSON.stringify(openState)); } catch (e) {} });
+    return d;
+  }
 
   function build() {
     const e = E();
@@ -191,6 +199,7 @@ window.BH = window.BH || {};
     const range = h('input', { type: 'range', min: 50, max: 160, step: 5, value: e.size, 'aria-label': '文字大小' });
     const setSize = v => { e.size = Math.max(50, Math.min(160, v)); out.textContent = e.size + '%'; range.value = e.size; schedule(); };
     range.addEventListener('input', () => setSize(+range.value));
+    root.append(h('p', { class: 'ed-group-title' }, '⚙️ 進階設定（想調整再打開）'));
     root.append(section('③ 文字大小',
       h('div', { class: 'stepper' },
         h('button', { type: 'button', class: 'btn btn-ghost', 'aria-label': '字變小', onclick: () => setSize(e.size - 10) }, 'A－'),
@@ -234,7 +243,8 @@ window.BH = window.BH || {};
 
     /* 8. 儲存 */
     const canShare = !!App || !window.claude && !!(navigator.canShare && navigator.share && window.File && navigator.canShare({ files: [new File([new Blob(['x'], { type: 'image/png' })], 'x.png', { type: 'image/png' })] }));
-    root.append(section('⑧ 完成！儲存圖片',
+    root.append(h('p', { class: 'ed-group-title' }, '💾 更多儲存方式'));
+    root.append(section('⑧ 存成 PNG／JPG、存到我的圖片',
       h('div', { class: 'save-row' },
         h('button', { type: 'button', class: 'btn', onclick: () => save('png') }, '⬇️ 存成 PNG'),
         h('button', { type: 'button', class: 'btn', onclick: () => save('jpg') }, '⬇️ 存成 JPG'),
@@ -292,6 +302,51 @@ window.BH = window.BH || {};
     }
   }
 
+  /* ---------- 預覽：收起／展開、放大 ---------- */
+  function setMini(mini) {
+    const card = document.getElementById('previewCard');
+    const btn = document.getElementById('pvToggle');
+    card.classList.toggle('is-mini', mini);
+    btn.textContent = mini ? '展開預覽' : '收起預覽';
+    btn.setAttribute('aria-expanded', mini ? 'false' : 'true');
+    try { localStorage.setItem('bhgs.pvMini.v1', mini ? '1' : '0'); } catch (e) {}
+  }
+  function openZoom() {
+    const c = document.getElementById('editorCanvas');
+    const img = document.getElementById('lbImg');
+    try { img.src = c.toDataURL('image/jpeg', 0.9); } catch (e) { return; }
+    document.getElementById('lightbox').hidden = false;
+    document.body.style.overflow = 'hidden';
+    document.getElementById('lbClose').focus();
+  }
+  function closeZoom() {
+    document.getElementById('lightbox').hidden = true;
+    document.body.style.overflow = '';
+  }
+  function wireChrome() {
+    if (wireChrome.done) return; wireChrome.done = true;
+    let mini = false; try { mini = localStorage.getItem('bhgs.pvMini.v1') === '1'; } catch (e) {}
+    setMini(mini);
+    document.getElementById('pvToggle').addEventListener('click', () => setMini(!document.getElementById('previewCard').classList.contains('is-mini')));
+    document.getElementById('pvZoom').addEventListener('click', openZoom);
+    document.getElementById('barPreview').addEventListener('click', openZoom);
+    document.getElementById('barSave').addEventListener('click', () => save('png'));
+    document.getElementById('barShare').addEventListener('click', share);
+    document.getElementById('lbClose').addEventListener('click', closeZoom);
+    document.getElementById('lightbox').addEventListener('click', ev => { if (ev.target.id === 'lightbox' || ev.target.id === 'lbImg') closeZoom(); });
+    document.addEventListener('keydown', ev => { if (ev.key === 'Escape') closeZoom(); });
+    window.addEventListener('hashchange', closeZoom);
+    /* 沒有分享功能的瀏覽器（例如電腦），分享鈕改成「存到我的圖片」 */
+    const canShareFiles = !!App || (!window.claude && !!(navigator.canShare && navigator.share && window.File &&
+      navigator.canShare({ files: [new File([new Blob(['x'], { type: 'image/png' })], 'x.png', { type: 'image/png' })] })));
+    if (!canShareFiles) {
+      const b = document.getElementById('barShare');
+      b.textContent = '⭐ 收藏';
+      b.removeEventListener('click', share);
+      b.addEventListener('click', saveToGallery);
+    }
+  }
+
   BH.Editor = {
     defaults,
     /* 開啟編輯器；preset 可帶入製作步驟的設定 */
@@ -311,6 +366,7 @@ window.BH = window.BH || {};
         } catch (x) { if (e.tpl === 'photo') e.tpl = 'plain'; }
         delete e.usePhotoKey;
       }
+      wireChrome();
       build(); schedule();
     },
     async loadRecord(rec) {
