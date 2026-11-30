@@ -47,23 +47,36 @@
         <p class="lead">不用註冊、不用懂電腦，跟著步驟點一點就好。</p>
       </div>
       <div class="entries">
-        <a class="entry entry-main" href="#make" id="entryStart">
+        <a class="entry entry-main" href="#quick" id="entryQuick">
           <span class="entry-num">01</span>
-          <span class="entry-icon" aria-hidden="true">🌅</span>
-          <span class="entry-text"><strong>開始製作長輩圖</strong><span>早安、晚安、平安健康、節日祝福，輕鬆製作專屬圖片。</span></span>
+          <span class="entry-icon" aria-hidden="true">⚡</span>
+          <span class="entry-text"><strong>快速製圖</strong><span>選用途和語言，馬上配好圖片和祝福語，按一下就能傳 LINE。</span></span>
+        </a>
+        <a class="entry" href="#make" id="entryStart">
+          <span class="entry-num">02</span>
+          <span class="entry-icon" aria-hidden="true">🎨</span>
+          <span class="entry-text"><strong>自由創作</strong><span>一步一步自己挑圖片、畫風、文字，也可以請 AI 畫新圖。</span></span>
         </a>
         <button class="entry" type="button" id="entryContinue">
-          <span class="entry-num">02</span>
+          <span class="entry-num">03</span>
           <span class="entry-icon" aria-hidden="true">⏯️</span>
           <span class="entry-text"><strong>繼續上次製作</strong><span id="continueHint">自動儲存上次製作進度，關閉網頁後重新開啟仍可繼續。</span></span>
         </button>
         <a class="entry" href="#gallery" id="entryGallery">
-          <span class="entry-num">03</span>
+          <span class="entry-num">04</span>
           <span class="entry-icon" aria-hidden="true">🖼️</span>
           <span class="entry-text"><strong>我的圖片</strong><span>查看已儲存的圖片及創作紀錄，可以重新編輯與下載。</span></span>
         </a>
       </div>
       <section class="install-box" id="installBox" hidden aria-label="放到手機桌面"></section>
+    </section>
+
+    <!-- ========== 快速製圖 ========== -->
+    <section id="view-quick" class="view" hidden aria-labelledby="quickTitle">
+      <div class="view-head compact">
+        <h1 id="quickTitle">⚡ 快速製圖</h1>
+      </div>
+      <div id="quickRoot" class="quick"></div>
     </section>
 
     <!-- ========== 六步驟製作 ========== -->
@@ -176,6 +189,7 @@
   <script src="js/render.js"></script>
   <script src="js/prompt.js"></script>
   <script src="js/editor.js"></script>
+  <script src="js/quick.js"></script>
   <script src="js/app.js"></script>
   <script src="js/pwa.js"></script>
 </body>

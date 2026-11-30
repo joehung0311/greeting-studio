@@ -70,7 +70,7 @@
   }
 
   /* ---------- 路由 ---------- */
-  const VIEWS = ['home', 'make', 'editor', 'gallery'];
+  const VIEWS = ['home', 'quick', 'make', 'editor', 'gallery'];
   function route() {
     let v = (location.hash || '#home').slice(1);
     if (!VIEWS.includes(v)) v = 'home';
@@ -78,6 +78,7 @@
     document.getElementById('topHome').hidden = v === 'home';
     document.body.classList.toggle('has-bar', v === 'editor');
     if (v === 'home') renderHome();
+    if (v === 'quick') { S().view = 'quick'; S().started = true; BH.Quick.render(); persist(); }
     if (v === 'make') { S().view = 'make'; renderMaker(); }
     if (v === 'editor') { S().view = 'editor'; S().started = true; BH.Editor.open(); persist(); }
     if (v === 'gallery') renderGallery();
@@ -91,27 +92,30 @@
     if (st.langNotice && !renderHome.told) { renderHome.told = true; setTimeout(() => toast('📌 ' + st.langNotice), 400); }
     const btn = document.getElementById('entryContinue');
     const hint = document.getElementById('continueHint');
-    const has = st.started && (st.theme || st.editor);
+    const has = st.started && (st.theme || st.editor || (st.quick && st.quick.theme));
     btn.disabled = !has;
     if (has) {
       const t = BH.themeOf(st);
       const d = new Date(st.updatedAt || Date.now());
-      hint.textContent = st.view === 'editor'
+      const qt = st.quick && BH.findTheme(st.quick.theme);
+      hint.textContent = st.view === 'quick' && qt
+        ? `上次用「快速製圖」做${qt.label}（${d.getMonth() + 1}/${d.getDate()}）。`
+        : st.view === 'editor'
         ? `上次在「用現成底圖製作」做到一半（${d.getMonth() + 1}/${d.getDate()}）。`
         : `上次做到第 ${st.step} 步：${t ? t.label + '祝福' : '尚未選祝福'}（${d.getMonth() + 1}/${d.getDate()}）。`;
     } else hint.textContent = '還沒有製作紀錄。做過一次之後，這裡就能接著做。';
   }
   document.getElementById('entryStart').addEventListener('click', ev => {
     ev.preventDefault();
-    const keepEditor = S().editor;
+    const keepEditor = S().editor, keepQuick = S().quick;
     if (S().theme) logHistory('auto');
-    BH.state = freshState(); BH.state.editor = keepEditor; BH.state.started = true;
+    BH.state = freshState(); BH.state.editor = keepEditor; BH.state.quick = keepQuick; BH.state.started = true;
     BH.Store.deleteFile(MAKER_PHOTO).catch(() => {});
     persist();
     if (location.hash === '#make') route(); else location.hash = '#make';
   });
   document.getElementById('entryContinue').addEventListener('click', () => {
-    location.hash = S().view === 'editor' ? '#editor' : '#make';
+    location.hash = { editor: '#editor', quick: '#quick' }[S().view] || '#make';
   });
 
   /* ---------- 六步驟 ---------- */
@@ -547,6 +551,7 @@
     };
     if (tpl === 'photo') preset.usePhotoKey = MAKER_PHOTO;
     BH.state.editor = Object.assign(BH.Editor.defaults(), preset);
+    BH.state.editorFrom = 'make';
     logHistory('editor');
     persist();
     location.hash = '#editor';
@@ -670,8 +675,7 @@
     const st = S();
     if (kind === 'editor' && location.hash === '#editor') {
       const e = st.editor || {};
-      const tpl = BH.find(BH.TEMPLATES, e.tpl);
-      BH.Store.addHistory({ id: 'h' + Date.now(), at: Date.now(), kind: 'editor', sig: 'e|' + e.tpl + '|' + e.text, lines: [`現成底圖：${tpl ? tpl.label : '我的照片'}`], text: e.text || '', editor: { ...e } });
+      BH.Store.addHistory({ id: 'h' + Date.now(), at: Date.now(), kind: 'editor', sig: 'e|' + e.tpl + '|' + e.text, lines: [`現成底圖：${BH.tplLabel(e.tpl)}`], text: e.text || '', editor: { ...e } });
       return;
     }
     if (!st.theme) return;

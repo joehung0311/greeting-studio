@@ -39,30 +39,42 @@ window.BH = window.BH || {};
     ctx.drawImage(img, (w - dw) / 2, (h - dh) / 2, dw, dh);
   }
 
-  /* 中文斷行：先依逗號等標點自然分段，太長再逐字斷，標點不放行首 */
-  const NO_START = '，。！？、；：」』）)…,.!?;:';
-  function wrap(ctx, text, maxW) {
+  /* 斷行（V1.2.2）：先依標點分段；英文、韓文以「詞」為單位不從中間切；中日文逐字；
+   * 行首避開標點與日文小假名；同樣行數下讓各行接近等長，避免最後一行只剩一兩個字 */
+  const NO_START = '，。！？、；：」』）)…,.!?;:ーぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮ～~';
+  function wrapOnce(ctx, text, maxW) {
     const out = [];
     String(text).split('\n').forEach(para => {
       para = para.trim();
       if (!para) { out.push(''); return; }
       if (ctx.measureText(para).width <= maxW) { out.push(para); return; }
-      const segs = para.match(/[^，、！？。；,!?]+[，、！？。；,!?]*/g) || [para];
+      const segs = para.match(/[^，、！？。；,!?]+[，、！？。；,!?]*\s*/g) || [para];
       let line = '';
       segs.forEach(seg => {
-        if (ctx.measureText(line + seg).width <= maxW) { line += seg; return; }
-        if (line) { out.push(line); line = ''; }
-        if (ctx.measureText(seg).width <= maxW) { line = seg; return; }
-        const tokens = seg.match(/[A-Za-z0-9'’\-]+\s*|\s+|./gu) || [];
+        if (ctx.measureText((line + seg).trimEnd()).width <= maxW) { line += seg; return; }
+        if (line) { out.push(line.trimEnd()); line = ''; }
+        if (ctx.measureText(seg.trimEnd()).width <= maxW) { line = seg; return; }
+        const tokens = seg.match(/[A-Za-z0-9'’\-\u00C0-\u024F\u0300-\u036F]+[.,!?]*\s*|[\uAC00-\uD7AF\u1100-\u11FF\u3130-\u318F]+[.,!?]*\s*|\s+|./gu) || [];
         tokens.forEach(tk => {
-          if (ctx.measureText(line + tk).width <= maxW || !line || NO_START.includes(tk)) line += tk;
+          if (ctx.measureText((line + tk).trimEnd()).width <= maxW || !line.trim() || NO_START.includes(tk[0])) line += tk;
           else { out.push(line.trimEnd()); line = tk.trimStart(); }
         });
       });
-      if (line) out.push(line.trimEnd());
+      if (line.trim()) out.push(line.trimEnd());
     });
     return out;
   }
+  function wrap(ctx, text, maxW) {
+    const base = wrapOnce(ctx, text, maxW);
+    if (base.filter(Boolean).length < 2) return base;
+    let lo = maxW * 0.45, hi = maxW, best = base;
+    for (let k = 0; k < 9; k++) {
+      const mid = (lo + hi) / 2, t = wrapOnce(ctx, text, mid);
+      if (t.length <= base.length) { best = t; hi = mid; } else lo = mid;
+    }
+    return best;
+  }
+  BH.wrapText = wrap;
   function luminance(color) {
     try { const [r, g, b] = BH.hexToRgb(color); return (0.299 * r + 0.587 * g + 0.114 * b) / 255; }
     catch (e) { return 1; }
@@ -180,3 +192,10 @@ window.BH = window.BH || {};
     img.src = url;
   });
 })();
+/* 底圖名稱（模板或圖片底圖） */
+BH.tplLabel = id => {
+  if (!id) return '';
+  if (id.startsWith('img:')) { const a = BH.BGI && BH.BGI.get(id.slice(4)); return a ? a.title : '圖片底圖'; }
+  if (id === 'photo') return '我的照片';
+  const t = BH.find(BH.TEMPLATES, id); return t ? t.label : id;
+};

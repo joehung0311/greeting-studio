@@ -368,3 +368,32 @@ body.has-bar .toast { bottom: calc(92px + env(safe-area-inset-bottom)); }
   .preview-card { position: sticky; top: 76px; }
   #editorCanvas { max-height: 64vh; }
 }
+
+/* ---------- V1.2.2 快速製圖 ---------- */
+.quick { max-width: 720px; margin: 0 auto; padding-bottom: 24px; }
+.q-h { font-size: 22px; margin: 18px 0 8px; }
+.q-langs .chip { font-weight: 700; }
+.q-langs .chip[aria-pressed="true"] { border-color: var(--orange); background: var(--orange-soft); box-shadow: inset 0 0 0 2px var(--orange); }
+.q-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.q-grid.small { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+.q-theme {
+  display: flex; align-items: center; gap: 10px; min-height: 64px; padding: 10px 14px; border-radius: 16px;
+  border: 2px solid var(--line); background: #fff; font: inherit; font-size: 20px; font-weight: 700; text-align: left; cursor: pointer; color: var(--ink);
+}
+.q-theme:hover { border-color: var(--orange); }
+.q-theme .ic { font-size: 28px; flex: none; }
+.q-theme.q-today { grid-column: 1 / -1; background: var(--orange); color: #fff; border-color: var(--orange); min-height: 72px; font-size: 22px; }
+.q-more { margin-top: 14px; background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 4px 14px 12px; }
+.q-more summary { min-height: 52px; display: flex; align-items: center; font-weight: 700; cursor: pointer; }
+.q-gtitle { margin: 12px 0 6px; font-weight: 700; color: var(--ink-soft); }
+.q-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 6px 0 4px; }
+.q-now { font-size: 22px; font-weight: 900; }
+.q-canvas { display: block; width: 100%; max-width: min(100%, 62vh); margin: 12px auto; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.q-canvas canvas { width: 100%; height: auto; display: block; border-radius: 14px; box-shadow: var(--shadow); }
+.q-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.q-actions .btn { min-height: 56px; font-size: 19px; padding: 8px 10px; }
+.q-main { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 12px; }
+.q-main .btn { min-height: 64px; font-size: 21px; }
+@media (min-width: 560px) { .q-main { grid-template-columns: 1fr 1fr; } }
+.q-editbox { margin-top: 10px; }
+.q-editbox textarea { width: 100%; min-height: 110px; font: inherit; font-size: 20px; padding: 12px; border-radius: 14px; border: 2px solid var(--line); }

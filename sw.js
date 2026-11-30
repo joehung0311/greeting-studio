@@ -1,11 +1,11 @@
 /* 日日好圖｜離線快取（Service Worker）
  * 更新網站時，請把 VERSION 改成新的版本號，使用者下次開啟就會拿到新檔案。 */
-const VERSION = 'v1.2.1';
+const VERSION = 'v1.2.2';
 const CORE = `rrht-core-${VERSION}`;
 const FONTS = 'rrht-fonts';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
-  'js/data.js', 'js/store.js', 'js/templates.js', 'js/render.js', 'js/prompt.js', 'js/editor.js', 'js/app.js', 'js/pwa.js',
+  'js/data.js', 'js/store.js', 'js/templates.js', 'js/render.js', 'js/prompt.js', 'js/editor.js', 'js/quick.js', 'js/app.js', 'js/pwa.js',
   'js/greetings/core.js', 'js/greetings/greetings-zh.js', 'js/greetings/greetings-taigi.js',
   'js/greetings/greetings-en.js', 'js/greetings/greetings-ja.js', 'js/greetings/greetings-ko.js', 'js/greetings/greetings-bilingual.js',
   'assets/cover.webp', 'assets/cover.png', 'assets/icons/icon-32.png', 'assets/icons/icon-96.png', 'assets/icons/icon-192.png',

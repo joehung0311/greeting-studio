@@ -253,24 +253,51 @@ window.BH = window.BH || {};
       h('p', { class: 'hint' }, isIOS ? 'iPhone 小提醒：按「存成 PNG」後，如果跳出圖片預覽，請按分享按鈕，再選「儲存影像」。也可以直接長按上面的預覽圖儲存。' : 'PNG 畫質最好；JPG 檔案比較小，傳 LINE 比較快。')));
   }
 
-  async function exportBlob(type) {
+  async function exportBlob(type, c0) {
     const c = document.createElement('canvas');
-    await BH.renderCard(c, cfg());
+    await BH.renderCard(c, c0 || cfg());
     return BH.canvasToBlob(c, type === 'jpg' ? 'image/jpeg' : 'image/png', 0.92);
   }
-  async function save(type) {
+  /* 匯出（編輯器與快速製圖共用）：onDone 在成功後呼叫，用來寫入創作紀錄 */
+  async function exportSave(c0, type, onDone) {
     try {
-      const blob = await exportBlob(type);
+      const blob = await exportBlob(type, c0);
       const r = await downloadBlob(blob, `baihua-祝福圖-${stamp()}.${type}`);
       if (r === 'declined') { toast('已取消儲存。'); return; }
-      if (r === 'gallery') { BH.App && BH.App.logHistory('editor'); toast('✅ 已存到手機相簿的「日日好圖」資料夾。'); return; }
-      if (r === 'shared') { BH.App && BH.App.logHistory('editor'); toast('請在分享選單選擇要存到哪裡，或直接傳給親友。'); return; }
-      BH.App && BH.App.logHistory('editor');
+      onDone && onDone();
+      if (r === 'gallery') { toast('✅ 已存到手機相簿的「日日好圖」資料夾。'); return; }
+      if (r === 'shared') { toast('請在分享選單選擇要存到哪裡，或直接傳給親友。'); return; }
       toast(`✅ 圖片已存好（${type.toUpperCase()}），可以到手機的「下載」或相簿找找看。`);
     } catch (err) {
       toast('❌ 儲存沒有成功，請再按一次。如果還是不行，可以長按預覽圖片儲存。', true);
     }
   }
+  function canShareFiles() {
+    return !!App || (!window.claude && !!(navigator.canShare && navigator.share && window.File &&
+      navigator.canShare({ files: [new File([new Blob(['x'], { type: 'image/png' })], 'x.png', { type: 'image/png' })] })));
+  }
+  async function exportShare(c0, onDone) {
+    if (!canShareFiles()) { toast('這個瀏覽器不能直接分享圖片，已改成幫你存圖，存好後再到 LINE 傳送。'); return exportSave(c0, 'jpg', onDone); }
+    try {
+      const blob = await exportBlob('jpg', c0);
+      if (App) {
+        const res = App.shareImage(await blobToB64(blob), `rrht-${stamp()}.jpg`, 'image/jpeg');
+        if (res !== 'ok') throw new Error(res);
+        onDone && onDone();
+        return;
+      }
+      const file = new File([blob], `baihua-祝福圖-${stamp()}.jpg`, { type: 'image/jpeg' });
+      await navigator.share({ files: [file] });
+      onDone && onDone();
+      toast('✅ 已開啟分享。');
+    } catch (err) {
+      if (err && err.name === 'AbortError') return;
+      toast('❌ 分享沒有成功，請改用「存到手機」再傳送。', true);
+    }
+  }
+  const logEditor = () => BH.App && BH.App.logHistory('editor');
+  const save = type => exportSave(cfg(), type, logEditor);
+  const share = () => exportShare(cfg(), logEditor);
   async function saveToGallery() {
     try {
       const blob = await exportBlob('png');
@@ -285,22 +312,6 @@ window.BH = window.BH || {};
       toast('❌ 這台裝置暫時不能存到「我的圖片」，請改按「存成 PNG」下載。', true);
     }
   }
-  async function share() {
-    try {
-      const blob = await exportBlob('jpg');
-      if (App) {
-        const res = App.shareImage(await blobToB64(blob), `rrht-${stamp()}.jpg`, 'image/jpeg');
-        if (res !== 'ok') throw new Error(res);
-        return;
-      }
-      const file = new File([blob], `baihua-祝福圖-${stamp()}.jpg`, { type: 'image/jpeg' });
-      await navigator.share({ files: [file] });
-      toast('✅ 已開啟分享。');
-    } catch (err) {
-      if (err && err.name === 'AbortError') return;
-      toast('❌ 分享沒有成功，請改用「存成 JPG」再傳送。', true);
-    }
-  }
 
   /* ---------- 預覽：收起／展開、放大 ---------- */
   function setMini(mini) {
@@ -311,8 +322,8 @@ window.BH = window.BH || {};
     btn.setAttribute('aria-expanded', mini ? 'false' : 'true');
     try { localStorage.setItem('bhgs.pvMini.v1', mini ? '1' : '0'); } catch (e) {}
   }
-  function openZoom() {
-    const c = document.getElementById('editorCanvas');
+  function openZoom(c) {
+    if (!(c instanceof HTMLCanvasElement)) c = document.getElementById('editorCanvas');
     const img = document.getElementById('lbImg');
     try { img.src = c.toDataURL('image/jpeg', 0.9); } catch (e) { return; }
     document.getElementById('lightbox').hidden = false;
@@ -328,18 +339,12 @@ window.BH = window.BH || {};
     let mini = false; try { mini = localStorage.getItem('bhgs.pvMini.v1') === '1'; } catch (e) {}
     setMini(mini);
     document.getElementById('pvToggle').addEventListener('click', () => setMini(!document.getElementById('previewCard').classList.contains('is-mini')));
-    document.getElementById('pvZoom').addEventListener('click', openZoom);
-    document.getElementById('barPreview').addEventListener('click', openZoom);
+    document.getElementById('pvZoom').addEventListener('click', () => openZoom());
+    document.getElementById('barPreview').addEventListener('click', () => openZoom());
     document.getElementById('barSave').addEventListener('click', () => save('png'));
     document.getElementById('barShare').addEventListener('click', share);
-    document.getElementById('lbClose').addEventListener('click', closeZoom);
-    document.getElementById('lightbox').addEventListener('click', ev => { if (ev.target.id === 'lightbox' || ev.target.id === 'lbImg') closeZoom(); });
-    document.addEventListener('keydown', ev => { if (ev.key === 'Escape') closeZoom(); });
-    window.addEventListener('hashchange', closeZoom);
     /* 沒有分享功能的瀏覽器（例如電腦），分享鈕改成「存到我的圖片」 */
-    const canShareFiles = !!App || (!window.claude && !!(navigator.canShare && navigator.share && window.File &&
-      navigator.canShare({ files: [new File([new Blob(['x'], { type: 'image/png' })], 'x.png', { type: 'image/png' })] })));
-    if (!canShareFiles) {
+    if (!canShareFiles()) {
       const b = document.getElementById('barShare');
       b.textContent = '⭐ 收藏';
       b.removeEventListener('click', share);
@@ -347,8 +352,14 @@ window.BH = window.BH || {};
     }
   }
 
+  /* 放大預覽：編輯器和快速製圖共用 */
+  document.getElementById('lbClose').addEventListener('click', closeZoom);
+  document.getElementById('lightbox').addEventListener('click', ev => { if (ev.target.id === 'lightbox' || ev.target.id === 'lbImg') closeZoom(); });
+  document.addEventListener('keydown', ev => { if (ev.key === 'Escape') closeZoom(); });
+  window.addEventListener('hashchange', closeZoom);
+
   BH.Editor = {
-    defaults,
+    defaults, exportSave, exportShare, zoomCanvas: openZoom,
     /* 開啟編輯器；preset 可帶入製作步驟的設定 */
     async open(preset) {
       if (!BH.state.editor) BH.state.editor = defaults();
@@ -367,6 +378,10 @@ window.BH = window.BH || {};
         delete e.usePhotoKey;
       }
       wireChrome();
+      const back = document.getElementById('editorBack');
+      const fromQuick = BH.state.editorFrom === 'quick';
+      back.href = fromQuick ? '#quick' : '#make';
+      back.textContent = fromQuick ? '← 回到快速製圖' : '← 回到步驟';
       build(); schedule();
     },
     async loadRecord(rec) {
