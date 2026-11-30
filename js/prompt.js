@@ -129,6 +129,25 @@ window.BH = window.BH || {};
     return L.join('\n');
   };
 
+  /* 第六步確認清單（V1.2.4）：[標題, 內容] */
+  BH.summaryRows = function (st) {
+    const t = BH.themeOf(st);
+    const bg = BH.findBg(BH.resolveBg(st));
+    const style = BH.find(BH.STYLES, st.style === 'auto' ? BH.resolveStyle(st) : st.style);
+    const color = st.color && st.color !== 'auto' ? BH.find(BH.COLORS, st.color) : null;
+    const lang = BH.find(BH.LANGS, st.lang);
+    const ratio = BH.find(BH.RATIOS, st.ratio);
+    const words = st.lang === 'none' ? '不加文字'
+      : st.count > 1 ? `${lang ? lang.short : ''}（每張各一句，見下方清單）`
+      : `${lang ? lang.short : ''}：${st.text ? '「' + st.text.replace(/\n/g, ' ') + '」' : '（還沒填）'}${st.baseOnly ? '（請 AI 只畫底圖）' : ''}`;
+    return [
+      ['祝福主題', `${t ? (t.icon ? t.icon + ' ' : '') + t.label : '—'}`],
+      ['圖片主題', `${bg ? bg.label : '—'}${st.bg === 'auto' ? '（幫你搭配）' : ''}`],
+      ['畫風', `${style ? style.label : '—'}${st.style === 'auto' ? '（幫你搭配）' : ''}${color ? '・' + color.label : ''}`],
+      ['祝福語', words],
+      ['尺寸與張數', `${ratio ? ratio.label : ''}・${st.count} 張${st.count === 7 ? '（一週每日問候）' : ''}`]
+    ];
+  };
   BH.summaryLines = function (st) {
     const t = BH.themeOf(st);
     const bg = BH.findBg(BH.resolveBg(st));

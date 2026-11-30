@@ -38,7 +38,8 @@ async def main():
         rep('進階編輯帶入同一組設定', location_ok:=(pg.url.endswith('#editor') and e['text']=='祝你身體健康，萬事如意' and e['tpl']==q4['tpl']), e['tpl'])
         rep('編輯器返回鍵回到快速製圖', (await pg.get_attribute('#editorBack','href'))=='#quick')
         await pg.goto(BASE+'#home'); await pg.wait_for_timeout(300)
-        rep('首頁繼續上次製作提示', '快速製圖' in (await pg.inner_text('#continueHint')) or '現成底圖' in (await pg.inner_text('#continueHint')), await pg.inner_text('#continueHint'))
+        ch = await pg.inner_text('#continueHint')
+        rep('首頁繼續上次製作提示', any(k in ch for k in ['快速製圖','編輯中的圖片']), ch)
         # 今日推薦
         r = await pg.evaluate('''()=>[[2027,0,1,9],[2027,1,14,9],[2027,4,9,9],[2027,7,8,9],[2026,11,25,20],[2026,11,5,10],[2026,11,7,7],[2026,11,7,12],[2026,11,7,15],[2026,11,7,22]].map(a=>BH.Quick.today(new Date(a[0],a[1],a[2],a[3])).theme)''')
         rep('今日推薦（元旦、情人節、母親節、父親節、聖誕、週末、早午下午晚）', r==['newyear','valentine','mother','father','xmas','weekend','morning','noon','niceday','night'], str(r))

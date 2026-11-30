@@ -10,8 +10,8 @@ android {
         applicationId 'tw.baihua.rrht'
         minSdk 24
         targetSdk 34
-        versionCode 123
-        versionName '1.2.3-beta.1'
+        versionCode 124
+        versionName '1.2.4-beta.1'
     }
 
     /* 試用版簽章：金鑰放在專案裡，讓每次自動打包出來的 APK 都能「覆蓋安裝」更新。

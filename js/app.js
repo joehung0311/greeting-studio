@@ -6,6 +6,7 @@
     gemini: { name: 'Gemini', url: 'https://gemini.google.com/app', cls: 'btn-gemini', icon: '✨' }
   };
   const MAKER_PHOTO = 'maker-photo';
+  const IS_APP_ENV = !!window.AndroidBridge;
   const STEP_COUNT = 6;
 
   function freshState() {
@@ -98,12 +99,11 @@
       const t = BH.themeOf(st);
       const d = new Date(st.updatedAt || Date.now());
       const qt = st.quick && BH.findTheme(st.quick.theme);
-      hint.textContent = st.view === 'quick' && qt
-        ? `上次用「快速製圖」做${qt.label}（${d.getMonth() + 1}/${d.getDate()}）。`
-        : st.view === 'editor'
-        ? `上次在「用現成底圖製作」做到一半（${d.getMonth() + 1}/${d.getDate()}）。`
-        : `上次做到第 ${st.step} 步：${t ? t.label + '祝福' : '尚未選祝福'}（${d.getMonth() + 1}/${d.getDate()}）。`;
-    } else hint.textContent = '還沒有製作紀錄。做過一次之後，這裡就能接著做。';
+      const md = `${d.getMonth() + 1}/${d.getDate()}`;
+      hint.textContent = st.view === 'quick' && qt ? `快速製圖：${qt.label}（${md}）`
+        : st.view === 'editor' ? `編輯中的圖片（${md}）`
+        : `第 ${st.step} 步：${t ? t.label : '尚未選祝福'}（${md}）`;
+    } else hint.textContent = '還沒有製作紀錄';
   }
   document.getElementById('entryStart').addEventListener('click', ev => {
     ev.preventDefault();
@@ -515,28 +515,33 @@
       return;
     }
     ensureSeries();
-    const lines = BH.summaryLines(st);
-    const sum = h('div', { class: 'summary' }, lines.map(l => h('div', null, l)));
-    if (st.count === 1 && st.lang !== 'none' && st.text) sum.append(h('div', { class: 's-text' }, `「${st.text}」${st.baseOnly ? '\n（請 AI 只畫底圖，字稍後自己加）' : ''}`));
-    body.append(sum);
+    /* 確認清單：祝福主題、圖片主題、畫風、祝福語、尺寸與張數 */
+    const dl = h('dl', { class: 's-list' }, BH.summaryRows(st).map(([k, v]) => h('div', { class: 's-row' }, h('dt', null, k), h('dd', null, v))));
+    body.append(h('div', { class: 'summary' }, dl));
 
     const target = st.count > 1 ? (st.series.find(i => !i.done) || st.series[0]) : null;
     const tag = target ? `（第 ${target.idx + 1} 張）` : '';
     const guideSlot = h('div', { id: 'guideSlot' });
-    body.append(h('div', { class: 'actions' },
-      h('button', { type: 'button', class: 'btn btn-chatgpt', onclick: () => goAI('chatgpt', target, guideSlot) }, `💬 前往 ChatGPT 製作${tag}`),
-      h('button', { type: 'button', class: 'btn btn-gemini', onclick: () => goAI('gemini', target, guideSlot) }, `✨ 前往 Gemini 製作${tag}`),
-      h('button', { type: 'button', class: 'btn btn-sage', onclick: () => toEditor(target) }, `🖼️ 使用現成底圖製作${tag}`),
-      h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => openStep(1) }, '✏️ 修改設定')));
-    body.append(h('p', { class: 'hint' }, '「現成底圖製作」不用登入、不用 AI，馬上就能存圖片。ChatGPT、Gemini 是外部網站，可能要先登入，每天能做的圖片數量也有限制。'));
+    /* 1. 主要功能：用現成底圖立即製作 */
+    body.append(h('div', { class: 'make-main' },
+      h('button', { type: 'button', class: 'btn', id: 'btnMakeNow', onclick: () => toEditor(target) }, h('span', null, `🖼️ 立即製作圖片${tag}`), h('span', { class: 'sub' }, '（使用現成底圖）')),
+      h('p', { class: 'hint' }, '不用登入、不用 AI，馬上就能存圖、傳 LINE。')));
+    /* 2、3. 選用：外部 AI 平台 */
+    body.append(h('div', { class: 'ai-box' },
+      h('h3', null, '✨ 進階 AI 創作（選用）'),
+      h('p', { class: 'hint' }, IS_APP_ENV ? '會自動複製繪圖指令，再打開 ChatGPT 或 Gemini（瀏覽器或對方的 App）。可能要先登入，每天能做的數量也有限制。' : '會自動複製繪圖指令，再另開 ChatGPT 或 Gemini 網站。可能要先登入，每天能做的數量也有限制。'),
+      h('div', { class: 'actions' },
+        h('button', { type: 'button', class: 'btn btn-chatgpt', onclick: () => goAI('chatgpt', target, guideSlot) }, h('span', null, '💬 進階 AI 創作：'), h('span', { class: 'keep' }, `ChatGPT${tag}`)),
+        h('button', { type: 'button', class: 'btn btn-gemini', onclick: () => goAI('gemini', target, guideSlot) }, h('span', null, '✨ 進階 AI 創作：'), h('span', { class: 'keep' }, `Gemini${tag}`)))));
     body.append(guideSlot);
+    /* 4. 修改設定 */
+    body.append(h('div', { class: 'btn-row' }, h('button', { type: 'button', class: 'btn btn-ghost btn-block', onclick: () => openStep(1) }, '✏️ 修改設定')));
 
     if (st.count > 1) body.append(seriesList());
-    else {
-      const pre = h('div', { class: 'prompt-box' }, BH.buildPrompt(st));
-      body.append(group('查看完整繪圖指令', '📄', false, '', h('p', { class: 'hint' }, '這是要交給 ChatGPT／Gemini 的文字說明，一般不用看，也不需要修改。'), pre,
-        h('div', { class: 'btn-row' }, h('button', { type: 'button', class: 'btn btn-ghost', onclick: async () => toast(await copyText(BH.buildPrompt(st)) ? '✅ 已複製。' : '自動複製沒有成功，請長按上面的文字，選「全選」再「拷貝」。', false) }, '📋 複製這段文字'))));
-    }
+    /* 5. 查看完整繪圖指令 */
+    const pre = h('div', { class: 'prompt-box' }, BH.buildPrompt(st, target || undefined));
+    body.append(group('查看完整繪圖指令', '📄', false, '', h('p', { class: 'hint' }, '這是要交給 ChatGPT／Gemini 的文字說明，一般不用看，也不需要修改。'), pre,
+      h('div', { class: 'btn-row' }, h('button', { type: 'button', class: 'btn btn-ghost', onclick: async () => toast(await copyText(BH.buildPrompt(st, target || undefined)) ? '✅ 已複製。' : '自動複製沒有成功，請長按上面的文字，選「全選」再「拷貝」。', false) }, '📋 複製這段文字'))));
   }
 
   function toEditor(item) {
@@ -577,7 +582,8 @@
         h('p', null, isPhone ? '長按下面框框裡的文字 → 選「全選」→ 再選「拷貝」。' : '按下面的「全選文字」，再按鍵盤 Ctrl＋C（Mac 按 ⌘＋C）。'),
         ta, h('div', { class: 'btn-row' }, h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => { ta.focus(); ta.select(); ta.setSelectionRange(0, ta.value.length); } }, '🔲 全選文字')));
     }
-    g.append(h('a', { class: `btn btn-block ${p.cls}`, href: p.url, target: '_blank', rel: 'noopener' }, `${p.icon} 打開 ${p.name}（另開新視窗）`));
+    g.append(h('a', { class: `btn btn-block ${p.cls}`, href: p.url, target: '_blank', rel: 'noopener' }, IS_APP_ENV ? `${p.icon} 打開 ${p.name}` : `${p.icon} 打開 ${p.name}（另開新視窗）`));
+    if (IS_APP_ENV) g.append(h('p', { class: 'hint' }, `會離開日日好圖，用瀏覽器或 ${p.name} App 打開。做完後回到日日好圖即可，進度會保存。`));
     g.append(h('ol', { class: 'how' },
       needPhoto ? h('li', null, h('span', null, h('span', { class: 'how-ic' }, '📷 '), `先按輸入框旁邊的「＋」，上傳你剛剛選的照片。`)) : null,
       h('li', null, h('span', null, h('span', { class: 'how-ic' }, '👆 '), `打開 ${p.name} 後，點一下畫面最下面的輸入框。`)),
@@ -683,47 +689,68 @@
     BH.Store.addHistory({ id: 'h' + Date.now(), at: Date.now(), kind, sig: JSON.stringify(snap), lines: BH.summaryLines(st), text: st.text || '', snap });
   }
 
-  /* ---------- 我的圖片 ---------- */
+  /* ---------- 我的圖片（V1.2.4：分成「已存圖片」和「創作設定紀錄」兩頁） ---------- */
   const urls = [];
+  const IS_APP = BH.UI.isApp;
+  let galleryTab = (() => { try { return localStorage.getItem('bhgs.galleryTab') || 'images'; } catch (e) { return 'images'; } })();
+  function setGalleryTab(t) {
+    galleryTab = t; try { localStorage.setItem('bhgs.galleryTab', t); } catch (e) {}
+    [['images', 'tabImages', 'panelImages'], ['history', 'tabHistory', 'panelHistory']].forEach(([id, tab, panel]) => {
+      const on = id === t;
+      document.getElementById(tab).setAttribute('aria-selected', on ? 'true' : 'false');
+      document.getElementById(tab).setAttribute('aria-pressed', on ? 'true' : 'false');
+      document.getElementById(panel).hidden = !on;
+    });
+  }
+  document.getElementById('tabImages').addEventListener('click', () => setGalleryTab('images'));
+  document.getElementById('tabHistory').addEventListener('click', () => setGalleryTab('history'));
+  const hm = d => `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
   async function renderGallery() {
+    document.getElementById('galleryNotice').textContent = IS_APP
+      ? '📌 圖片和紀錄存在這支手機的「日日好圖」App 裡，不會上傳。解除安裝 App 或清除 App 資料時會一起刪除，重要的圖片請按「📥 存到相簿」。'
+      : '📌 圖片和紀錄只存在這台手機或電腦的瀏覽器裡，不會上傳。清除瀏覽器資料或換一台裝置，紀錄可能會消失，重要的圖片請記得下載。';
     urls.splice(0).forEach(u => URL.revokeObjectURL(u));
     const grid = document.getElementById('galleryGrid');
     grid.innerHTML = '';
-    let imgs = [];
+    let imgs = [], failed = false;
     try { imgs = await BH.Store.getImages(); }
-    catch (e) { grid.append(h('div', { class: 'empty' }, '這個瀏覽器不能保存圖片（可能是無痕模式）。做好的圖請直接下載。')); }
-    if (!imgs.length && !grid.children.length) grid.append(h('div', { class: 'empty' }, '還沒有儲存的圖片。在「用現成底圖製作」按「存到我的圖片」，就會出現在這裡。'));
+    catch (e) { failed = true; grid.append(h('div', { class: 'empty' }, IS_APP ? '這次讀不到已存的圖片，請關掉 App 再打開試試看。做好的圖可以直接按「存圖」存到相簿。' : '這個瀏覽器不能保存圖片（可能是無痕模式）。做好的圖請直接下載。')); }
+    if (!imgs.length && !failed) grid.append(h('div', { class: 'empty' }, '還沒有已存的圖片。在編輯器按「💾 更多儲存方式」→「存到我的圖片」，就會出現在這裡。'));
     imgs.forEach(rec => {
       const u = URL.createObjectURL(rec.blob); urls.push(u);
-      const d = new Date(rec.createdAt);
       grid.append(h('div', { class: 'g-item' },
         h('img', { src: u, alt: rec.title || '祝福圖', loading: 'lazy' }),
-        h('div', { class: 'g-meta' }, `${d.getFullYear()}/${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}｜${rec.title || ''}`),
+        h('div', { class: 'g-meta' }, `${hm(new Date(rec.createdAt))}｜${rec.title || ''}`),
         h('div', { class: 'g-actions' },
-          h('button', { type: 'button', class: 'btn', onclick: async () => { try { const r = await downloadBlob(rec.blob, `baihua-祝福圖-${stamp()}.png`); toast(r === 'declined' ? '已取消下載。' : r === 'gallery' ? '✅ 已存到手機相簿的「日日好圖」資料夾。' : r === 'shared' ? '請在分享選單選擇要存到哪裡。' : '✅ 已開始下載。'); } catch (e) { toast('❌ 下載沒有成功，請再試一次。', true); } } }, '⬇️ 下載'),
+          h('button', { type: 'button', class: 'btn', onclick: async () => { try { const r = await downloadBlob(rec.blob, `baihua-祝福圖-${stamp()}.png`); toast(r === 'declined' ? '已取消。' : r === 'gallery' ? '✅ 已存到手機相簿的「日日好圖」資料夾。' : r === 'shared' ? '請在分享選單選擇要存到哪裡。' : '✅ 已開始下載。'); } catch (e) { toast(IS_APP ? '❌ 沒有存成功，請再試一次。' : '❌ 下載沒有成功，請再試一次。', true); } } }, IS_APP ? '📥 存到相簿' : '⬇️ 下載'),
           h('button', { type: 'button', class: 'btn btn-sage', onclick: async () => { await BH.Editor.loadRecord(rec); persist(); location.hash = '#editor'; } }, '✏️ 重新編輯'),
-          h('button', { type: 'button', class: 'btn btn-danger wide', onclick: ev => twoTap(ev.currentTarget, '再按一次確定刪除', async () => {
+          h('button', { type: 'button', class: 'btn btn-danger wide', onclick: ev => twoTap(ev.currentTarget, '⚠️ 再按一次確定刪除', async () => {
             try { await BH.Store.deleteImage(rec.id); toast('🗑️ 已刪除這張圖片。'); } catch (e) { toast('刪除沒有成功，請再試一次。', true); }
             renderGallery();
-          }) }, '🗑️ 刪除'))));
+          }) }, '🗑️ 刪除這張圖片'))));
     });
 
     const hl = document.getElementById('historyList');
     hl.innerHTML = '';
     const hist = BH.Store.getHistory();
-    if (!hist.length) hl.append(h('li', null, h('span', { class: 'h-text' }, '還沒有創作紀錄。')));
+    if (!hist.length) hl.append(h('li', null, h('span', { class: 'h-text' }, '還沒有創作設定紀錄。')));
     hist.forEach(item => {
-      const d = new Date(item.at);
       hl.append(h('li', null,
-        h('span', { class: 'h-text' }, h('b', null, (item.lines || []).join('｜')), `\n${item.text ? '「' + item.text.replace(/\n/g, ' ') + '」　' : ''}${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`),
-        h('button', { type: 'button', class: 'btn btn-small', onclick: () => {
-          if (item.kind === 'editor') { BH.state.editor = { ...BH.Editor.defaults(), ...item.editor }; if (BH.state.editor.tpl === 'photo') BH.state.editor.tpl = 'plain'; persist(); location.hash = '#editor'; return; }
-          const keepEditor = S().editor;
-          BH.state = Object.assign(freshState(), item.snap, { editor: keepEditor, started: true, step: 6, maxStep: 6 });
-          persist(); location.hash = '#make';
-        } }, '🔁 用這組設定再做一次'),
-        h('button', { type: 'button', class: 'btn btn-danger btn-small', 'aria-label': '刪除這筆紀錄', onclick: () => { BH.Store.removeHistory(item.id); renderGallery(); } }, '🗑️')));
+        h('span', { class: 'h-text' },
+          h('span', { class: 'h-title' }, (item.lines || []).join('｜')),
+          h('span', { class: 'h-sub' }, `${hm(new Date(item.at))}　${item.text ? '「' + item.text.replace(/\n/g, ' ') + '」' : ''}`)),
+        h('div', { class: 'h-actions' },
+          h('button', { type: 'button', class: 'btn btn-small', onclick: () => {
+            if (item.kind === 'editor') { BH.state.editor = { ...BH.Editor.defaults(), ...item.editor }; if (BH.state.editor.tpl === 'photo') BH.state.editor.tpl = 'plain'; persist(); location.hash = '#editor'; return; }
+            const keepEditor = S().editor;
+            BH.state = Object.assign(freshState(), item.snap, { editor: keepEditor, started: true, step: 6, maxStep: 6 });
+            persist(); location.hash = '#make';
+          } }, '🔁 用原設定再做'),
+          h('button', { type: 'button', class: 'btn btn-danger btn-small', onclick: ev => twoTap(ev.currentTarget, '⚠️ 再按一次確定刪除', () => { BH.Store.removeHistory(item.id); toast('🗑️ 已刪除這筆紀錄（圖片不受影響）。'); renderGallery(); }) }, '🗑️ 刪除紀錄'))));
     });
+    document.getElementById('tabImages').textContent = `🖼️ 已存圖片（${imgs.length}）`;
+    document.getElementById('tabHistory').textContent = `📝 設定紀錄（${hist.length}）`;
+    setGalleryTab(galleryTab);
   }
   document.getElementById('btnClearAll').addEventListener('click', ev => {
     const hint = document.getElementById('clearConfirmHint');

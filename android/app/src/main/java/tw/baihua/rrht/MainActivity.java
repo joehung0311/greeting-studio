@@ -130,7 +130,7 @@ public class MainActivity extends Activity {
     private class Bridge {
         @JavascriptInterface
         public String version() {
-            return "1.2.3-beta.1";
+            return "1.2.4-beta.1";
         }
 
         /** 存到手機相簿「Pictures/日日好圖」。回傳 ok 或錯誤代碼 */

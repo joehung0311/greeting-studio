@@ -9,6 +9,7 @@
   <meta property="og:title" content="日日好圖｜baihua 長輩圖工作室">
   <meta property="og:image" content="assets/og-image.jpg">
   <meta property="og:description" content="簡單點一點，每天送祝福。">
+  <script>/* V1.2.4：記住「超大字」設定，畫面出來前就套用，避免閃一下 */try{if(localStorage.getItem('bhgs.textSize')==='xl')document.documentElement.classList.add('text-xl')}catch(e){}</script>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="assets/icons/icon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="assets/icons/icon-192.png" sizes="192x192" type="image/png">
@@ -32,7 +33,10 @@
       <img src="assets/icons/icon-96.png" alt="" width="44" height="44" class="brand-icon">
       <span><strong>日日好圖</strong><small>baihua 長輩圖工作室</small></span>
     </a>
-    <a class="btn btn-ghost btn-small nowrap" href="#home" id="topHome" hidden>🏠 首頁</a>
+    <div class="topbar-tools">
+      <button type="button" class="btn btn-ghost btn-small nowrap text-size-btn" id="textSizeBtn" aria-pressed="false">🔠 大字</button>
+      <a class="btn btn-ghost btn-small nowrap" href="#home" id="topHome" hidden><span class="tb-ic" aria-hidden="true">🏠 </span>首頁</a>
+    </div>
   </header>
 
   <main id="main">
@@ -45,29 +49,26 @@
         </picture>
         <p class="slogan">簡單點一點，每天送祝福。</p>
         <h1 id="homeTitle">今天想送誰一句祝福？</h1>
-        <p class="lead">不用註冊、不用懂電腦，跟著步驟點一點就好。</p>
       </div>
       <div class="entries">
         <a class="entry entry-main" href="#quick" id="entryQuick">
-          <span class="entry-num">01</span>
           <span class="entry-icon" aria-hidden="true">⚡</span>
-          <span class="entry-text"><strong>快速製圖</strong><span>選用途和語言，馬上配好圖片和祝福語，按一下就能傳 LINE。</span></span>
+          <span class="entry-text"><strong>快速製圖</strong><span>選用途，馬上配好圖和祝福語。</span></span>
         </a>
         <a class="entry" href="#make" id="entryStart">
-          <span class="entry-num">02</span>
           <span class="entry-icon" aria-hidden="true">🎨</span>
-          <span class="entry-text"><strong>自由創作</strong><span>一步一步自己挑圖片、畫風、文字，也可以請 AI 畫新圖。</span></span>
+          <span class="entry-text"><strong>自由創作</strong><span>自己挑圖片、畫風和文字。</span></span>
         </a>
-        <button class="entry" type="button" id="entryContinue">
-          <span class="entry-num">03</span>
-          <span class="entry-icon" aria-hidden="true">⏯️</span>
-          <span class="entry-text"><strong>繼續上次製作</strong><span id="continueHint">自動儲存上次製作進度，關閉網頁後重新開啟仍可繼續。</span></span>
-        </button>
-        <a class="entry" href="#gallery" id="entryGallery">
-          <span class="entry-num">04</span>
-          <span class="entry-icon" aria-hidden="true">🖼️</span>
-          <span class="entry-text"><strong>我的圖片</strong><span>查看已儲存的圖片及創作紀錄，可以重新編輯與下載。</span></span>
-        </a>
+        <div class="entries-mini">
+          <button class="entry" type="button" id="entryContinue">
+            <span class="entry-icon" aria-hidden="true">⏯️</span>
+            <span class="entry-text"><strong>繼續上次</strong><span id="continueHint">還沒有製作紀錄。</span></span>
+          </button>
+          <a class="entry" href="#gallery" id="entryGallery">
+            <span class="entry-icon" aria-hidden="true">🖼️</span>
+            <span class="entry-text"><strong>我的圖片</strong><span>已存的圖和紀錄</span></span>
+          </a>
+        </div>
       </div>
       <section class="install-box" id="installBox" hidden aria-label="放到手機桌面"></section>
     </section>
@@ -149,18 +150,24 @@
 
     <!-- ========== 我的圖片 ========== -->
     <section id="view-gallery" class="view" hidden aria-labelledby="galleryTitle">
-      <div class="view-head">
+      <div class="view-head compact">
         <h1 id="galleryTitle">🖼️ 我的圖片</h1>
-        <p class="notice">📌 圖片和紀錄只存在這台手機或電腦的瀏覽器裡。清除瀏覽器資料或換一台裝置，紀錄可能會消失，重要的圖片請記得下載。</p>
       </div>
-      <h2 class="sec-title">已儲存的圖片</h2>
-      <div class="gallery" id="galleryGrid"></div>
-      <h2 class="sec-title">創作紀錄</h2>
-      <p class="hint">按「用這組設定再做一次」，就會帶著當時的選擇回到製作步驟。</p>
-      <ul class="history" id="historyList"></ul>
-      <div class="danger-zone">
-        <button type="button" class="btn btn-danger" id="btnClearAll">🗑️ 清除全部紀錄</button>
-        <p class="hint" id="clearConfirmHint" hidden>確定要全部清除嗎？清除後無法復原。再按一次「確定清除」才會刪除。</p>
+      <p class="notice" id="galleryNotice"></p>
+      <div class="g-tabs" role="tablist" aria-label="我的圖片分類">
+        <button type="button" class="chip" role="tab" id="tabImages" aria-selected="true" aria-pressed="true" aria-controls="panelImages">🖼️ 已存圖片</button>
+        <button type="button" class="chip" role="tab" id="tabHistory" aria-selected="false" aria-pressed="false" aria-controls="panelHistory">📝 設定紀錄</button>
+      </div>
+      <div id="panelImages" role="tabpanel" aria-labelledby="tabImages">
+        <div class="gallery" id="galleryGrid"></div>
+      </div>
+      <div id="panelHistory" role="tabpanel" aria-labelledby="tabHistory" hidden>
+        <p class="hint">「創作設定紀錄」記的是當時的選擇，不是圖片。按「用原設定再做」會帶著當時的選擇重新製作。</p>
+        <ul class="history" id="historyList"></ul>
+        <div class="danger-zone">
+          <button type="button" class="btn btn-danger" id="btnClearAll">🗑️ 清除全部紀錄</button>
+          <p class="hint" id="clearConfirmHint" hidden>確定要清除全部「已存圖片」「創作設定紀錄」「我的常用祝福語」和製作進度嗎？清除後無法復原。再按一次「確定清除」才會刪除。</p>
+        </div>
       </div>
     </section>
   </main>

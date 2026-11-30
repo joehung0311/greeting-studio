@@ -67,6 +67,23 @@ window.BH = window.BH || {};
   const isIOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   BH.UI = { h, toast, stamp, downloadBlob, opt, isIOS, isApp: !!App };
 
+  /* V1.2.4：標準／超大字切換（記住設定；不影響存出來的圖片） */
+  function syncTextSize() {
+    const xl = document.documentElement.classList.contains('text-xl');
+    const b = document.getElementById('textSizeBtn');
+    if (!b) return;
+    b.innerHTML = `<span class="tb-ic" aria-hidden="true">🔠 </span>${xl ? '標準字' : '大字'}`;
+    b.setAttribute('aria-pressed', xl ? 'true' : 'false');
+    b.setAttribute('aria-label', xl ? '目前是超大字，按一下改回標準字' : '目前是標準字，按一下改成超大字');
+  }
+  document.getElementById('textSizeBtn').addEventListener('click', () => {
+    const xl = document.documentElement.classList.toggle('text-xl');
+    try { localStorage.setItem('bhgs.textSize', xl ? 'xl' : 'std'); } catch (e) {}
+    syncTextSize();
+    toast(xl ? '🔠 已改成超大字，下次打開也會記住。' : '🔠 已改回標準字。');
+  });
+  syncTextSize();
+
   /* ---------- 編輯器 ---------- */
   const INK_COLORS = ['#FFFFFF', '#33281F', '#C0262D', '#D84315', '#F2B705', '#2E7D5B', '#255FA8', '#B02E5A', '#6B3E1E', '#7B4BB7'];
   const PHOTO_KEY = 'editor-photo';
@@ -269,13 +286,15 @@ window.BH = window.BH || {};
     /* 8. 儲存 */
     const canShare = !!App || !window.claude && !!(navigator.canShare && navigator.share && window.File && navigator.canShare({ files: [new File([new Blob(['x'], { type: 'image/png' })], 'x.png', { type: 'image/png' })] }));
     root.append(h('p', { class: 'ed-group-title' }, '💾 更多儲存方式'));
-    root.append(section('⑧ 存成 PNG／JPG、存到我的圖片',
+    root.append(section(App ? '⑧ 存到相簿、存到我的圖片' : '⑧ 存成 PNG／JPG、存到我的圖片',
       h('div', { class: 'save-row' },
-        h('button', { type: 'button', class: 'btn', onclick: () => save('png') }, '⬇️ 存成 PNG'),
-        h('button', { type: 'button', class: 'btn', onclick: () => save('jpg') }, '⬇️ 存成 JPG'),
+        h('button', { type: 'button', class: 'btn', onclick: () => save('png') }, App ? '📥 存到相簿（PNG 高畫質）' : '⬇️ 存成 PNG'),
+        h('button', { type: 'button', class: 'btn', onclick: () => save('jpg') }, App ? '📥 存到相簿（JPG 檔案小）' : '⬇️ 存成 JPG'),
         h('button', { type: 'button', class: 'btn btn-sage wide', onclick: saveToGallery }, '💾 存到「我的圖片」'),
         canShare ? h('button', { type: 'button', class: 'btn btn-ghost wide', onclick: share }, '📤 直接分享（LINE 等）') : null),
-      h('p', { class: 'hint' }, isIOS ? 'iPhone 小提醒：按「存成 PNG」後，如果跳出圖片預覽，請按分享按鈕，再選「儲存影像」。也可以直接長按上面的預覽圖儲存。' : 'PNG 畫質最好；JPG 檔案比較小，傳 LINE 比較快。')));
+      h('p', { class: 'hint' }, App
+        ? '「存到相簿」會存進手機相簿的「日日好圖」資料夾（Android 9 以下會改開分享選單，請選要存的位置）。「存到我的圖片」是存在 App 裡，方便之後重新編輯。'
+        : isIOS ? 'iPhone 小提醒：按「存成 PNG」後，如果跳出圖片預覽，請按分享按鈕，再選「儲存影像」。也可以直接長按上面的預覽圖儲存。' : 'PNG 畫質最好；JPG 檔案比較小，傳 LINE 比較快。')));
   }
 
   function syncDragClass() { const pv = document.getElementById('pvZoom'); if (pv) pv.classList.toggle('is-drag', dragMode); }
@@ -295,7 +314,7 @@ window.BH = window.BH || {};
       if (r === 'shared') { toast('請在分享選單選擇要存到哪裡，或直接傳給親友。'); return; }
       toast(`✅ 圖片已存好（${type.toUpperCase()}），可以到手機的「下載」或相簿找找看。`);
     } catch (err) {
-      toast('❌ 儲存沒有成功，請再按一次。如果還是不行，可以長按預覽圖片儲存。', true);
+      toast(App ? '❌ 沒有存進相簿，請再按一次。如果還是不行，請按「分享」再選要存的位置。' : '❌ 儲存沒有成功，請再按一次。如果還是不行，可以長按預覽圖片儲存。', true);
     }
   }
   function canShareFiles() {
@@ -335,7 +354,7 @@ window.BH = window.BH || {};
       BH.App && BH.App.logHistory('editor');
       toast('✅ 已存到「我的圖片」，回首頁按「我的圖片」就能看到。');
     } catch (err) {
-      toast('❌ 這台裝置暫時不能存到「我的圖片」，請改按「存成 PNG」下載。', true);
+      toast(App ? '❌ 這次沒有存進「我的圖片」，請改按「存到相簿」。' : '❌ 這台裝置暫時不能存到「我的圖片」，請改按「存成 PNG」下載。', true);
     }
   }
 

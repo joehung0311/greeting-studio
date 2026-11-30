@@ -1,6 +1,6 @@
 /* 日日好圖｜離線快取（Service Worker）
  * 更新網站時，請把 VERSION 改成新的版本號，使用者下次開啟就會拿到新檔案。 */
-const VERSION = 'v1.2.3-beta.1';
+const VERSION = 'v1.2.4-beta.1';
 const CORE = `rrht-core-${VERSION}`;
 const FONTS = 'rrht-fonts';
 const LOCAL = 'rrht-local-v1'; /* 內建字型切片與底圖大圖：用到才存，之後離線可用 */
