@@ -397,3 +397,18 @@ body.has-bar .toast { bottom: calc(92px + env(safe-area-inset-bottom)); }
 @media (min-width: 560px) { .q-main { grid-template-columns: 1fr 1fr; } }
 .q-editbox { margin-top: 10px; }
 .q-editbox textarea { width: 100%; min-height: 110px; font: inherit; font-size: 20px; padding: 12px; border-radius: 14px; border: 2px solid var(--line); }
+
+/* ---------- V1.2.3 圖片底圖、文字樣式、移動文字 ---------- */
+.bg-cats { margin: 0 0 10px; }
+.bg-cats .chip { min-height: 44px; font-size: 17px; }
+.tpl img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 10px; background: #F3E9DA; }
+.style-opts .font-sample { font-size: 26px; line-height: 1.2; }
+.st-gold { color: #C08A10; text-shadow: 1px 2px 0 #6B3B00; }
+.st-outline { color: #fff; -webkit-text-stroke: 1.2px #2A1B10; paint-order: stroke fill; }
+.st-band { background: rgba(40,25,15,.62); color: #fff; padding: 0 8px; border-radius: 8px; }
+.st-soft { text-shadow: 0 0 6px rgba(0,0,0,.35); }
+.seg-row { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: 10px; }
+.seg-label { font-weight: 700; min-width: 3.2em; }
+.seg-row .chips { margin-top: 0; }
+.pv-canvas.is-drag { touch-action: none; cursor: move; outline: 4px dashed var(--orange); outline-offset: 3px; border-radius: 12px; }
+.pv-canvas.is-drag .pv-zoom-hint { display: none; }

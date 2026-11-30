@@ -1,6 +1,6 @@
 # 日日好圖｜底圖素材規格與授權紀錄
 
-> 版本：V1.2.1 起適用｜素材由作者（Nea）與 ChatGPT 製作，程式整合由開發端處理。
+> 版本：V1.2.1 起適用（V1.2.3 起已收錄 40 張圖片底圖；新批次規格見 docs/assets/RRHT-ASSET-SPEC-V1.1.md）｜素材由作者（Nea）與 ChatGPT 製作，程式整合由開發端處理。
 > 原有 13 張 Canvas 程式繪製底圖全部保留，與圖片底圖並存。
 
 ---
@@ -180,4 +180,9 @@ App 輸出比例有 1:1、9:16、2:3、16:9 四種，同一張底圖用「**以�
 | sunrise、mountain、lotus、rose、sunflower、coffee、tea、cat、dog、redgold、flowers、plain、night（13 張） | Canvas 程式繪製 | 開發端原創程式碼（`js/templates.js`） | 本專案自有 |
 | App 圖示、首頁封面「日日好圖」插畫 | 圖片 | 作者提供 | 作者自有 |
 
-圖片底圖：尚未收錄（等待第一批素材）。
+| 圖片底圖 40 張（Vol.01 20 張、Vol.02 20 張），檔案在 `assets/backgrounds/` | AI 生成（`ai-generated`） | 作者 Nea 規劃需求，以 OpenAI ChatGPT Work 自行生成；生成日期 2026-11-30；批次 RRHT-ASSETS-VOL01、RRHT-ASSETS-VOL02 | `ai_generated_authorized`：作者 2026-11-30 確認可用於 App 內建、離線使用、裁切轉檔與文字合成、使用者製作分享、公開發布及商業使用；`exclusive: false`，不宣稱具有排他性著作權 |
+| 內建字型 7 套（`fonts/`） | 開源字型 | Fontsource：Noto Sans TC、霞鶩文楷 TC、jf 粉圓、Cactus Classical Serif、芫荽、Chiron GoRound TC、Noto Sans KR | SIL Open Font License 1.1（各資料夾附 LICENSE.txt） |
+
+- 每張圖片底圖的完整紀錄（來源、授權、原生圖與交付圖 SHA-256、QC 分數）在 `assets/backgrounds/backgrounds.json` 的 `source`、`license`、`provenance` 欄位；兩批的完整 manifest 在 `docs/assets/`。
+- 原始 PNG、originals、提示詞與 QC 報告歸檔在作者的 Google Drive，**不放進 GitHub 或 APK**。
+- 之後的批次請依 `docs/assets/RRHT-ASSET-SPEC-V1.1.md` 生產，交付前執行 `tools/check_batch.py`；整合時用 `tools/merge_bg.py` 合併。

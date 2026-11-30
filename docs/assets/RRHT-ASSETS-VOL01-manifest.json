@@ -1,0 +1,2608 @@
+{
+ "project": "RRHT-ASSETS-VOL01",
+ "schema_version": "1.1",
+ "date": "2026-11-30",
+ "app_spec": "ASSETS.md V1.2.1 起適用",
+ "planned": 20,
+ "approved": 20,
+ "theme_labels": {
+  "morning": "早安",
+  "happy": "幸福快樂",
+  "valentine": "情人節",
+  "mother": "母親節",
+  "birthday": "生日",
+  "health": "平安健康",
+  "wisdom": "人生智慧",
+  "dragonboat": "端午節",
+  "encouragement": "加油打氣",
+  "good_day": "美好的一天",
+  "weekend": "週末",
+  "new_year": "新年",
+  "noon": "午安",
+  "gratitude": "感恩",
+  "cny": "春節",
+  "fortune": "財運",
+  "midautumn": "中秋節",
+  "chongyang": "重陽節",
+  "christmas": "聖誕節",
+  "night": "晚安",
+  "father": "父親節",
+  "winter_solstice": "冬至",
+  "care": "關心朋友",
+  "weather": "天氣問候"
+ },
+ "assets": [
+  {
+   "id": "flower-rose-01",
+   "category": "flower",
+   "title": "晨露玫瑰",
+   "tags": [
+    "晨露玫瑰",
+    "玫瑰粉",
+    "鼠尾草綠"
+   ],
+   "themes": [
+    "morning",
+    "happy",
+    "valentine",
+    "mother",
+    "birthday"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#452637",
+   "focal": {
+    "x": 0.5,
+    "y": 0.61
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.05,
+     "w": 0.84,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-rose-01.webp",
+    "thumb": "thumb/flower-rose-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 1,
+    "batch": 1,
+    "style": "精緻微距花卉攝影",
+    "planned_palette": "玫瑰粉／鼠尾草綠",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 1,
+      "attempt": 1,
+      "seconds": 28.191,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/flower/flower-rose-01.png",
+     "filename": "flower-rose-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3462771,
+     "sha256": "58a8ef55a8da73f8afb4c966ad30af60e4376ceb36df7ae7edeb57acec10be7f"
+    },
+    "original": {
+     "path": "originals/flower-rose-01.png",
+     "filename": "flower-rose-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1866443,
+     "sha256": "c5db7caeb532cf0ff6e007e8ed4d58091b8271bcf830e01e55ca1720b35615f2"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 19,
+     "diversity": 13,
+     "crop": 9,
+     "technical": 9,
+     "score": 94,
+     "notes": "花瓣及透明露珠自然。綠色淺景深讓上方易疊字，直式會切少量側瓣。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "玫瑰粉",
+     "鼠尾草綠"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.0,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "flower-lotus-01",
+   "category": "flower",
+   "title": "清晨荷塘",
+   "tags": [
+    "清晨荷塘",
+    "水青",
+    "淡粉"
+   ],
+   "themes": [
+    "morning",
+    "health",
+    "wisdom",
+    "dragonboat"
+   ],
+   "season": "summer",
+   "tone": "light",
+   "ink": "#183B45",
+   "focal": {
+    "x": 0.48,
+    "y": 0.55
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.05,
+     "w": 0.84,
+     "h": 0.3,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-lotus-01.webp",
+    "thumb": "thumb/flower-lotus-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 2,
+    "batch": 1,
+    "style": "自然生態攝影",
+    "planned_palette": "水青／淡粉",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 2,
+      "attempt": 1,
+      "seconds": 103.604,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/flower/flower-lotus-01.png",
+     "filename": "flower-lotus-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3367830,
+     "sha256": "19e59317417b91cd8822a4550d587e78c33b5b472d85be6e7608d52f2816d522"
+    },
+    "original": {
+     "path": "originals/flower-lotus-01.png",
+     "filename": "flower-lotus-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1817831,
+     "sha256": "7640bd1b6d735154c5be94892a46a0dcef1daea5dbadfe1a2e181a81d310f0f1"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 19,
+     "diversity": 14,
+     "crop": 9,
+     "technical": 9,
+     "score": 95,
+     "notes": "荷花、荷葉和水線都可辨，青水霧有輕微漸層，直式裁掉部分外側葉片。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "水青",
+     "淡粉"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.271,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "flower-sunflower-01",
+   "category": "flower",
+   "title": "陽光向日葵",
+   "tags": [
+    "陽光向日葵",
+    "明黃",
+    "晴空藍"
+   ],
+   "themes": [
+    "morning",
+    "cheer",
+    "niceday"
+   ],
+   "season": "summer",
+   "tone": "light",
+   "ink": "#214569",
+   "focal": {
+    "x": 0.51,
+    "y": 0.53
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.04,
+     "w": 0.84,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-sunflower-01.webp",
+    "thumb": "thumb/flower-sunflower-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 3,
+    "batch": 1,
+    "style": "明亮花田攝影",
+    "planned_palette": "明黃／晴空藍",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 3,
+      "attempt": 1,
+      "seconds": 135.988,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/flower/flower-sunflower-01.png",
+     "filename": "flower-sunflower-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3850777,
+     "sha256": "9cbf86a2072660d69b6997d5cd3c8b9ec1fc178af5a6b4eb56c5083df6420a2f"
+    },
+    "original": {
+     "path": "originals/flower-sunflower-01.png",
+     "filename": "flower-sunflower-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1995451,
+     "sha256": "7a7c6ac07cc994e3cafbceb6c3e07144c8e3cb0adf403119c9af8e71af07f13c"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 18,
+     "safe_area": 18,
+     "diversity": 14,
+     "crop": 9,
+     "technical": 9,
+     "score": 93,
+     "notes": "正面花盤與藍黃對比清楚。花尖侵入上緣約三分之一底部，安全框縮短。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "明黃",
+     "晴空藍"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.165,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "flower-sakura-01",
+   "category": "flower",
+   "title": "春日櫻花",
+   "tags": [
+    "春日櫻花",
+    "櫻粉",
+    "淺藍灰"
+   ],
+   "themes": [
+    "morning",
+    "weekend",
+    "newyear",
+    "niceday"
+   ],
+   "season": "spring",
+   "tone": "light",
+   "ink": "#503B5A",
+   "focal": {
+    "x": 0.56,
+    "y": 0.6
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.05,
+     "w": 0.8,
+     "h": 0.32,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-sakura-01.webp",
+    "thumb": "thumb/flower-sakura-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 4,
+    "batch": 1,
+    "style": "日系清新春景攝影",
+    "planned_palette": "櫻粉／淺藍灰",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 4,
+      "attempt": 1,
+      "seconds": 62.323,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/flower/flower-sakura-01.png",
+     "filename": "flower-sakura-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3110676,
+     "sha256": "147d7e48f2144b7c27bd85d0dbec997ffc271327af3f385ace1ea259855bed2d"
+    },
+    "original": {
+     "path": "originals/flower-sakura-01.png",
+     "filename": "flower-sakura-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1761035,
+     "sha256": "5b014d7d8a8ded061353bcc39c30e91f5628481ab8fe8feaa3a0fd0ba9673e41"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 18,
+     "safe_area": 19,
+     "diversity": 14,
+     "crop": 8,
+     "technical": 9,
+     "score": 93,
+     "notes": "斜入櫻枝與春景吻合。左緣遠景有細花，直式裁去右側末梢。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "櫻粉",
+     "淺藍灰"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.703,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.833,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.16,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "taiwan-alishan-01",
+   "category": "taiwan",
+   "title": "阿里山雲海",
+   "tags": [
+    "阿里山雲海",
+    "霧白",
+    "靛青",
+    "冷綠"
+   ],
+   "themes": [
+    "morning",
+    "health",
+    "wisdom"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#182A4B",
+   "focal": {
+    "x": 0.5,
+    "y": 0.57
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.04,
+     "w": 0.84,
+     "h": 0.3,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-alishan-01.webp",
+    "thumb": "thumb/taiwan-alishan-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 5,
+    "batch": 2,
+    "style": "壯闊高山風景攝影",
+    "planned_palette": "霧白／靛青／冷綠",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 5,
+      "attempt": 1,
+      "seconds": 130.064,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/taiwan/taiwan-alishan-01.png",
+     "filename": "taiwan-alishan-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4114883,
+     "sha256": "eeb7f4eb195fbe8b980bd266a4c823ca404fb417ea9827bbd9fce13424f6ed8f"
+    },
+    "original": {
+     "path": "originals/taiwan-alishan-01.png",
+     "filename": "taiwan-alishan-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2144544,
+     "sha256": "faa80be5b32c16694bed4c62cf31993515dc917094b49b737f7c4f2bdeee5c39"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 18,
+     "diversity": 15,
+     "crop": 8,
+     "technical": 9,
+     "score": 94,
+     "notes": "冷藍雲海、層疊山脊與針葉林清楚，天空薄雲有少量條紋。直式少了兩側山勢。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "霧白",
+     "靛青",
+     "冷綠"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.171,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "taiwan-sunrise-01",
+   "category": "taiwan",
+   "title": "海岸日出",
+   "tags": [
+    "海岸日出",
+    "玫瑰灰",
+    "珊瑚橘",
+    "海藍"
+   ],
+   "themes": [
+    "morning",
+    "newyear",
+    "cheer"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#492D3E",
+   "focal": {
+    "x": 0.5,
+    "y": 0.49
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.04,
+     "w": 0.84,
+     "h": 0.32,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-sunrise-01.webp",
+    "thumb": "thumb/taiwan-sunrise-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 6,
+    "batch": 2,
+    "style": "臺灣海岸風景攝影",
+    "planned_palette": "玫瑰灰／珊瑚橘／海藍",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 6,
+      "attempt": 1,
+      "seconds": 26.3,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/taiwan/taiwan-sunrise-01.png",
+     "filename": "taiwan-sunrise-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3973589,
+     "sha256": "6369443b92a41bd6aabd69dcc9f7d61f6f0630813dbc3d6f2907198cf9734a1d"
+    },
+    "original": {
+     "path": "originals/taiwan-sunrise-01.png",
+     "filename": "taiwan-sunrise-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2148317,
+     "sha256": "9d07a86e3fa3a4d0b061333ad782d851a4b4937cb239e77495b130891fff548b"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 19,
+     "diversity": 15,
+     "crop": 9,
+     "technical": 9,
+     "score": 96,
+     "notes": "海平線、旭日和礫石都清楚。桃灰天空可疊深字；16:9 主要保留日出與浪線。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "玫瑰灰",
+     "珊瑚橘",
+     "海藍"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.473,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "taiwan-ricefield-01",
+   "category": "taiwan",
+   "title": "金色稻田",
+   "tags": [
+    "金色稻田",
+    "稻黃",
+    "嫩綠",
+    "淡青"
+   ],
+   "themes": [
+    "noon",
+    "weekend",
+    "thanks"
+   ],
+   "season": "autumn",
+   "tone": "light",
+   "ink": "#224D54",
+   "focal": {
+    "x": 0.51,
+    "y": 0.55
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.04,
+     "w": 0.84,
+     "h": 0.28,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-ricefield-01.webp",
+    "thumb": "thumb/taiwan-ricefield-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 7,
+    "batch": 2,
+    "style": "臺灣田園風景攝影",
+    "planned_palette": "稻黃／嫩綠／淡青",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 7,
+      "attempt": 1,
+      "seconds": 88.566,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/taiwan/taiwan-ricefield-01.png",
+     "filename": "taiwan-ricefield-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5330849,
+     "sha256": "701a909335347cb61669cb556890fc141ff28affa3e45a36ca44f2505e673aa9"
+    },
+    "original": {
+     "path": "originals/taiwan-ricefield-01.png",
+     "filename": "taiwan-ricefield-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2840839,
+     "sha256": "bc4826563fdd7bbfbbd58afe4551594ab8c00c3a0ad474733849470c467d2e00"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 18,
+     "diversity": 15,
+     "crop": 8,
+     "technical": 9,
+     "score": 94,
+     "notes": "稻穗成熟色帶、田埂和水渠各有層次，淺青空有薄雲。窄版仍見中間灌溉渠及左右稻作。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "稻黃",
+     "嫩綠",
+     "淡青"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.183,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "taiwan-trail-01",
+   "category": "taiwan",
+   "title": "山林步道",
+   "tags": [
+    "山林步道",
+    "苔綠",
+    "灰褐",
+    "灰綠"
+   ],
+   "themes": [
+    "health",
+    "weekend",
+    "wisdom"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#183B28",
+   "focal": {
+    "x": 0.54,
+    "y": 0.57
+   },
+   "safe": [
+    {
+     "x": 0.27,
+     "y": 0.13,
+     "w": 0.46,
+     "h": 0.28,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-trail-01.webp",
+    "thumb": "thumb/taiwan-trail-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 8,
+    "batch": 2,
+    "style": "森林療癒攝影",
+    "planned_palette": "苔綠／灰褐／灰綠",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 8,
+      "attempt": 1,
+      "seconds": 53.128,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/taiwan/taiwan-trail-01.png",
+     "filename": "taiwan-trail-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 6458158,
+     "sha256": "b0ae315e2e0f2bbe859028e882c8eb1d8120b4d8c88c65d3b83143e858267556"
+    },
+    "original": {
+     "path": "originals/taiwan-trail-01.png",
+     "filename": "taiwan-trail-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 3195743,
+     "sha256": "ede5cb45fc1a56d6b8c213608e9510202053e3dba90a57b81c50173f61bc418d"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 16,
+     "diversity": 15,
+     "crop": 8,
+     "technical": 9,
+     "score": 92,
+     "notes": "林間石階與苔蘚清楚。上緣兩側枝葉較密，字框採中央霧區，長句宜換行。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "苔綠",
+     "灰褐",
+     "灰綠"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.433,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "festival-cny-01",
+   "category": "festival",
+   "title": "春節納福",
+   "tags": [
+    "春節納福",
+    "朱紅",
+    "金箔"
+   ],
+   "themes": [
+    "cny",
+    "newyear",
+    "wealth"
+   ],
+   "season": "winter",
+   "tone": "dark",
+   "ink": "#FFF0CB",
+   "focal": {
+    "x": 0.5,
+    "y": 0.59
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.045,
+     "w": 0.84,
+     "h": 0.27,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-cny-01.webp",
+    "thumb": "thumb/festival-cny-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 9,
+    "batch": 3,
+    "style": "紅金傳統立體紙雕",
+    "planned_palette": "朱紅／金箔",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 9,
+      "attempt": 1,
+      "seconds": 34.561,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/festival/festival-cny-01.png",
+     "filename": "festival-cny-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4863237,
+     "sha256": "bf25daab0504fd5794008aaf6c3b637c48921f45e11401419eed6a15cab6982a"
+    },
+    "original": {
+     "path": "originals/festival-cny-01.png",
+     "filename": "festival-cny-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2361953,
+     "sha256": "879e79c8c6795fbd598c5f44c2c97598974cc7cdc5fa79104ff5d9b503b63bb5"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 19,
+     "diversity": 15,
+     "crop": 8,
+     "technical": 9,
+     "score": 95,
+     "notes": "燈籠、祥雲與元寶有清楚紙雕層次。純朱紅可疊淺字，窄裁切取中央燈籠與部分元寶。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "朱紅",
+     "金箔"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.023,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "festival-midautumn-01",
+   "category": "festival",
+   "title": "中秋月圓",
+   "tags": [
+    "中秋月圓",
+    "深靛藍",
+    "月白"
+   ],
+   "themes": [
+    "midautumn"
+   ],
+   "season": "autumn",
+   "tone": "dark",
+   "ink": "#FFF1C9",
+   "focal": {
+    "x": 0.49,
+    "y": 0.43
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.66,
+     "w": 0.84,
+     "h": 0.28,
+     "pos": "bottom"
+    }
+   ],
+   "files": {
+    "full": "full/festival-midautumn-01.webp",
+    "thumb": "thumb/festival-midautumn-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 10,
+    "batch": 3,
+    "style": "夜景繪本插畫",
+    "planned_palette": "深靛藍／月白",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 10,
+      "attempt": 1,
+      "seconds": 89.135,
+      "result": "generated"
+     },
+     {
+      "i": 10,
+      "attempt": 2,
+      "revision": "第一版的月亮、兔子和月餅垂直跨度過大，下方留白不足。主題完整保留，改成尺寸更緊湊的夜景繪本畫：月亮直徑約全幅 26%，月面最高點 y=.19，兔與月餅最底 y=.64，下方 y=.69–1.00 只保留深靛藍微漸層。避免任何角落花枝。",
+      "seconds": 59.337,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/festival/festival-midautumn-01.png",
+     "filename": "festival-midautumn-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3419928,
+     "sha256": "2e1bd62842fcacca002eed05c193b6f3a3a92da0ca33ecf3974398da8542cdcf"
+    },
+    "original": {
+     "path": "originals/festival-midautumn-01.png",
+     "filename": "festival-midautumn-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1830291,
+     "sha256": "94b0e08ee3a3eda67b78e2109d6ea25f37b4f3dfe612bcd63df8474a1907d59c"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 20,
+     "diversity": 15,
+     "crop": 8,
+     "technical": 9,
+     "score": 96,
+     "notes": "再生版完整呈現月面、月兔和無字月餅。下緣靛藍可放雙行，16:9 仍見三個節令元素。",
+     "attempt": 2
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "深靛藍",
+     "月白"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.183,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "festival-dragonboat-01",
+   "category": "festival",
+   "title": "端午安康",
+   "tags": [
+    "端午安康",
+    "竹綠",
+    "米白",
+    "棕"
+   ],
+   "themes": [
+    "dragonboat"
+   ],
+   "season": "summer",
+   "tone": "light",
+   "ink": "#3B392D",
+   "focal": {
+    "x": 0.53,
+    "y": 0.57
+   },
+   "safe": [
+    {
+     "x": 0.07,
+     "y": 0.04,
+     "w": 0.86,
+     "h": 0.19,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-dragonboat-01.webp",
+    "thumb": "thumb/festival-dragonboat-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 11,
+    "batch": 3,
+    "style": "節令靜物攝影",
+    "planned_palette": "竹綠／米白／棕",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 11,
+      "attempt": 1,
+      "seconds": 59.434,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/festival/festival-dragonboat-01.png",
+     "filename": "festival-dragonboat-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4839594,
+     "sha256": "432c359d4015a60dbad402a83e306fff1e37cd5db15685e5874549b6601e6a6e"
+    },
+    "original": {
+     "path": "originals/festival-dragonboat-01.png",
+     "filename": "festival-dragonboat-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2481563,
+     "sha256": "2dc7de45d4411e8b4137a490ccf34bb47066c2fc7f3ca66553a90ede06b9666a"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 17,
+     "diversity": 15,
+     "crop": 8,
+     "technical": 9,
+     "score": 93,
+     "notes": "可辨葉包、糯米與艾草，材質自然；完整粽子的尖頂縮小安全區高度。直式保留兩顆粽子的核心。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "竹綠",
+     "米白",
+     "棕"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.654,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.775,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.0,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "festival-mother-01",
+   "category": "festival",
+   "title": "母親節花束",
+   "tags": [
+    "母親節花束",
+    "奶油白",
+    "玫粉"
+   ],
+   "themes": [
+    "mother",
+    "thanks"
+   ],
+   "season": "spring",
+   "tone": "light",
+   "ink": "#663447",
+   "focal": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "safe": [
+    {
+     "x": 0.07,
+     "y": 0.74,
+     "w": 0.86,
+     "h": 0.22,
+     "pos": "bottom"
+    }
+   ],
+   "files": {
+    "full": "full/festival-mother-01.webp",
+    "thumb": "thumb/festival-mother-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 12,
+    "batch": 3,
+    "style": "柔和花藝攝影",
+    "planned_palette": "奶油白／玫粉",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 12,
+      "attempt": 1,
+      "seconds": 130.105,
+      "result": "generated"
+     },
+     {
+      "i": 12,
+      "attempt": 2,
+      "revision": "第一版花束太大且緞帶伸到底部，留白不足。縮成中型圓花束，短緞帶自然收束。整束自頂至底置於 y=.15–.64、x=.24–.77。下方 y=.68–1.00 保持連續淺米杏低對比空白。畫面不加任何配件或卡片。",
+      "seconds": 32.188,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/festival/festival-mother-01.png",
+     "filename": "festival-mother-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3315499,
+     "sha256": "5f7da239146f86ede47be9f89c931a4da385e1b54f6d9fe7dbd18d8555390764"
+    },
+    "original": {
+     "path": "originals/festival-mother-01.png",
+     "filename": "festival-mother-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1824429,
+     "sha256": "3b92162c010a96a4838a6282749d5f5354632516a9f6faa8da337669f42c9136"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 18,
+     "diversity": 14,
+     "crop": 8,
+     "technical": 9,
+     "score": 93,
+     "notes": "再生版短緞帶收住，米杏下緣較整潔，康乃馨皺瓣在手機縮小後仍清楚。",
+     "attempt": 2
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "奶油白",
+     "玫粉"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.654,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.775,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.0,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "festival-chongyang-01",
+   "category": "festival",
+   "title": "重陽秋菊",
+   "tags": [
+    "重陽秋菊",
+    "秋黃",
+    "米絹",
+    "苔綠"
+   ],
+   "themes": [
+    "chongyang",
+    "health"
+   ],
+   "season": "autumn",
+   "tone": "light",
+   "ink": "#594827",
+   "focal": {
+    "x": 0.5,
+    "y": 0.57
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.05,
+     "w": 0.84,
+     "h": 0.22,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-chongyang-01.webp",
+    "thumb": "thumb/festival-chongyang-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 13,
+    "batch": 4,
+    "style": "古典工筆花卉",
+    "planned_palette": "秋黃／米絹／苔綠",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 13,
+      "attempt": 1,
+      "seconds": 105.522,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/festival/festival-chongyang-01.png",
+     "filename": "festival-chongyang-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5172143,
+     "sha256": "5d8c1f1fb0fd25907fa3a7bc932a454777d9259acce0505caa8f70a39374e412"
+    },
+    "original": {
+     "path": "originals/festival-chongyang-01.png",
+     "filename": "festival-chongyang-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2561537,
+     "sha256": "090ba93fe841ffabc9d95aae844c6ad6c15005abf7e23c9129230db5cf166282"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 19,
+     "diversity": 15,
+     "crop": 8,
+     "technical": 9,
+     "score": 95,
+     "notes": "菊瓣線描、米絹底與疏密層次可辨。上緣米色適合深字，直式會捨棄兩側小花。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "秋黃",
+     "米絹",
+     "苔綠"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.0,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "festival-xmas-01",
+   "category": "festival",
+   "title": "溫馨聖誕",
+   "tags": [
+    "溫馨聖誕",
+    "冷杉綠",
+    "莓紅",
+    "暖白"
+   ],
+   "themes": [
+    "xmas"
+   ],
+   "season": "winter",
+   "tone": "light",
+   "ink": "#523C3C",
+   "focal": {
+    "x": 0.51,
+    "y": 0.61
+   },
+   "safe": [
+    {
+     "x": 0.09,
+     "y": 0.05,
+     "w": 0.82,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-xmas-01.webp",
+    "thumb": "thumb/festival-xmas-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 14,
+    "batch": 4,
+    "style": "冬日繪本插畫",
+    "planned_palette": "冷杉綠／莓紅／暖白",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 14,
+      "attempt": 1,
+      "seconds": 66.423,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/festival/festival-xmas-01.png",
+     "filename": "festival-xmas-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4709377,
+     "sha256": "844ee4aaaf222c4dccc7b18adff4937fac02d88fe90dee919cba2f380dfdb77c"
+    },
+    "original": {
+     "path": "originals/festival-xmas-01.png",
+     "filename": "festival-xmas-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2395071,
+     "sha256": "200ae6fd97a4ba0332a46bcf518b0b28a165105ba8f12c2a6e23fc67f5f4c180"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 19,
+     "diversity": 15,
+     "crop": 8,
+     "technical": 9,
+     "score": 95,
+     "notes": "樹、暖燈與素色包裝均清楚。牆面的粉彩紋理輕，橫式裁切會壓近樹尖及禮物。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "冷杉綠",
+     "莓紅",
+     "暖白"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.686,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.813,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.0,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "ink-landscape-01",
+   "category": "ink",
+   "title": "水墨山水",
+   "tags": [
+    "水墨山水",
+    "炭墨灰",
+    "米白"
+   ],
+   "themes": [
+    "wisdom",
+    "health",
+    "night"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#3D3A34",
+   "focal": {
+    "x": 0.53,
+    "y": 0.55
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.06,
+     "w": 0.84,
+     "h": 0.31,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/ink-landscape-01.webp",
+    "thumb": "thumb/ink-landscape-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 15,
+    "batch": 4,
+    "style": "淡墨山水｜宣紙",
+    "planned_palette": "炭墨灰／米白",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 15,
+      "attempt": 1,
+      "seconds": 138.624,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/ink/ink-landscape-01.png",
+     "filename": "ink-landscape-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5030012,
+     "sha256": "b17a6174b82c7c4cce6827fe5729e39cd969aae082c7e4904508bd126ab11e74"
+    },
+    "original": {
+     "path": "originals/ink-landscape-01.png",
+     "filename": "ink-landscape-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2573156,
+     "sha256": "f4e3c85fb432248ecca2c1dde4cc29b0686a88e0431b586ff071291bf04e7ef6"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 20,
+     "diversity": 15,
+     "crop": 9,
+     "technical": 9,
+     "score": 97,
+     "notes": "濃淡墨皴和紙白溪流區分清楚，頂部有整片紙白。直式保留主峰與中央水線。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "炭墨灰",
+     "米白"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.327,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "ink-bamboo-01",
+   "category": "ink",
+   "title": "清雅墨竹",
+   "tags": [
+    "清雅墨竹",
+    "墨綠灰",
+    "宣紙白"
+   ],
+   "themes": [
+    "wisdom",
+    "health",
+    "father"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#253D31",
+   "focal": {
+    "x": 0.52,
+    "y": 0.55
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.04,
+     "w": 0.84,
+     "h": 0.24,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/ink-bamboo-01.webp",
+    "thumb": "thumb/ink-bamboo-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 16,
+    "batch": 4,
+    "style": "傳統寫意墨竹",
+    "planned_palette": "墨綠灰／宣紙白",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 16,
+      "attempt": 1,
+      "seconds": 43.968,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/ink/ink-bamboo-01.png",
+     "filename": "ink-bamboo-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4732121,
+     "sha256": "23536f7c960b174a9054fd5ef5c1ee53f4643405961288f824993ed2b7f95daf"
+    },
+    "original": {
+     "path": "originals/ink-bamboo-01.png",
+     "filename": "ink-bamboo-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2398703,
+     "sha256": "2c96b037247f986bf371efb302fd67b039679964b7efafeab3be80ff3a9f5a31"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 18,
+     "safe_area": 19,
+     "diversity": 15,
+     "crop": 9,
+     "technical": 9,
+     "score": 95,
+     "notes": "帶飛白筆觸和濃淡竹葉，明顯是墨竹。左緣枝梢可裁，完整主節仍可辨。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "墨綠灰",
+     "宣紙白"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.047,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "ink-plum-01",
+   "category": "ink",
+   "title": "寒梅迎春",
+   "tags": [
+    "寒梅迎春",
+    "胭脂紅",
+    "墨褐",
+    "暖白"
+   ],
+   "themes": [
+    "wisdom",
+    "newyear",
+    "winter"
+   ],
+   "season": "winter",
+   "tone": "light",
+   "ink": "#593837",
+   "focal": {
+    "x": 0.5,
+    "y": 0.39
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.68,
+     "w": 0.83,
+     "h": 0.26,
+     "pos": "bottom"
+    }
+   ],
+   "files": {
+    "full": "full/ink-plum-01.webp",
+    "thumb": "thumb/ink-plum-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 17,
+    "batch": 5,
+    "style": "古典梅花水墨淡彩",
+    "planned_palette": "胭脂紅／墨褐／暖白",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 17,
+      "attempt": 1,
+      "seconds": 63.467,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/ink/ink-plum-01.png",
+     "filename": "ink-plum-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5175699,
+     "sha256": "2b33e878263a151dd7becaf63c582c81ea6fbb729479b2cf4ec078490207724d"
+    },
+    "original": {
+     "path": "originals/ink-plum-01.png",
+     "filename": "ink-plum-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2592598,
+     "sha256": "5d0b56e0816132a006149eb67ef6f23d437d2c82aa7b781f4053c55122c7517b"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 20,
+     "diversity": 15,
+     "crop": 8,
+     "technical": 9,
+     "score": 96,
+     "notes": "五瓣梅、墨褐乾枝與宣紙紋理清楚，紙白留在下段。窄裁切仍見胭脂主花簇。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "胭脂紅",
+     "墨褐",
+     "暖白"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.678,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.803,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.0,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "life-tea-01",
+   "category": "life",
+   "title": "一盞熱茶",
+   "tags": [
+    "一盞熱茶",
+    "蜜茶棕",
+    "燕麥米",
+    "灰橄欖"
+   ],
+   "themes": [
+    "noon",
+    "care",
+    "thanks"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#684327",
+   "focal": {
+    "x": 0.5,
+    "y": 0.61
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.05,
+     "w": 0.84,
+     "h": 0.34,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/life-tea-01.webp",
+    "thumb": "thumb/life-tea-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 18,
+    "batch": 5,
+    "style": "日系水彩靜物",
+    "planned_palette": "蜜茶棕／燕麥米／灰橄欖",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 18,
+      "attempt": 1,
+      "seconds": 127.968,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/life/life-tea-01.png",
+     "filename": "life-tea-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4910464,
+     "sha256": "8dc76a45959b437df8b7c32e05950b552f812fc03ec387b6e006d11dc2b6b6df"
+    },
+    "original": {
+     "path": "originals/life-tea-01.png",
+     "filename": "life-tea-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2505307,
+     "sha256": "ae1f020a12197a9620f0a3ab96b2fed9d0fac38574600b23c42d1e0e2325c0f1"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 20,
+     "diversity": 15,
+     "crop": 9,
+     "technical": 9,
+     "score": 97,
+     "notes": "陶杯、琥珀茶湯、薄水汽和溫白紙有透明水彩層次。頂部可以放較長的雙行。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "蜜茶棕",
+     "燕麥米",
+     "灰橄欖"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.18,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "life-coffee-01",
+   "category": "life",
+   "title": "晨光咖啡",
+   "tags": [
+    "晨光咖啡",
+    "咖啡褐",
+    "燕麥",
+    "焦糖"
+   ],
+   "themes": [
+    "morning",
+    "noon",
+    "weekend"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#321F12",
+   "focal": {
+    "x": 0.51,
+    "y": 0.59
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.045,
+     "w": 0.84,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/life-coffee-01.webp",
+    "thumb": "thumb/life-coffee-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 19,
+    "batch": 5,
+    "style": "復古咖啡靜物攝影",
+    "planned_palette": "咖啡褐／燕麥／焦糖",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 19,
+      "attempt": 1,
+      "seconds": 95.211,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/life/life-coffee-01.png",
+     "filename": "life-coffee-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4487786,
+     "sha256": "3d991945d42ae1c842b91b0b87df2837ec04f6b10a827dfedfb32163bc52ac86"
+    },
+    "original": {
+     "path": "originals/life-coffee-01.png",
+     "filename": "life-coffee-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2246394,
+     "sha256": "a9cd35eb6c92cc16aa6ff2d46d2e15761fdac9e03d7b7a8349f094277fcdc472"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 19,
+     "safe_area": 18,
+     "diversity": 15,
+     "crop": 9,
+     "technical": 9,
+     "score": 95,
+     "notes": "俯拍杯盤、咖啡液與散豆和熱茶媒材明顯不同。木桌淺紋尚可疊深字，杯緣留於中央。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "咖啡褐",
+     "燕麥",
+     "焦糖"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.67,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 0.794,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.0,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  },
+  {
+   "id": "life-window-01",
+   "category": "life",
+   "title": "窗邊陽光",
+   "tags": [
+    "窗邊陽光",
+    "蜂蜜白",
+    "奶油",
+    "橄欖綠"
+   ],
+   "themes": [
+    "morning",
+    "niceday",
+    "weather"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#53452D",
+   "focal": {
+    "x": 0.53,
+    "y": 0.6
+   },
+   "safe": [
+    {
+     "x": 0.23,
+     "y": 0.05,
+     "w": 0.61,
+     "h": 0.33,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/life-window-01.webp",
+    "thumb": "thumb/life-window-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "index": 20,
+    "batch": 5,
+    "style": "溫暖室內生活攝影",
+    "planned_palette": "蜂蜜白／奶油／橄欖綠",
+    "status": "approved",
+    "attempts": [
+     {
+      "i": 20,
+      "attempt": 1,
+      "seconds": 32.859,
+      "result": "generated"
+     }
+    ],
+    "delivery": {
+     "path": "images/life/life-window-01.png",
+     "filename": "life-window-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3888653,
+     "sha256": "76087ff7e10265ea5a669aceef334906cf8200bcb05e2ac87feed1374c3d486a"
+    },
+    "original": {
+     "path": "originals/life-window-01.png",
+     "filename": "life-window-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1998638,
+     "sha256": "6b3b0e677b2c5d5931ef38a4805f3e2e88d92bba942b2d1d916457ae344c8d8a"
+    },
+    "qc": {
+     "subject": 25,
+     "art": 18,
+     "safe_area": 18,
+     "diversity": 15,
+     "crop": 9,
+     "technical": 9,
+     "score": 94,
+     "notes": "窗光、白簾與盆植易辨。遮光簾中央連續，左右簾摺有亮線，因此文字框縮在中央。",
+     "attempt": 1
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "observed_palette": [
+     "蜂蜜白",
+     "奶油",
+     "橄欖綠"
+    ],
+    "crop_simulation": {
+     "1:1": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "9:16": {
+      "safe_area_retained": 0.922,
+      "auto_layout_fallback": false
+     },
+     "2:3": {
+      "safe_area_retained": 1.0,
+      "auto_layout_fallback": false
+     },
+     "16:9": {
+      "safe_area_retained": 0.186,
+      "auto_layout_fallback": true
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,17 +1,19 @@
 # 日日好圖：自動打包 Android App（APK）
-# 每次推送到 main，GitHub 會把網站檔案包進 Android App，並更新「Android 試用版」下載頁。
+# - 推送到 main：更新「Android 試用版」下載頁（android-latest），給大家下載。
+# - 推送到 beta/**：只發布「測試版」（例如 v1.2.3-beta.1，標示為 Pre-release），不影響 android-latest。
+#   另外會建立 V1.2.1 穩定版還原點（標籤 v1.2.1＋當時的 APK），只做一次。
 name: 打包 Android App
 
 on:
   push:
-    branches: [main]
+    branches: [main, 'beta/**']
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: android-apk
+  group: android-apk-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -19,6 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-java@v4
         with:
@@ -34,6 +38,8 @@ jobs:
           WWW=android/app/src/main/assets/www
           rm -rf "$WWW" && mkdir -p "$WWW"
           cp -r index.html manifest.webmanifest css js assets "$WWW"/
+          if [ -d fonts ]; then cp -r fonts "$WWW"/; fi
+          du -sh "$WWW"
 
       - name: 打包 APK
         working-directory: android
@@ -45,13 +51,15 @@ jobs:
           cp android/app/build/outputs/apk/release/app-release.apk rrht.apk
           cp rrht.apk "rrht-v${VER}.apk"
           echo "VER=$VER" >> "$GITHUB_ENV"
+          ls -l rrht*.apk
 
       - uses: actions/upload-artifact@v4
         with:
           name: rrht-apk
           path: rrht*.apk
 
-      - name: 更新「Android 試用版」下載頁
+      - name: 更新「Android 試用版」下載頁（main）
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -60,3 +68,28 @@ jobs:
             --title "日日好圖 Android 試用版 v${VER}" \
             --notes "下載 rrht.apk，用 Android 手機打開安裝。第一次安裝時，手機會詢問是否允許安裝「不明來源」的 App，請選允許。iPhone 無法安裝 APK。" \
             --latest
+
+      - name: 發布測試版（beta 分支，Pre-release）
+        if: startsWith(github.ref, 'refs/heads/beta/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v${VER}"
+          cp rrht.apk rrht-beta.apk
+          gh release delete "$TAG" --yes --cleanup-tag || true
+          NOTES="測試版，只給作者實機試玩，尚未正式發布。可直接覆蓋安裝 v1.2.1（同套件名稱、同簽章），資料保留。更新紀錄見分支 ${GITHUB_REF_NAME} 的 CHANGELOG.md。"
+          gh release create "$TAG" rrht-beta.apk "rrht-v${VER}.apk" \
+            --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title "日日好圖 ${VER}（測試版）" --notes "$NOTES"
+
+      - name: 建立 V1.2.1 穩定版還原點（只做一次）
+        if: startsWith(github.ref, 'refs/heads/beta/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v1.2.1 >/dev/null 2>&1; then echo "v1.2.1 已存在"; exit 0; fi
+          mkdir -p old && gh release download android-latest -p "rrht-v1.2.1.apk" -D old || true
+          ASSETS=""; [ -f old/rrht-v1.2.1.apk ] && ASSETS="old/rrht-v1.2.1.apk"
+          gh release create v1.2.1 $ASSETS --target 04eb25b1e375db1d2faae248d7b6e2853313ee11 --latest=false \
+            --title "日日好圖 V1.2.1 穩定版（還原點）" \
+            --notes "V1.2.1（P0 手機操作修正）穩定版還原點。要回到這一版：安裝這裡的 APK（同簽章可直接覆蓋），或從這個標籤下載原始碼。"

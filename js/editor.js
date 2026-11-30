@@ -70,10 +70,10 @@ window.BH = window.BH || {};
   /* ---------- 編輯器 ---------- */
   const INK_COLORS = ['#FFFFFF', '#33281F', '#C0262D', '#D84315', '#F2B705', '#2E7D5B', '#255FA8', '#B02E5A', '#6B3E1E', '#7B4BB7'];
   const PHOTO_KEY = 'editor-photo';
-  let photoImg = null, photoStamp = '', renderToken = 0, rafId = 0;
+  let photoImg = null, photoStamp = '', renderToken = 0, rafId = 0, dragMode = false;
 
   function defaults() {
-    return { tpl: 'sunrise', color: 'auto', ratio: '1:1', text: '早安，願你今天平安順心。', sign: '', font: 'big', size: 100, ink: '', pos: 'auto', nudge: 0, shade: false, themeId: 'morning', lang: 'zh', textIdx: 0 };
+    return { tpl: 'sunrise', color: 'auto', ratio: '1:1', text: '早安，願你今天平安順心。', sign: '', font: 'big', size: 100, ink: '', pos: 'auto', nudge: 0, shade: false, themeId: 'morning', lang: 'zh', textIdx: 0, stroke: 'auto', shadow: 'auto', vertical: false };
   }
   const E = () => BH.state.editor;
   const persist = () => BH.App && BH.App.persist();
@@ -142,31 +142,44 @@ window.BH = window.BH || {};
     const e = E();
     const root = document.getElementById('editorControls');
     root.innerHTML = '';
+    syncDragClass();
 
-    /* 1. 底圖 */
+    /* 1. 底圖：圖片底圖（分類）＋程式繪製底圖（13 款） */
+    const cats = [{ id: 'rec', label: '⭐ 推薦' }, ...(BH.BGI ? BH.BGI.CATS.map(c => ({ id: c.id, label: `${c.icon} ${c.label}` })) : []), { id: 'canvas', label: '🎨 程式繪製' }];
+    if (!e.bgCat) e.bgCat = e.tpl && e.tpl.startsWith('img:') ? 'rec' : (BH.BGI && BH.BGI.list().length ? 'rec' : 'canvas');
+    const catRow = h('div', { class: 'chips bg-cats', role: 'group', 'aria-label': '底圖分類' },
+      cats.map(c => h('button', { type: 'button', class: 'chip', 'aria-pressed': e.bgCat === c.id ? 'true' : 'false', onclick: () => { e.bgCat = c.id; build(); persist(); } }, c.label)));
     const grid = h('div', { class: 'tpl-grid' });
-    BH.TEMPLATES.forEach(t => {
-      const cv = h('canvas', { width: 160, height: 160, 'aria-hidden': 'true' });
-      BH.drawTemplate(cv.getContext('2d'), t.id, 160, 160, { color: e.color === 'auto' ? 'cream' : e.color });
-      grid.append(h('button', { type: 'button', class: 'tpl', 'aria-pressed': e.tpl === t.id ? 'true' : 'false', onclick: () => { e.tpl = t.id; e.shade = false; e.ink = ''; build(); schedule(); } }, cv, t.label));
-    });
+    const pickImg = a => { e.tpl = 'img:' + a.id; e.shade = false; e.ink = ''; if (e.pos === 'custom') e.pos = 'auto'; build(); schedule(); };
+    if (e.bgCat === 'canvas' || !BH.BGI) {
+      BH.TEMPLATES.forEach(t => {
+        const cv = h('canvas', { width: 160, height: 160, 'aria-hidden': 'true' });
+        BH.drawTemplate(cv.getContext('2d'), t.id, 160, 160, { color: e.color === 'auto' ? 'cream' : e.color });
+        grid.append(h('button', { type: 'button', class: 'tpl', 'aria-pressed': e.tpl === t.id ? 'true' : 'false', onclick: () => { e.tpl = t.id; e.shade = false; e.ink = ''; build(); schedule(); } }, cv, t.label));
+      });
+    } else {
+      let items = e.bgCat === 'rec' ? BH.BGI.forTheme(e.themeId || 'morning') : BH.BGI.byCat(e.bgCat);
+      if (e.bgCat === 'rec') { const rest = BH.BGI.list().filter(a => !items.includes(a)); items = [...items, ...rest]; }
+      items.forEach(a => grid.append(h('button', { type: 'button', class: 'tpl tpl-img', 'aria-pressed': e.tpl === 'img:' + a.id ? 'true' : 'false', onclick: () => pickImg(a) },
+        h('img', { src: BH.BGI.thumb(a.id), alt: '', loading: 'lazy', decoding: 'async', width: 160, height: 160 }), a.title)));
+    }
     if (photoImg) {
       const ph = h('div', { class: 'tpl-ph' });
       ph.style.backgroundImage = `url(${photoImg.src})`; ph.style.backgroundSize = 'cover'; ph.style.backgroundPosition = 'center'; ph.textContent = '';
       grid.append(h('button', { type: 'button', class: 'tpl', 'aria-pressed': e.tpl === 'photo' ? 'true' : 'false', onclick: () => { e.tpl = 'photo'; e.shade = true; build(); schedule(); } }, ph, '我的照片'));
     }
-    root.append(section('① 選一張底圖', grid,
+    root.append(section('① 選一張底圖', catRow, grid,
       h('div', { class: 'btn-row' },
         fileButton('📷 用自己的照片', f => onPickPhoto(f, false)),
         fileButton('🤖 用 AI 做好的底圖', f => onPickPhoto(f, true)),
         photoImg ? h('button', { type: 'button', class: 'btn btn-danger', onclick: removePhoto }, '🗑️ 移除照片') : null),
-      h('p', { class: 'hint' }, '照片只會在這台手機或電腦裡處理，不會自動上傳到任何地方。這些底圖是本站自己畫的模板，不是 AI 即時生成的。')));
+      h('p', { class: 'hint' }, '「推薦」和各分類是白話實驗室的原創底圖（AI 生成，已確認授權）；「程式繪製」是本站自己畫的 13 款模板。照片只會在這台手機或電腦裡處理，不會上傳。')));
 
     /* 2. 文字 */
     const ta = h('textarea', { id: 'edText', 'aria-label': '祝福文字', placeholder: '在這裡打字，例如：早安，平安喜樂' });
     ta.value = e.text;
     ta.addEventListener('input', () => { e.text = ta.value; schedule(); });
-    ta.addEventListener('change', () => { if (BH.G.missingGlyphs(e.text).length) build(); });
+    ta.addEventListener('change', () => { if (BH.G.missingGlyphs(e.text).length || e.vertical) build(); });
         const swap = () => {
       const list = BH.greetings(e.themeId || 'morning', e.lang === 'none' ? 'zh' : (e.lang || 'zh'));
       if (!list.length) { toast('這個語言目前沒有內建的祝福語，請自己輸入。'); return; }
@@ -214,27 +227,39 @@ window.BH = window.BH || {};
     const picker = h('input', { type: 'color', value: e.ink || '#FFFFFF', 'aria-label': '其他顏色' });
     picker.addEventListener('input', () => { e.ink = picker.value; schedule(); });
     colors.append(h('label', { class: 'color-pick' }, picker, '其他顏色'));
-    root.append(section('④ 文字顏色', colors, e.font === 'gold' ? h('p', { class: 'hint' }, '目前是「金色立體字」，字會固定是金色。') : null));
+    const fixedInk = { gold: '目前是「金色立體字」，字會固定是金色。', outline: '目前是「白字粗框」，字會固定是白色。' }[e.font];
+    root.append(section('④ 文字顏色', colors, fixedInk ? h('p', { class: 'hint' }, fixedInk) : null));
 
     /* 5. 位置 */
     const posRow = h('div', { class: 'opts' });
-    BH.POSITIONS.forEach(p => posRow.append(opt(p.label, e.pos === p.id, () => { e.pos = p.id; e.nudge = 0; build(); schedule(); })));
+    BH.POSITIONS.forEach(p => posRow.append(opt(p.label, e.pos === p.id, () => { e.pos = p.id; e.nudge = 0; dragMode = false; build(); schedule(); })));
+    posRow.append(opt('用手指移動', e.pos === 'custom' || dragMode, () => { dragMode = !dragMode; if (dragMode) { setMini(false); toast('✋ 在預覽圖上點一下或拖曳，文字就會移到那裡。'); } build(); }, '✋'));
     const shade = h('input', { type: 'checkbox' }); shade.checked = !!e.shade;
     shade.addEventListener('change', () => { e.shade = shade.checked; schedule(); });
     root.append(section('⑤ 文字位置', posRow,
+      dragMode ? h('p', { class: 'warn' }, '✋ 移動文字中：在上面的預覽圖點一下或拖曳。移好後按「✋ 用手指移動」結束。') : null,
       h('div', { class: 'btn-row' },
         h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => { e.nudge = Math.max(-20, (e.nudge || 0) - 1); schedule(); } }, '⬆️ 往上一點'),
         h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => { e.nudge = Math.min(20, (e.nudge || 0) + 1); schedule(); } }, '⬇️ 往下一點')),
       h('label', { class: 'check' }, shade, '文字後面加一層淡淡的底色，比較好讀')));
 
-    /* 6. 字體 */
-    const fonts = h('div', { class: 'opts wide' });
+    /* 6. 文字樣式（10 種）＋描邊、陰影、直排 */
+    const fonts = h('div', { class: 'opts wide style-opts' });
     BH.FONTS.forEach(f => {
       const b = opt(f.label, e.font === f.id, () => { e.font = f.id; build(); schedule(); });
-      b.append(h('span', { class: 'font-sample', style: { font: f.css.replace('{s}', 24) }, 'aria-hidden': 'true' }, '平安'));
+      const sample = h('span', { class: 'font-sample st-' + f.id, style: { font: f.css.replace('{s}', 26) }, 'aria-hidden': 'true' }, '平安');
+      b.append(sample);
       fonts.append(b);
     });
-    root.append(section('⑥ 字體', fonts));
+    const seg = (label, key, items) => h('div', { class: 'seg-row' }, h('span', { class: 'seg-label' }, label),
+      h('div', { class: 'chips' }, items.map(([v, t]) => h('button', { type: 'button', class: 'chip', 'aria-pressed': (e[key] || items[0][0]) === v ? 'true' : 'false', onclick: () => { e[key] = v; build(); schedule(); } }, t))));
+    const vc = BH.verticalCheck(e.text, e.lang);
+    root.append(section('⑥ 文字樣式', fonts,
+      seg('外框', 'stroke', [['auto', '自動'], ['thick', '加粗'], ['off', '不要']]),
+      seg('陰影', 'shadow', [['auto', '自動'], ['off', '不要']]),
+      seg('排列', 'vertical', [[false, '橫排'], [true, '直排']]),
+      e.vertical && !vc.ok ? h('p', { class: 'warn', id: 'vertNotice' }, `⚠️ ${vc.why}，所以這張圖目前還是橫排。你的「直排」設定有保留，換成中文短句就會直排。`) : null,
+      h('p', { class: 'hint' }, '所有字型都內建在 App 裡，沒有網路也能用（SIL OFL 開源授權）。')));
 
     /* 7. 比例 */
     const ratios = h('div', { class: 'opts' });
@@ -253,6 +278,7 @@ window.BH = window.BH || {};
       h('p', { class: 'hint' }, isIOS ? 'iPhone 小提醒：按「存成 PNG」後，如果跳出圖片預覽，請按分享按鈕，再選「儲存影像」。也可以直接長按上面的預覽圖儲存。' : 'PNG 畫質最好；JPG 檔案比較小，傳 LINE 比較快。')));
   }
 
+  function syncDragClass() { const pv = document.getElementById('pvZoom'); if (pv) pv.classList.toggle('is-drag', dragMode); }
   async function exportBlob(type, c0) {
     const c = document.createElement('canvas');
     await BH.renderCard(c, c0 || cfg());
@@ -339,7 +365,20 @@ window.BH = window.BH || {};
     let mini = false; try { mini = localStorage.getItem('bhgs.pvMini.v1') === '1'; } catch (e) {}
     setMini(mini);
     document.getElementById('pvToggle').addEventListener('click', () => setMini(!document.getElementById('previewCard').classList.contains('is-mini')));
-    document.getElementById('pvZoom').addEventListener('click', () => openZoom());
+    const pv = document.getElementById('pvZoom');
+    pv.addEventListener('click', () => { if (!dragMode) openZoom(); });
+    let dragging = false;
+    const moveTo = ev => {
+      const c = document.getElementById('editorCanvas'), r = c.getBoundingClientRect();
+      const e = E(); e.pos = 'custom';
+      e.cx = Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width));
+      e.cy = Math.min(1, Math.max(0, (ev.clientY - r.top) / r.height));
+      schedule();
+    };
+    pv.addEventListener('pointerdown', ev => { if (!dragMode) return; dragging = true; pv.setPointerCapture(ev.pointerId); moveTo(ev); ev.preventDefault(); });
+    pv.addEventListener('pointermove', ev => { if (dragMode && dragging) { moveTo(ev); ev.preventDefault(); } });
+    const end = () => { if (dragging) { dragging = false; build(); } };
+    pv.addEventListener('pointerup', end); pv.addEventListener('pointercancel', end);
     document.getElementById('barPreview').addEventListener('click', () => openZoom());
     document.getElementById('barSave').addEventListener('click', () => save('png'));
     document.getElementById('barShare').addEventListener('click', share);
@@ -364,6 +403,7 @@ window.BH = window.BH || {};
     async open(preset) {
       if (!BH.state.editor) BH.state.editor = defaults();
       if (preset) Object.assign(BH.state.editor, preset);
+      dragMode = false;
       const e = BH.state.editor;
       if (e.tpl === 'photo' || e.usePhotoKey) {
         try {

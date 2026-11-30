@@ -146,7 +146,7 @@ window.BH = window.BH || {};
     const ta = h('textarea', { id: 'quickText', 'aria-label': '祝福文字' }); ta.value = q.text;
     ta.addEventListener('input', () => { q.text = ta.value; persist(); draw(); });
     const miss = BH.G.missingGlyphs(q.text);
-    root.append(
+    root.append(...[
       h('div', { class: 'q-top' },
         h('span', { class: 'q-now' }, `${t.icon} ${t.label}`),
         h('button', { type: 'button', class: 'btn btn-ghost btn-small nowrap', onclick: () => { q.step = 'theme'; persist(); render(); } }, '↩ 換用途')),
@@ -162,7 +162,8 @@ window.BH = window.BH || {};
       q.editing ? h('div', { class: 'q-editbox' }, ta, h('p', { class: 'hint' }, '直接修改上面的字，預覽會跟著變。')) : null,
       h('div', { class: 'q-main' },
         h('button', { type: 'button', class: 'btn', id: 'qSave', onclick: () => BH.Editor.exportSave(cfg(), 'jpg', logIt) }, '💾 存到手機'),
-        h('button', { type: 'button', class: 'btn btn-sage', id: 'qShare', onclick: () => BH.Editor.exportShare(cfg(), logIt) }, '📤 傳給親友（LINE）')));
+        h('button', { type: 'button', class: 'btn btn-sage', id: 'qShare', onclick: () => BH.Editor.exportShare(cfg(), logIt) }, '📤 傳給親友（LINE）'))
+    ].filter(Boolean));
     draw();
   }
   function logIt() {

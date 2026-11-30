@@ -1,4 +1,4 @@
-# 日日好圖｜baihua 長輩圖工作室（baihua Greeting Studio）V1.2.1
+# 日日好圖｜baihua 長輩圖工作室（baihua Greeting Studio）V1.2.3-beta.1
 
 > 簡單點一點，每天送祝福。｜白話實驗室出品
 
@@ -14,10 +14,12 @@ V1.1.0 起可以像 App 一樣安裝到手機桌面，桌面名稱為「日日�
 
 | 區塊 | 做什麼 |
 |---|---|
-| 首頁 | 三個入口：開始製作、繼續上次製作、我的圖片 |
+| 首頁 | 四個入口：⚡ 快速製圖、🎨 自由創作（六步驟）、繼續上次製作、我的圖片 |
+| 快速製圖（V1.2.2） | 選語言 → 選用途（含今日推薦）→ 自動配好底圖和祝福語 → 換一張圖／換一句話／改文字 → 存到手機或傳 LINE；可帶著設定進入進階編輯 |
 | 六步驟製作 | 祝福主題 → 圖片 → 畫風（含配色）→ 文字（語言、祝福語、字體、位置）→ 比例與張數 → 完成 |
 | 前往 ChatGPT／Gemini | 自動複製繪圖指令、顯示大字操作說明、提供開啟按鈕；複製失敗時改用手動複製 |
-| 使用現成底圖製作 | 13 種內建原創底圖（Canvas 繪製）＋自己的照片＋AI 做好的底圖，直接加字、存成 PNG／JPG |
+| 使用現成底圖製作 | 40 張原創圖片底圖（7 個分類，V1.2.3）＋13 款 Canvas 程式繪製底圖＋自己的照片＋AI 做好的底圖；10 種文字樣式、外框／陰影、直排、用手指移動文字；存成 PNG／JPG |
+| 離線字型（V1.2.3） | 7 套開源字型內建（繁中 6 套＋韓文 1 套，SIL OFL 1.1），台語「𠢕」等擴充字可正確顯示與匯出 |
 | 系列圖片 | 3／5／7 張，各自獨立；7 張自動排好星期一到星期日，可逐張複製、標記完成、修改、重新製作 |
 | 我的圖片 | 已存圖片（下載、重新編輯、刪除）、創作紀錄（用同一組設定再做一次）、清除全部 |
 
@@ -37,6 +39,8 @@ V1.1.0 起可以像 App 一樣安裝到手機桌面，桌面名稱為「日日�
 greeting-studio/
 ├── index.html          單一頁面（首頁、製作、編輯器、我的圖片）
 ├── css/style.css       樣式
+├── css/fonts.css       內建字型設定（tools/build_fonts.py 產生）
+├── fonts/              7 套離線字型（SIL OFL 1.1，切片 woff2，約 23 MB）
 ├── js/
 │   ├── data.js         選項資料（主題、底圖、畫風、比例…）
 │   ├── greetings/      祝福語資料庫（V1.0.1）
@@ -50,7 +54,9 @@ greeting-studio/
 │   ├── templates.js    13 種原創底圖（Canvas 程式繪製）
 │   ├── render.js       底圖＋文字合成、斷行、匯出
 │   ├── prompt.js       祝福語挑選、系列規劃、繪圖指令產生
-│   ├── editor.js       共用 UI 工具、現成底圖加字編輯器
+│   ├── editor.js       共用 UI 工具、現成底圖加字編輯器、存圖與分享
+│   ├── quick.js        快速製圖、今日推薦（V1.2.2）
+│   ├── backgrounds.js  圖片底圖載入、安全區排版、16:9 分欄（V1.2.3）
 │   └── app.js          主流程、路由、六步驟、我的圖片
 ├── manifest.webmanifest  App 設定（名稱、圖示、桌面捷徑）
 ├── sw.js               離線快取（更新網站時要改裡面的 VERSION）
@@ -58,6 +64,9 @@ greeting-studio/
 ├── assets/cover.webp／cover.png  首頁封面
 ├── assets/og-image.jpg 分享預覽圖
 ├── assets/icons/       App 圖示（一般、maskable、iPhone）
+├── assets/backgrounds/ 40 張圖片底圖：backgrounds.json＋full/（1440 WebP）＋thumb/（320 WebP）
+├── docs/assets/        素材批次 manifest、底圖生產規格 V1.1
+├── tools/check_batch.py、tools/merge_bg.py、tools/build_fonts.py  素材驗收、合併、字型建置
 ├── .nojekyll
 ├── shared/             白話實驗室共用語料（台語、金門話；貼圖工作室與長輩圖共用，格式見 shared/README.md）
 ├── tools/stats.js      語料統計（node tools/stats.js）

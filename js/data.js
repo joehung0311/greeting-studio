@@ -151,12 +151,22 @@ BH.LANGS = [
   { id: 'zhen', label: '中英雙語', short: '中英雙語' },
   { id: 'none', label: '不加文字', short: '不加文字' }
 ];
+/* V1.2.3：10 種文字樣式（字型全部內建、離線可用，SIL OFL 授權）
+ * fill：ink＝依底圖建議色／gold＝金色／white＝固定白字；stroke：auto＝自動反差描邊／dark＝深色粗框／none＝不描邊；
+ * shadow：soft＝一般陰影／glow＝柔光陰影；band＝文字後面加色帶。
+ * 字型後面接「RR Noto Sans KR」顯示韓文；「𠢕」等擴充字由圓體補字。 */
+const FB = '"RR Noto Sans KR", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif';
 BH.FONTS = [
-  { id: 'big', label: '大字易讀', desc: '粗黑體、大字、清楚易讀', css: '900 {s}px "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif', load: '900 40px "Noto Sans TC"' },
-  { id: 'brush', label: '手寫書法', desc: '手寫毛筆楷書風格', css: '700 {s}px "LXGW WenKai TC", "Kaiti TC", "BiauKai", "DFKai-SB", "標楷體", serif', load: '700 40px "LXGW WenKai TC"' },
-  { id: 'round', label: '可愛圓體', desc: '圓潤可愛的圓體字', css: '400 {s}px "Huninn", "Yuanti TC", "jf-openhuninn", "PingFang TC", sans-serif', load: '400 40px "Huninn"' },
-  { id: 'elegant', label: '典雅文字', desc: '典雅的明體字', css: '700 {s}px "Noto Serif TC", "Songti TC", "PMingLiU", "Noto Serif CJK TC", serif', load: '700 40px "Noto Serif TC"' },
-  { id: 'gold', label: '金色立體字', desc: '金色、有立體感與陰影的粗體字', css: '900 {s}px "Noto Serif TC", "Noto Sans TC", "PingFang TC", "Noto Serif CJK TC", serif', load: '900 40px "Noto Serif TC"' }
+  { id: 'big', label: '大字易讀', desc: '粗黑體、大字、清楚易讀', css: `900 {s}px "RR Noto Sans TC", "RR Chiron GoRound TC", ${FB}`, load: '900 40px "RR Noto Sans TC"', fill: 'ink', stroke: 'auto', shadow: 'soft' },
+  { id: 'brush', label: '手寫書法', desc: '手寫毛筆楷書風格', css: `400 {s}px "RR LXGW WenKai TC", ${FB}`, load: '400 40px "RR LXGW WenKai TC"', fill: 'ink', stroke: 'auto', shadow: 'soft' },
+  { id: 'round', label: '可愛圓體', desc: '圓潤可愛的圓體字', css: `400 {s}px "RR Huninn", ${FB}`, load: '400 40px "RR Huninn"', fill: 'ink', stroke: 'auto', shadow: 'soft' },
+  { id: 'elegant', label: '典雅明體', desc: '典雅的明體字', css: `400 {s}px "RR Cactus Classical Serif", ${FB}`, load: '400 40px "RR Cactus Classical Serif"', fill: 'ink', stroke: 'auto', shadow: 'soft' },
+  { id: 'gold', label: '金色立體字', desc: '金色、有立體感與陰影的粗體字', css: `900 {s}px "RR Noto Sans TC", "RR Chiron GoRound TC", ${FB}`, load: '900 40px "RR Noto Sans TC"', fill: 'gold', stroke: 'dark', shadow: 'soft' },
+  { id: 'hand', label: '溫柔手寫', desc: '自然溫柔的手寫字', css: `400 {s}px "RR Iansui", ${FB}`, load: '400 40px "RR Iansui"', fill: 'ink', stroke: 'auto', shadow: 'soft' },
+  { id: 'goround', label: '圓潤粗體', desc: '圓潤厚實的粗體字', css: `900 {s}px "RR Chiron GoRound TC", ${FB}`, load: '900 40px "RR Chiron GoRound TC"', fill: 'ink', stroke: 'auto', shadow: 'soft' },
+  { id: 'outline', label: '白字粗框', desc: '白色粗體字加深色粗外框，任何底圖都清楚', css: `900 {s}px "RR Noto Sans TC", "RR Chiron GoRound TC", ${FB}`, load: '900 40px "RR Noto Sans TC"', fill: 'white', stroke: 'dark', shadow: 'soft' },
+  { id: 'band', label: '色帶標籤', desc: '文字後面加一條半透明色帶，像標籤一樣醒目', css: `900 {s}px "RR Noto Sans TC", "RR Chiron GoRound TC", ${FB}`, load: '900 40px "RR Noto Sans TC"', fill: 'ink', stroke: 'none', shadow: 'none', band: true },
+  { id: 'soft', label: '柔光無框', desc: '不加外框，用柔和光暈襯托文字', css: `400 {s}px "RR Huninn", ${FB}`, load: '400 40px "RR Huninn"', fill: 'ink', stroke: 'none', shadow: 'glow' }
 ];
 BH.POSITIONS = [
   { id: 'auto', label: '自動安排' }, { id: 'top', label: '上方' }, { id: 'middle', label: '中間' }, { id: 'bottom', label: '下方' }

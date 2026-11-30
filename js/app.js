@@ -738,5 +738,6 @@
   });
 
   BH.App = { persist, logHistory, toast };
-  route();
+  /* 先等內建字型和圖片底圖清單（都在本機，通常不到半秒），最多等 2 秒 */
+  Promise.race([Promise.all([BH.G.fontsReady, BH.BGI ? BH.BGI.ready : null]), new Promise(r => setTimeout(r, 2000))]).then(route);
 })();

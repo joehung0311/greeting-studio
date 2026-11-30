@@ -1,0 +1,2831 @@
+{
+ "schema": "rrht-backgrounds/1.1",
+ "packs": [
+  "RRHT-ASSETS-VOL01",
+  "RRHT-ASSETS-VOL02"
+ ],
+ "assets": [
+  {
+   "id": "flower-rose-01",
+   "category": "flower",
+   "title": "晨露玫瑰",
+   "tags": [
+    "晨露玫瑰",
+    "玫瑰粉",
+    "鼠尾草綠"
+   ],
+   "themes": [
+    "morning",
+    "happy",
+    "valentine",
+    "mother",
+    "birthday"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#452637",
+   "focal": {
+    "x": 0.5,
+    "y": 0.61
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.05,
+     "w": 0.84,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-rose-01.webp",
+    "thumb": "thumb/flower-rose-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "c5db7caeb532cf0ff6e007e8ed4d58091b8271bcf830e01e55ca1720b35615f2",
+    "delivery_sha256": "58a8ef55a8da73f8afb4c966ad30af60e4376ceb36df7ae7edeb57acec10be7f",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 94
+   }
+  },
+  {
+   "id": "flower-lotus-01",
+   "category": "flower",
+   "title": "清晨荷塘",
+   "tags": [
+    "清晨荷塘",
+    "水青",
+    "淡粉"
+   ],
+   "themes": [
+    "morning",
+    "health",
+    "wisdom",
+    "dragonboat"
+   ],
+   "season": "summer",
+   "tone": "light",
+   "ink": "#183B45",
+   "focal": {
+    "x": 0.48,
+    "y": 0.55
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.05,
+     "w": 0.84,
+     "h": 0.3,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-lotus-01.webp",
+    "thumb": "thumb/flower-lotus-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "7640bd1b6d735154c5be94892a46a0dcef1daea5dbadfe1a2e181a81d310f0f1",
+    "delivery_sha256": "19e59317417b91cd8822a4550d587e78c33b5b472d85be6e7608d52f2816d522",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "flower-sunflower-01",
+   "category": "flower",
+   "title": "陽光向日葵",
+   "tags": [
+    "陽光向日葵",
+    "明黃",
+    "晴空藍"
+   ],
+   "themes": [
+    "morning",
+    "cheer",
+    "niceday"
+   ],
+   "season": "summer",
+   "tone": "light",
+   "ink": "#214569",
+   "focal": {
+    "x": 0.51,
+    "y": 0.53
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.04,
+     "w": 0.84,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-sunflower-01.webp",
+    "thumb": "thumb/flower-sunflower-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "7a7c6ac07cc994e3cafbceb6c3e07144c8e3cb0adf403119c9af8e71af07f13c",
+    "delivery_sha256": "9cbf86a2072660d69b6997d5cd3c8b9ec1fc178af5a6b4eb56c5083df6420a2f",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 93
+   }
+  },
+  {
+   "id": "flower-sakura-01",
+   "category": "flower",
+   "title": "春日櫻花",
+   "tags": [
+    "春日櫻花",
+    "櫻粉",
+    "淺藍灰"
+   ],
+   "themes": [
+    "morning",
+    "weekend",
+    "newyear",
+    "niceday"
+   ],
+   "season": "spring",
+   "tone": "light",
+   "ink": "#503B5A",
+   "focal": {
+    "x": 0.56,
+    "y": 0.6
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.05,
+     "w": 0.8,
+     "h": 0.32,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-sakura-01.webp",
+    "thumb": "thumb/flower-sakura-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "5b014d7d8a8ded061353bcc39c30e91f5628481ab8fe8feaa3a0fd0ba9673e41",
+    "delivery_sha256": "147d7e48f2144b7c27bd85d0dbec997ffc271327af3f385ace1ea259855bed2d",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 93
+   }
+  },
+  {
+   "id": "taiwan-alishan-01",
+   "category": "taiwan",
+   "title": "阿里山雲海",
+   "tags": [
+    "阿里山雲海",
+    "霧白",
+    "靛青",
+    "冷綠"
+   ],
+   "themes": [
+    "morning",
+    "health",
+    "wisdom"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#182A4B",
+   "focal": {
+    "x": 0.5,
+    "y": 0.57
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.04,
+     "w": 0.84,
+     "h": 0.3,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-alishan-01.webp",
+    "thumb": "thumb/taiwan-alishan-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "faa80be5b32c16694bed4c62cf31993515dc917094b49b737f7c4f2bdeee5c39",
+    "delivery_sha256": "eeb7f4eb195fbe8b980bd266a4c823ca404fb417ea9827bbd9fce13424f6ed8f",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 94
+   }
+  },
+  {
+   "id": "taiwan-sunrise-01",
+   "category": "taiwan",
+   "title": "海岸日出",
+   "tags": [
+    "海岸日出",
+    "玫瑰灰",
+    "珊瑚橘",
+    "海藍"
+   ],
+   "themes": [
+    "morning",
+    "newyear",
+    "cheer"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#492D3E",
+   "focal": {
+    "x": 0.5,
+    "y": 0.49
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.04,
+     "w": 0.84,
+     "h": 0.32,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-sunrise-01.webp",
+    "thumb": "thumb/taiwan-sunrise-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "9d07a86e3fa3a4d0b061333ad782d851a4b4937cb239e77495b130891fff548b",
+    "delivery_sha256": "6369443b92a41bd6aabd69dcc9f7d61f6f0630813dbc3d6f2907198cf9734a1d",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 96
+   }
+  },
+  {
+   "id": "taiwan-ricefield-01",
+   "category": "taiwan",
+   "title": "金色稻田",
+   "tags": [
+    "金色稻田",
+    "稻黃",
+    "嫩綠",
+    "淡青"
+   ],
+   "themes": [
+    "noon",
+    "weekend",
+    "thanks"
+   ],
+   "season": "autumn",
+   "tone": "light",
+   "ink": "#224D54",
+   "focal": {
+    "x": 0.51,
+    "y": 0.55
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.04,
+     "w": 0.84,
+     "h": 0.28,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-ricefield-01.webp",
+    "thumb": "thumb/taiwan-ricefield-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "bc4826563fdd7bbfbbd58afe4551594ab8c00c3a0ad474733849470c467d2e00",
+    "delivery_sha256": "701a909335347cb61669cb556890fc141ff28affa3e45a36ca44f2505e673aa9",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 94
+   }
+  },
+  {
+   "id": "taiwan-trail-01",
+   "category": "taiwan",
+   "title": "山林步道",
+   "tags": [
+    "山林步道",
+    "苔綠",
+    "灰褐",
+    "灰綠"
+   ],
+   "themes": [
+    "health",
+    "weekend",
+    "wisdom"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#183B28",
+   "focal": {
+    "x": 0.54,
+    "y": 0.57
+   },
+   "safe": [
+    {
+     "x": 0.27,
+     "y": 0.13,
+     "w": 0.46,
+     "h": 0.28,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-trail-01.webp",
+    "thumb": "thumb/taiwan-trail-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "ede5cb45fc1a56d6b8c213608e9510202053e3dba90a57b81c50173f61bc418d",
+    "delivery_sha256": "b0ae315e2e0f2bbe859028e882c8eb1d8120b4d8c88c65d3b83143e858267556",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 92
+   }
+  },
+  {
+   "id": "festival-cny-01",
+   "category": "festival",
+   "title": "春節納福",
+   "tags": [
+    "春節納福",
+    "朱紅",
+    "金箔"
+   ],
+   "themes": [
+    "cny",
+    "newyear",
+    "wealth"
+   ],
+   "season": "winter",
+   "tone": "dark",
+   "ink": "#FFF0CB",
+   "focal": {
+    "x": 0.5,
+    "y": 0.59
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.045,
+     "w": 0.84,
+     "h": 0.27,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-cny-01.webp",
+    "thumb": "thumb/festival-cny-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "879e79c8c6795fbd598c5f44c2c97598974cc7cdc5fa79104ff5d9b503b63bb5",
+    "delivery_sha256": "bf25daab0504fd5794008aaf6c3b637c48921f45e11401419eed6a15cab6982a",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "festival-midautumn-01",
+   "category": "festival",
+   "title": "中秋月圓",
+   "tags": [
+    "中秋月圓",
+    "深靛藍",
+    "月白"
+   ],
+   "themes": [
+    "midautumn"
+   ],
+   "season": "autumn",
+   "tone": "dark",
+   "ink": "#FFF1C9",
+   "focal": {
+    "x": 0.49,
+    "y": 0.43
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.66,
+     "w": 0.84,
+     "h": 0.28,
+     "pos": "bottom"
+    }
+   ],
+   "files": {
+    "full": "full/festival-midautumn-01.webp",
+    "thumb": "thumb/festival-midautumn-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "94b0e08ee3a3eda67b78e2109d6ea25f37b4f3dfe612bcd63df8474a1907d59c",
+    "delivery_sha256": "2e1bd62842fcacca002eed05c193b6f3a3a92da0ca33ecf3974398da8542cdcf",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 96
+   }
+  },
+  {
+   "id": "festival-dragonboat-01",
+   "category": "festival",
+   "title": "端午安康",
+   "tags": [
+    "端午安康",
+    "竹綠",
+    "米白",
+    "棕"
+   ],
+   "themes": [
+    "dragonboat"
+   ],
+   "season": "summer",
+   "tone": "light",
+   "ink": "#3B392D",
+   "focal": {
+    "x": 0.53,
+    "y": 0.57
+   },
+   "safe": [
+    {
+     "x": 0.07,
+     "y": 0.04,
+     "w": 0.86,
+     "h": 0.19,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-dragonboat-01.webp",
+    "thumb": "thumb/festival-dragonboat-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "2dc7de45d4411e8b4137a490ccf34bb47066c2fc7f3ca66553a90ede06b9666a",
+    "delivery_sha256": "432c359d4015a60dbad402a83e306fff1e37cd5db15685e5874549b6601e6a6e",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 93
+   }
+  },
+  {
+   "id": "festival-mother-01",
+   "category": "festival",
+   "title": "母親節花束",
+   "tags": [
+    "母親節花束",
+    "奶油白",
+    "玫粉"
+   ],
+   "themes": [
+    "mother",
+    "thanks"
+   ],
+   "season": "spring",
+   "tone": "light",
+   "ink": "#663447",
+   "focal": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "safe": [
+    {
+     "x": 0.07,
+     "y": 0.74,
+     "w": 0.86,
+     "h": 0.22,
+     "pos": "bottom"
+    }
+   ],
+   "files": {
+    "full": "full/festival-mother-01.webp",
+    "thumb": "thumb/festival-mother-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "3b92162c010a96a4838a6282749d5f5354632516a9f6faa8da337669f42c9136",
+    "delivery_sha256": "5f7da239146f86ede47be9f89c931a4da385e1b54f6d9fe7dbd18d8555390764",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 93
+   }
+  },
+  {
+   "id": "festival-chongyang-01",
+   "category": "festival",
+   "title": "重陽秋菊",
+   "tags": [
+    "重陽秋菊",
+    "秋黃",
+    "米絹",
+    "苔綠"
+   ],
+   "themes": [
+    "chongyang",
+    "health"
+   ],
+   "season": "autumn",
+   "tone": "light",
+   "ink": "#594827",
+   "focal": {
+    "x": 0.5,
+    "y": 0.57
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.05,
+     "w": 0.84,
+     "h": 0.22,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-chongyang-01.webp",
+    "thumb": "thumb/festival-chongyang-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "090ba93fe841ffabc9d95aae844c6ad6c15005abf7e23c9129230db5cf166282",
+    "delivery_sha256": "5d8c1f1fb0fd25907fa3a7bc932a454777d9259acce0505caa8f70a39374e412",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "festival-xmas-01",
+   "category": "festival",
+   "title": "溫馨聖誕",
+   "tags": [
+    "溫馨聖誕",
+    "冷杉綠",
+    "莓紅",
+    "暖白"
+   ],
+   "themes": [
+    "xmas"
+   ],
+   "season": "winter",
+   "tone": "light",
+   "ink": "#523C3C",
+   "focal": {
+    "x": 0.51,
+    "y": 0.61
+   },
+   "safe": [
+    {
+     "x": 0.09,
+     "y": 0.05,
+     "w": 0.82,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-xmas-01.webp",
+    "thumb": "thumb/festival-xmas-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "200ae6fd97a4ba0332a46bcf518b0b28a165105ba8f12c2a6e23fc67f5f4c180",
+    "delivery_sha256": "844ee4aaaf222c4dccc7b18adff4937fac02d88fe90dee919cba2f380dfdb77c",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "ink-landscape-01",
+   "category": "ink",
+   "title": "水墨山水",
+   "tags": [
+    "水墨山水",
+    "炭墨灰",
+    "米白"
+   ],
+   "themes": [
+    "wisdom",
+    "health",
+    "night"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#3D3A34",
+   "focal": {
+    "x": 0.53,
+    "y": 0.55
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.06,
+     "w": 0.84,
+     "h": 0.31,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/ink-landscape-01.webp",
+    "thumb": "thumb/ink-landscape-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "f4e3c85fb432248ecca2c1dde4cc29b0686a88e0431b586ff071291bf04e7ef6",
+    "delivery_sha256": "b17a6174b82c7c4cce6827fe5729e39cd969aae082c7e4904508bd126ab11e74",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 97
+   }
+  },
+  {
+   "id": "ink-bamboo-01",
+   "category": "ink",
+   "title": "清雅墨竹",
+   "tags": [
+    "清雅墨竹",
+    "墨綠灰",
+    "宣紙白"
+   ],
+   "themes": [
+    "wisdom",
+    "health",
+    "father"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#253D31",
+   "focal": {
+    "x": 0.52,
+    "y": 0.55
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.04,
+     "w": 0.84,
+     "h": 0.24,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/ink-bamboo-01.webp",
+    "thumb": "thumb/ink-bamboo-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "2c96b037247f986bf371efb302fd67b039679964b7efafeab3be80ff3a9f5a31",
+    "delivery_sha256": "23536f7c960b174a9054fd5ef5c1ee53f4643405961288f824993ed2b7f95daf",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "ink-plum-01",
+   "category": "ink",
+   "title": "寒梅迎春",
+   "tags": [
+    "寒梅迎春",
+    "胭脂紅",
+    "墨褐",
+    "暖白"
+   ],
+   "themes": [
+    "wisdom",
+    "newyear",
+    "winter"
+   ],
+   "season": "winter",
+   "tone": "light",
+   "ink": "#593837",
+   "focal": {
+    "x": 0.5,
+    "y": 0.39
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.68,
+     "w": 0.83,
+     "h": 0.26,
+     "pos": "bottom"
+    }
+   ],
+   "files": {
+    "full": "full/ink-plum-01.webp",
+    "thumb": "thumb/ink-plum-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "5d0b56e0816132a006149eb67ef6f23d437d2c82aa7b781f4053c55122c7517b",
+    "delivery_sha256": "2b33e878263a151dd7becaf63c582c81ea6fbb729479b2cf4ec078490207724d",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 96
+   }
+  },
+  {
+   "id": "life-tea-01",
+   "category": "life",
+   "title": "一盞熱茶",
+   "tags": [
+    "一盞熱茶",
+    "蜜茶棕",
+    "燕麥米",
+    "灰橄欖"
+   ],
+   "themes": [
+    "noon",
+    "care",
+    "thanks"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#684327",
+   "focal": {
+    "x": 0.5,
+    "y": 0.61
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.05,
+     "w": 0.84,
+     "h": 0.34,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/life-tea-01.webp",
+    "thumb": "thumb/life-tea-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "ae1f020a12197a9620f0a3ab96b2fed9d0fac38574600b23c42d1e0e2325c0f1",
+    "delivery_sha256": "8dc76a45959b437df8b7c32e05950b552f812fc03ec387b6e006d11dc2b6b6df",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 97
+   }
+  },
+  {
+   "id": "life-coffee-01",
+   "category": "life",
+   "title": "晨光咖啡",
+   "tags": [
+    "晨光咖啡",
+    "咖啡褐",
+    "燕麥",
+    "焦糖"
+   ],
+   "themes": [
+    "morning",
+    "noon",
+    "weekend"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#321F12",
+   "focal": {
+    "x": 0.51,
+    "y": 0.59
+   },
+   "safe": [
+    {
+     "x": 0.08,
+     "y": 0.045,
+     "w": 0.84,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/life-coffee-01.webp",
+    "thumb": "thumb/life-coffee-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "a9cd35eb6c92cc16aa6ff2d46d2e15761fdac9e03d7b7a8349f094277fcdc472",
+    "delivery_sha256": "3d991945d42ae1c842b91b0b87df2837ec04f6b10a827dfedfb32163bc52ac86",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "life-window-01",
+   "category": "life",
+   "title": "窗邊陽光",
+   "tags": [
+    "窗邊陽光",
+    "蜂蜜白",
+    "奶油",
+    "橄欖綠"
+   ],
+   "themes": [
+    "morning",
+    "niceday",
+    "weather"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#53452D",
+   "focal": {
+    "x": 0.53,
+    "y": 0.6
+   },
+   "safe": [
+    {
+     "x": 0.23,
+     "y": 0.05,
+     "w": 0.61,
+     "h": 0.33,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/life-window-01.webp",
+    "thumb": "thumb/life-window-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL01"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL01",
+    "original_sha256": "6b3b0e677b2c5d5931ef38a4805f3e2e88d92bba942b2d1d916457ae344c8d8a",
+    "delivery_sha256": "76087ff7e10265ea5a669aceef334906cf8200bcb05e2ac87feed1374c3d486a",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 94
+   }
+  },
+  {
+   "id": "taiwan-starry-01",
+   "category": "taiwan",
+   "title": "高山星空",
+   "tags": [
+    "星空",
+    "銀河",
+    "高山",
+    "冷杉"
+   ],
+   "themes": [
+    "night",
+    "wisdom"
+   ],
+   "season": "all",
+   "tone": "dark",
+   "ink": "#FFF3D6",
+   "focal": {
+    "x": 0.51,
+    "y": 0.66
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.05,
+     "w": 0.8,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-starry-01.webp",
+    "thumb": "thumb/taiwan-starry-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "9094a5118d66cf8ac56cfb2fed8a0237613c7866e65bb6fbf92a6b73b7cb8d59",
+    "delivery_sha256": "85f0f6788f1d55e6a82ec9c1fb3b354f79dae6a9081f0f3d6577d5e714699d0c",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 96
+   }
+  },
+  {
+   "id": "ink-moonboat-01",
+   "category": "ink",
+   "title": "月夜孤舟",
+   "tags": [
+    "月夜",
+    "孤舟",
+    "宣紙",
+    "水墨"
+   ],
+   "themes": [
+    "night",
+    "wisdom",
+    "health"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#40332C",
+   "focal": {
+    "x": 0.53,
+    "y": 0.65
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.05,
+     "w": 0.8,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/ink-moonboat-01.webp",
+    "thumb": "thumb/ink-moonboat-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "a47ee1dd18ad8f97c7d8f88eac674c7e769010ac52a9575ae45aa8950c0fbf6d",
+    "delivery_sha256": "e7aa4d7b7c60442c8d1aadc97d60497a87e544d90276e0c40537813eca525768",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 96
+   }
+  },
+  {
+   "id": "life-picnic-01",
+   "category": "life",
+   "title": "草地野餐",
+   "tags": [
+    "野餐",
+    "草地",
+    "藤籃",
+    "三明治"
+   ],
+   "themes": [
+    "weekend",
+    "happy",
+    "niceday"
+   ],
+   "season": "summer",
+   "tone": "light",
+   "ink": "#17334B",
+   "focal": {
+    "x": 0.5,
+    "y": 0.68
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/life-picnic-01.webp",
+    "thumb": "thumb/life-picnic-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "388a4faa22f1ff5618c8819f6cd130d5f5703b1cbb8825ab85275ad2afc855e1",
+    "delivery_sha256": "0cf3ca056d8aea9ca751b7f35639d042cdacd10eedf189063caab092ed3abe6a",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 93
+   }
+  },
+  {
+   "id": "taiwan-bikepath-01",
+   "category": "taiwan",
+   "title": "海岸單車道",
+   "tags": [
+    "東海岸",
+    "單車",
+    "自行車道",
+    "海洋"
+   ],
+   "themes": [
+    "weekend",
+    "cheer",
+    "health"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#18394B",
+   "focal": {
+    "x": 0.5,
+    "y": 0.7
+   },
+   "safe": [
+    {
+     "x": 0.12,
+     "y": 0.04,
+     "w": 0.76,
+     "h": 0.23,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-bikepath-01.webp",
+    "thumb": "thumb/taiwan-bikepath-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "6c2658355effa85430337c17507f1f79810405a1d485910746bfcd2e554a52aa",
+    "delivery_sha256": "dee4296295c299975ddef540af6b79ee41ba760007c3d95154d53d8c0ba3173d",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 94
+   }
+  },
+  {
+   "id": "taiwan-maple-01",
+   "category": "taiwan",
+   "title": "秋日楓紅",
+   "tags": [
+    "楓葉",
+    "山谷",
+    "小溪",
+    "秋色"
+   ],
+   "themes": [
+    "weather",
+    "weekend",
+    "wisdom"
+   ],
+   "season": "autumn",
+   "tone": "light",
+   "ink": "#342923",
+   "focal": {
+    "x": 0.52,
+    "y": 0.7
+   },
+   "safe": [
+    {
+     "x": 0.15,
+     "y": 0.04,
+     "w": 0.7,
+     "h": 0.23,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-maple-01.webp",
+    "thumb": "thumb/taiwan-maple-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "0b9d1ba6ccebaf50b3432824c8674ca5ba0e6ba3a276b7e2eacc614063ca014c",
+    "delivery_sha256": "f9acbabd0445b22fa94973bebbfc9d56a860af0e69fc30b91eaf00e35b8a69fe",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "lucky-ruyi-01",
+   "category": "lucky",
+   "title": "金漆如意",
+   "tags": [
+    "如意",
+    "金漆",
+    "祥雲",
+    "酒紅"
+   ],
+   "themes": [
+    "wish",
+    "wealth",
+    "newyear"
+   ],
+   "season": "all",
+   "tone": "dark",
+   "ink": "#FFF3D6",
+   "focal": {
+    "x": 0.49,
+    "y": 0.71
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.06,
+     "w": 0.8,
+     "h": 0.27,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/lucky-ruyi-01.webp",
+    "thumb": "thumb/lucky-ruyi-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "6884e4a1ef743429b93fbfa23a4dca81f2f8cf37af185fd1be2372ef4774315c",
+    "delivery_sha256": "39c520f148bfaeab85613719a1dbeb4bc0723e4243de3ecba8dd24cf7e742773",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 97
+   }
+  },
+  {
+   "id": "lucky-koi-01",
+   "category": "lucky",
+   "title": "錦鯉有餘",
+   "tags": [
+    "錦鯉",
+    "工筆",
+    "水紋",
+    "紅白"
+   ],
+   "themes": [
+    "wish",
+    "wealth",
+    "newyear"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#38312C",
+   "focal": {
+    "x": 0.5,
+    "y": 0.62
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.24,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/lucky-koi-01.webp",
+    "thumb": "thumb/lucky-koi-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "996a6f3ea727fed9c5b39b1961ee7f866c9f612e83392ef072be89f31a2af806",
+    "delivery_sha256": "0bb8d26c470482247550d03b9117b4fd3634b9d3d8bc8e2bbe9d60a19686d795",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 93
+   }
+  },
+  {
+   "id": "flower-peony-01",
+   "category": "flower",
+   "title": "富貴牡丹",
+   "tags": [
+    "牡丹",
+    "粉紅",
+    "花卉",
+    "油畫"
+   ],
+   "themes": [
+    "wish",
+    "happy",
+    "mother"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#4C303D",
+   "focal": {
+    "x": 0.49,
+    "y": 0.65
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.24,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-peony-01.webp",
+    "thumb": "thumb/flower-peony-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "723d021e825c23135b4de9f278fce1a8a2b27c096c06555e4a1ca520592873b7",
+    "delivery_sha256": "7fbea5b418f2c876de328e6cae6f02e4241d3c150df5358ef85ffffd03356890",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "cute-cat-01",
+   "category": "cute",
+   "title": "橘貓伸懶腰",
+   "tags": [
+    "橘貓",
+    "伸懶腰",
+    "繪本",
+    "虎斑"
+   ],
+   "themes": [
+    "funny",
+    "weekend",
+    "morning"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#593722",
+   "focal": {
+    "x": 0.47,
+    "y": 0.57
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.26,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/cute-cat-01.webp",
+    "thumb": "thumb/cute-cat-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "2c466e18fe23a76dfbb660bcbc043ef6c32d23af0e4b6b3a6a8d0cb2098c1532",
+    "delivery_sha256": "1304d3a0a04730fe5710f3a56fcd6ae6b6f68794738aecac53c793faf8f44ee5",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 96
+   }
+  },
+  {
+   "id": "cute-dog-01",
+   "category": "cute",
+   "title": "小狗曬太陽",
+   "tags": [
+    "小狗",
+    "陽光",
+    "草地",
+    "水彩"
+   ],
+   "themes": [
+    "funny",
+    "happy",
+    "care"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#203E50",
+   "focal": {
+    "x": 0.5,
+    "y": 0.65
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/cute-dog-01.webp",
+    "thumb": "thumb/cute-dog-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "85e28be4c948f3ca24a8443ad83b65796558f5db4ec5e529065eddeeb87a2305",
+    "delivery_sha256": "79f862a1254a5f2c6cd41a263ecb91e6fa8c006e5da6266fd72ce7725e8649a7",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "cute-sparrow-01",
+   "category": "cute",
+   "title": "枝頭麻雀",
+   "tags": [
+    "麻雀",
+    "枝頭",
+    "色鉛筆",
+    "白花"
+   ],
+   "themes": [
+    "funny",
+    "care",
+    "morning"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#44382D",
+   "focal": {
+    "x": 0.49,
+    "y": 0.35
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.69,
+     "w": 0.78,
+     "h": 0.26,
+     "pos": "bottom"
+    }
+   ],
+   "files": {
+    "full": "full/cute-sparrow-01.webp",
+    "thumb": "thumb/cute-sparrow-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "42d419732db248dc1ed53ec7b72e7f61039c0cf4a26f2e7fe3e117e507acd5fb",
+    "delivery_sha256": "7427ebe952df452221b83725a3127b9c91a25258ee992d73e46d3d1fb031958b",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 96
+   }
+  },
+  {
+   "id": "festival-skylantern-01",
+   "category": "festival",
+   "title": "夜空天燈",
+   "tags": [
+    "天燈",
+    "元宵",
+    "夜色",
+    "暖橘"
+   ],
+   "themes": [
+    "lantern",
+    "wish",
+    "newyear"
+   ],
+   "season": "spring",
+   "tone": "dark",
+   "ink": "#FFF3D6",
+   "focal": {
+    "x": 0.5,
+    "y": 0.66
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.05,
+     "w": 0.8,
+     "h": 0.27,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-skylantern-01.webp",
+    "thumb": "thumb/festival-skylantern-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "7fe8580dead0126575bd3b6749585a974b56542fae2ff7301b18d30f68e744d1",
+    "delivery_sha256": "7c6a767c933cf131e3de963ef9b80dd326d5a7815a96629878b5ca104274bac6",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 97
+   }
+  },
+  {
+   "id": "festival-tangyuan-01",
+   "category": "festival",
+   "title": "甜湯圓",
+   "tags": [
+    "湯圓",
+    "桂花",
+    "甜湯",
+    "白瓷"
+   ],
+   "themes": [
+    "lantern",
+    "winter",
+    "happy"
+   ],
+   "season": "winter",
+   "tone": "light",
+   "ink": "#493125",
+   "focal": {
+    "x": 0.49,
+    "y": 0.65
+   },
+   "safe": [
+    {
+     "x": 0.12,
+     "y": 0.05,
+     "w": 0.76,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-tangyuan-01.webp",
+    "thumb": "thumb/festival-tangyuan-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "f8e75fb0587017c553d6d4a7a22143eecc9deccd705b905848dfa2fe69324f02",
+    "delivery_sha256": "bae557f83cbc35f028ff0a9e1ac9ee9fd37478c11629812727c97354a82f48b7",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "festival-qingming-01",
+   "category": "festival",
+   "title": "春雨新柳",
+   "tags": [
+    "垂柳",
+    "細雨",
+    "石橋",
+    "水彩"
+   ],
+   "themes": [
+    "qingming",
+    "health",
+    "wisdom"
+   ],
+   "season": "spring",
+   "tone": "light",
+   "ink": "#2F493C",
+   "focal": {
+    "x": 0.56,
+    "y": 0.7
+   },
+   "safe": [
+    {
+     "x": 0.17,
+     "y": 0.04,
+     "w": 0.66,
+     "h": 0.22,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-qingming-01.webp",
+    "thumb": "thumb/festival-qingming-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "99c458060b3455ba5248ac5b20836ded7e095fbc7201efdfb9874970d3b23bb5",
+    "delivery_sha256": "7cd395efece30a699f8bba2d3243943e91fe538898f2fc677bc830677868a013",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 94
+   }
+  },
+  {
+   "id": "festival-valentine-01",
+   "category": "festival",
+   "title": "鬱金香與熱可可",
+   "tags": [
+    "鬱金香",
+    "熱可可",
+    "愛心",
+    "粉紅"
+   ],
+   "themes": [
+    "valentine",
+    "happy"
+   ],
+   "season": "winter",
+   "tone": "light",
+   "ink": "#532F43",
+   "focal": {
+    "x": 0.5,
+    "y": 0.63
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-valentine-01.webp",
+    "thumb": "thumb/festival-valentine-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "324a727eac3966bf9919b6187f46b6474037e84256117626c6016e86995e9c77",
+    "delivery_sha256": "6f87fb2b61e6ab82ca06b52b6e613a80a96b2881342963eb1e31f614c59f1d33",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 96
+   }
+  },
+  {
+   "id": "festival-father-01",
+   "category": "festival",
+   "title": "襯衫與領帶",
+   "tags": [
+    "襯衫",
+    "領帶",
+    "手錶",
+    "俯拍"
+   ],
+   "themes": [
+    "father",
+    "thanks"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#382C20",
+   "focal": {
+    "x": 0.5,
+    "y": 0.64
+   },
+   "safe": [
+    {
+     "x": 0.12,
+     "y": 0.05,
+     "w": 0.76,
+     "h": 0.24,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-father-01.webp",
+    "thumb": "thumb/festival-father-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "b0195e4b691848f658cfc3f746087645dc8024c645e92af0e04ead51e5fa3ec2",
+    "delivery_sha256": "a88746ef750faed79eff5b3e14cc81499a7502c581d65aeacc053fddd3b35357",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 96
+   }
+  },
+  {
+   "id": "festival-birthday-01",
+   "category": "festival",
+   "title": "生日蛋糕",
+   "tags": [
+    "生日蛋糕",
+    "草莓",
+    "蠟燭",
+    "禮物"
+   ],
+   "themes": [
+    "birthday",
+    "happy"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#563242",
+   "focal": {
+    "x": 0.5,
+    "y": 0.67
+   },
+   "safe": [
+    {
+     "x": 0.12,
+     "y": 0.04,
+     "w": 0.76,
+     "h": 0.23,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-birthday-01.webp",
+    "thumb": "thumb/festival-birthday-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "70dadf39e49a93c6519319b3d1a54d8dc38303d074ad78350a65517fefa1571f",
+    "delivery_sha256": "31a722ad0774caaa8b00a0ed6a122e879b1a06f2c6fea2dd1e99363d8f71d54d",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "flower-hydrangea-01",
+   "category": "flower",
+   "title": "雨中繡球花",
+   "tags": [
+    "繡球花",
+    "雨珠",
+    "微距",
+    "藍紫"
+   ],
+   "themes": [
+    "weather",
+    "care",
+    "health"
+   ],
+   "season": "summer",
+   "tone": "light",
+   "ink": "#2A3D32",
+   "focal": {
+    "x": 0.5,
+    "y": 0.64
+   },
+   "safe": [
+    {
+     "x": 0.12,
+     "y": 0.04,
+     "w": 0.76,
+     "h": 0.23,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-hydrangea-01.webp",
+    "thumb": "thumb/flower-hydrangea-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "fc6e270c9bfa6d5c140ccda573c0646cfff8216bcc70c7d1b5fb1577405ab91c",
+    "delivery_sha256": "a739541ede03c261cca4bfdfe6e587088d8574d7123cf8c9a97d42fed4cae514",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "life-umbrella-01",
+   "category": "life",
+   "title": "雨天紙傘",
+   "tags": [
+    "油紙傘",
+    "雨天",
+    "石板巷",
+    "紅傘"
+   ],
+   "themes": [
+    "weather",
+    "care"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#263745",
+   "focal": {
+    "x": 0.5,
+    "y": 0.66
+   },
+   "safe": [
+    {
+     "x": 0.13,
+     "y": 0.04,
+     "w": 0.74,
+     "h": 0.22,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/life-umbrella-01.webp",
+    "thumb": "thumb/life-umbrella-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "3aa1e6af3e1f9b65abb82d5a9149b291b28f12b2707b791865ae006b40ca0eaf",
+    "delivery_sha256": "0763df8e61b572c0711909f04b3e494be05e15786465e8928c034af640cffa31",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  },
+  {
+   "id": "flower-orchid-01",
+   "category": "flower",
+   "title": "白色蝴蝶蘭",
+   "tags": [
+    "蝴蝶蘭",
+    "白花",
+    "淡紫",
+    "柔光"
+   ],
+   "themes": [
+    "health",
+    "thanks",
+    "morning"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#3E2E4F",
+   "focal": {
+    "x": 0.52,
+    "y": 0.64
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-orchid-01.webp",
+    "thumb": "thumb/flower-orchid-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "provenance": {
+    "pack": "RRHT-ASSETS-VOL02",
+    "original_sha256": "29df5a3aeb1452a21cecf5435db737d462442a207d1bfe2d423af7e4a96b9114",
+    "delivery_sha256": "4a49e812c415df700e3e2683fbf5223bbf3ebc946a18570c8b52c02a052a0575",
+    "native": [
+     1254,
+     1254
+    ],
+    "upscaled": true,
+    "qc": 95
+   }
+  }
+ ]
+}

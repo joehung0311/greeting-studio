@@ -1,0 +1,1705 @@
+{
+ "project": "RRHT-ASSETS-VOL02",
+ "schema_version": "1.1",
+ "date": "2026-11-30",
+ "spec": "日日好圖底圖生產規格 V1.1",
+ "planned": 20,
+ "approved": 20,
+ "assets": [
+  {
+   "id": "taiwan-starry-01",
+   "category": "taiwan",
+   "title": "高山星空",
+   "tags": [
+    "星空",
+    "銀河",
+    "高山",
+    "冷杉"
+   ],
+   "themes": [
+    "night",
+    "wisdom"
+   ],
+   "season": "all",
+   "tone": "dark",
+   "ink": "#FFF3D6",
+   "focal": {
+    "x": 0.51,
+    "y": 0.66
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.05,
+     "w": 0.8,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-starry-01.webp",
+    "thumb": "thumb/taiwan-starry-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "夜景攝影",
+    "qc": {
+     "score": 96,
+     "notes": "星空疏密清楚，暗藍頂部留字。直裁保留銀河與中央山稜。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/taiwan/taiwan-starry-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4131585,
+     "sha256": "85f0f6788f1d55e6a82ec9c1fb3b354f79dae6a9081f0f3d6577d5e714699d0c"
+    },
+    "original": {
+     "path": "originals/taiwan-starry-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2132964,
+     "sha256": "9094a5118d66cf8ac56cfb2fed8a0237613c7866e65bb6fbf92a6b73b7cb8d59"
+    }
+   }
+  },
+  {
+   "id": "ink-moonboat-01",
+   "category": "ink",
+   "title": "月夜孤舟",
+   "tags": [
+    "月夜",
+    "孤舟",
+    "宣紙",
+    "水墨"
+   ],
+   "themes": [
+    "night",
+    "wisdom",
+    "health"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#40332C",
+   "focal": {
+    "x": 0.53,
+    "y": 0.65
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.05,
+     "w": 0.8,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/ink-moonboat-01.webp",
+    "thumb": "thumb/ink-moonboat-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "水墨淡彩",
+    "qc": {
+     "score": 96,
+     "notes": "滿月與孤舟都進入直裁，淡墨山影退至背景。紙面無題款，孤舟燈具素面。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/ink/ink-moonboat-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5146852,
+     "sha256": "e7aa4d7b7c60442c8d1aadc97d60497a87e544d90276e0c40537813eca525768"
+    },
+    "original": {
+     "path": "originals/ink-moonboat-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2641168,
+     "sha256": "a47ee1dd18ad8f97c7d8f88eac674c7e769010ac52a9575ae45aa8950c0fbf6d"
+    }
+   }
+  },
+  {
+   "id": "life-picnic-01",
+   "category": "life",
+   "title": "草地野餐",
+   "tags": [
+    "野餐",
+    "草地",
+    "藤籃",
+    "三明治"
+   ],
+   "themes": [
+    "weekend",
+    "happy",
+    "niceday"
+   ],
+   "season": "summer",
+   "tone": "light",
+   "ink": "#17334B",
+   "focal": {
+    "x": 0.5,
+    "y": 0.68
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/life-picnic-01.webp",
+    "thumb": "thumb/life-picnic-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "明亮生活攝影",
+    "qc": {
+     "score": 93,
+     "notes": "藤籃、格紋與三明治辨識清楚。直裁略去外側水果及部分小花，野餐重點都可辨識。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/life/life-picnic-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4344632,
+     "sha256": "0cf3ca056d8aea9ca751b7f35639d042cdacd10eedf189063caab092ed3abe6a"
+    },
+    "original": {
+     "path": "originals/life-picnic-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2297614,
+     "sha256": "388a4faa22f1ff5618c8819f6cd130d5f5703b1cbb8825ab85275ad2afc855e1"
+    }
+   }
+  },
+  {
+   "id": "taiwan-bikepath-01",
+   "category": "taiwan",
+   "title": "海岸單車道",
+   "tags": [
+    "東海岸",
+    "單車",
+    "自行車道",
+    "海洋"
+   ],
+   "themes": [
+    "weekend",
+    "cheer",
+    "health"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#18394B",
+   "focal": {
+    "x": 0.5,
+    "y": 0.7
+   },
+   "safe": [
+    {
+     "x": 0.12,
+     "y": 0.04,
+     "w": 0.76,
+     "h": 0.23,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-bikepath-01.webp",
+    "thumb": "thumb/taiwan-bikepath-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "廣角風景攝影",
+    "qc": {
+     "score": 94,
+     "notes": "淺色單車、海岸、車道清楚。車架、輪胎及路邊無字樣或品牌。9:16 保留車身，外緣輪胎微裁。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/taiwan/taiwan-bikepath-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5292587,
+     "sha256": "dee4296295c299975ddef540af6b79ee41ba760007c3d95154d53d8c0ba3173d"
+    },
+    "original": {
+     "path": "originals/taiwan-bikepath-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2789096,
+     "sha256": "6c2658355effa85430337c17507f1f79810405a1d485910746bfcd2e554a52aa"
+    }
+   }
+  },
+  {
+   "id": "taiwan-maple-01",
+   "category": "taiwan",
+   "title": "秋日楓紅",
+   "tags": [
+    "楓葉",
+    "山谷",
+    "小溪",
+    "秋色"
+   ],
+   "themes": [
+    "weather",
+    "weekend",
+    "wisdom"
+   ],
+   "season": "autumn",
+   "tone": "light",
+   "ink": "#342923",
+   "focal": {
+    "x": 0.52,
+    "y": 0.7
+   },
+   "safe": [
+    {
+     "x": 0.15,
+     "y": 0.04,
+     "w": 0.7,
+     "h": 0.23,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/taiwan-maple-01.webp",
+    "thumb": "thumb/taiwan-maple-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "秋景攝影",
+    "qc": {
+     "score": 95,
+     "notes": "楓紅夾出溪谷視線，側光與上方霧白形成層次。直裁仍保留溪水及楓葉。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/taiwan/taiwan-maple-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5074909,
+     "sha256": "f9acbabd0445b22fa94973bebbfc9d56a860af0e69fc30b91eaf00e35b8a69fe"
+    },
+    "original": {
+     "path": "originals/taiwan-maple-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2653870,
+     "sha256": "0b9d1ba6ccebaf50b3432824c8674ca5ba0e6ba3a276b7e2eacc614063ca014c"
+    }
+   }
+  },
+  {
+   "id": "lucky-ruyi-01",
+   "category": "lucky",
+   "title": "金漆如意",
+   "tags": [
+    "如意",
+    "金漆",
+    "祥雲",
+    "酒紅"
+   ],
+   "themes": [
+    "wish",
+    "wealth",
+    "newyear"
+   ],
+   "season": "all",
+   "tone": "dark",
+   "ink": "#FFF3D6",
+   "focal": {
+    "x": 0.49,
+    "y": 0.71
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.06,
+     "w": 0.8,
+     "h": 0.27,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/lucky-ruyi-01.webp",
+    "thumb": "thumb/lucky-ruyi-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "漆器金箔靜物",
+    "qc": {
+     "score": 97,
+     "notes": "放大見雲頭、柄身與雲飾有立體雲紋和光澤，未見刻字、數字或品牌。重做後直裁保留如意兩端。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/lucky/lucky-ruyi-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3318694,
+     "sha256": "39c520f148bfaeab85613719a1dbeb4bc0723e4243de3ecba8dd24cf7e742773"
+    },
+    "original": {
+     "path": "originals/lucky-ruyi-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1854312,
+     "sha256": "6884e4a1ef743429b93fbfa23a4dca81f2f8cf37af185fd1be2372ef4774315c"
+    }
+   }
+  },
+  {
+   "id": "lucky-koi-01",
+   "category": "lucky",
+   "title": "錦鯉有餘",
+   "tags": [
+    "錦鯉",
+    "工筆",
+    "水紋",
+    "紅白"
+   ],
+   "themes": [
+    "wish",
+    "wealth",
+    "newyear"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#38312C",
+   "focal": {
+    "x": 0.5,
+    "y": 0.62
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.24,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/lucky-koi-01.webp",
+    "thumb": "thumb/lucky-koi-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "工筆彩繪",
+    "qc": {
+     "score": 93,
+     "notes": "米絹紙、工筆描鱗和兩尾紅白錦鯉清楚。荷葉為配景，9:16 保留兩個魚頭及部分魚身。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/lucky/lucky-koi-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5303037,
+     "sha256": "0bb8d26c470482247550d03b9117b4fd3634b9d3d8bc8e2bbe9d60a19686d795"
+    },
+    "original": {
+     "path": "originals/lucky-koi-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2671817,
+     "sha256": "996a6f3ea727fed9c5b39b1961ee7f866c9f612e83392ef072be89f31a2af806"
+    }
+   }
+  },
+  {
+   "id": "flower-peony-01",
+   "category": "flower",
+   "title": "富貴牡丹",
+   "tags": [
+    "牡丹",
+    "粉紅",
+    "花卉",
+    "油畫"
+   ],
+   "themes": [
+    "wish",
+    "happy",
+    "mother"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#4C303D",
+   "focal": {
+    "x": 0.49,
+    "y": 0.65
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.24,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-peony-01.webp",
+    "thumb": "thumb/flower-peony-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "油畫質感花卉",
+    "qc": {
+     "score": 95,
+     "notes": "主牡丹置中，花瓣和亮部有油彩筆觸，兩側陪襯花在直裁可略去。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/flower/flower-peony-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5428840,
+     "sha256": "7fbea5b418f2c876de328e6cae6f02e4241d3c150df5358ef85ffffd03356890"
+    },
+    "original": {
+     "path": "originals/flower-peony-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2676753,
+     "sha256": "723d021e825c23135b4de9f278fce1a8a2b27c096c06555e4a1ca520592873b7"
+    }
+   }
+  },
+  {
+   "id": "cute-cat-01",
+   "category": "cute",
+   "title": "橘貓伸懶腰",
+   "tags": [
+    "橘貓",
+    "伸懶腰",
+    "繪本",
+    "虎斑"
+   ],
+   "themes": [
+    "funny",
+    "weekend",
+    "morning"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#593722",
+   "focal": {
+    "x": 0.47,
+    "y": 0.57
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.26,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/cute-cat-01.webp",
+    "thumb": "thumb/cute-cat-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "原創繪本插畫",
+    "qc": {
+     "score": 96,
+     "notes": "橘虎斑貓閉眼、挺臀和伸足姿勢清楚。重做讓全身與短彎尾進入直裁，角色沒有知名造型標記。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/cute/cute-cat-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4310352,
+     "sha256": "1304d3a0a04730fe5710f3a56fcd6ae6b6f68794738aecac53c793faf8f44ee5"
+    },
+    "original": {
+     "path": "originals/cute-cat-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2199782,
+     "sha256": "2c466e18fe23a76dfbb660bcbc043ef6c32d23af0e4b6b3a6a8d0cb2098c1532"
+    }
+   }
+  },
+  {
+   "id": "cute-dog-01",
+   "category": "cute",
+   "title": "小狗曬太陽",
+   "tags": [
+    "小狗",
+    "陽光",
+    "草地",
+    "水彩"
+   ],
+   "themes": [
+    "funny",
+    "happy",
+    "care"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#203E50",
+   "focal": {
+    "x": 0.5,
+    "y": 0.65
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/cute-dog-01.webp",
+    "thumb": "thumb/cute-dog-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "原創水彩插畫",
+    "qc": {
+     "score": 95,
+     "notes": "草地中小狗曬太陽，水彩暈染清楚。重做使垂耳、足與尾部進入直裁。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/cute/cute-dog-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4915317,
+     "sha256": "79f862a1254a5f2c6cd41a263ecb91e6fa8c006e5da6266fd72ce7725e8649a7"
+    },
+    "original": {
+     "path": "originals/cute-dog-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2484522,
+     "sha256": "85e28be4c948f3ca24a8443ad83b65796558f5db4ec5e529065eddeeb87a2305"
+    }
+   }
+  },
+  {
+   "id": "cute-sparrow-01",
+   "category": "cute",
+   "title": "枝頭麻雀",
+   "tags": [
+    "麻雀",
+    "枝頭",
+    "色鉛筆",
+    "白花"
+   ],
+   "themes": [
+    "funny",
+    "care",
+    "morning"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#44382D",
+   "focal": {
+    "x": 0.49,
+    "y": 0.35
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.69,
+     "w": 0.78,
+     "h": 0.26,
+     "pos": "bottom"
+    }
+   ],
+   "files": {
+    "full": "full/cute-sparrow-01.webp",
+    "thumb": "thumb/cute-sparrow-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "原創色鉛筆插畫",
+    "qc": {
+     "score": 96,
+     "notes": "三隻麻雀有不同表情，色鉛筆排線可辨。重做後三鳥近中軸，下方米白區乾淨。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/cute/cute-sparrow-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4734513,
+     "sha256": "7427ebe952df452221b83725a3127b9c91a25258ee992d73e46d3d1fb031958b"
+    },
+    "original": {
+     "path": "originals/cute-sparrow-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2353596,
+     "sha256": "42d419732db248dc1ed53ec7b72e7f61039c0cf4a26f2e7fe3e117e507acd5fb"
+    }
+   }
+  },
+  {
+   "id": "festival-skylantern-01",
+   "category": "festival",
+   "title": "夜空天燈",
+   "tags": [
+    "天燈",
+    "元宵",
+    "夜色",
+    "暖橘"
+   ],
+   "themes": [
+    "lantern",
+    "wish",
+    "newyear"
+   ],
+   "season": "spring",
+   "tone": "dark",
+   "ink": "#FFF3D6",
+   "focal": {
+    "x": 0.5,
+    "y": 0.66
+   },
+   "safe": [
+    {
+     "x": 0.1,
+     "y": 0.05,
+     "w": 0.8,
+     "h": 0.27,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-skylantern-01.webp",
+    "thumb": "thumb/festival-skylantern-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "夜景攝影",
+    "qc": {
+     "score": 97,
+     "notes": "放大檢查大、中、小天燈，可見紙縫、透光纖維及火焰，未見寫字、數字或品牌。直裁保留主天燈。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/festival/festival-skylantern-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 2612444,
+     "sha256": "7c6a767c933cf131e3de963ef9b80dd326d5a7815a96629878b5ca104274bac6"
+    },
+    "original": {
+     "path": "originals/festival-skylantern-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1598796,
+     "sha256": "7fe8580dead0126575bd3b6749585a974b56542fae2ff7301b18d30f68e744d1"
+    }
+   }
+  },
+  {
+   "id": "festival-tangyuan-01",
+   "category": "festival",
+   "title": "甜湯圓",
+   "tags": [
+    "湯圓",
+    "桂花",
+    "甜湯",
+    "白瓷"
+   ],
+   "themes": [
+    "lantern",
+    "winter",
+    "happy"
+   ],
+   "season": "winter",
+   "tone": "light",
+   "ink": "#493125",
+   "focal": {
+    "x": 0.49,
+    "y": 0.65
+   },
+   "safe": [
+    {
+     "x": 0.12,
+     "y": 0.05,
+     "w": 0.76,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-tangyuan-01.webp",
+    "thumb": "thumb/festival-tangyuan-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "溫暖食物攝影",
+    "qc": {
+     "score": 95,
+     "notes": "紅白湯圓、桂花及熱氣清楚，瓷器素面。直裁保留一碗湯圓的核心，右側湯匙可略去。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/festival/festival-tangyuan-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4073332,
+     "sha256": "bae557f83cbc35f028ff0a9e1ac9ee9fd37478c11629812727c97354a82f48b7"
+    },
+    "original": {
+     "path": "originals/festival-tangyuan-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2118079,
+     "sha256": "f8e75fb0587017c553d6d4a7a22143eecc9deccd705b905848dfa2fe69324f02"
+    }
+   }
+  },
+  {
+   "id": "festival-qingming-01",
+   "category": "festival",
+   "title": "春雨新柳",
+   "tags": [
+    "垂柳",
+    "細雨",
+    "石橋",
+    "水彩"
+   ],
+   "themes": [
+    "qingming",
+    "health",
+    "wisdom"
+   ],
+   "season": "spring",
+   "tone": "light",
+   "ink": "#2F493C",
+   "focal": {
+    "x": 0.56,
+    "y": 0.7
+   },
+   "safe": [
+    {
+     "x": 0.17,
+     "y": 0.04,
+     "w": 0.66,
+     "h": 0.22,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-qingming-01.webp",
+    "thumb": "thumb/festival-qingming-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "透明水彩",
+    "qc": {
+     "score": 94,
+     "notes": "細雨、垂柳、淡石橋和反光水面符合透明水彩。中央淡灰綠區留字，兩側柳葉避開主要安全區。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/festival/festival-qingming-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5732997,
+     "sha256": "7cd395efece30a699f8bba2d3243943e91fe538898f2fc677bc830677868a013"
+    },
+    "original": {
+     "path": "originals/festival-qingming-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2883074,
+     "sha256": "99c458060b3455ba5248ac5b20836ded7e095fbc7201efdfb9874970d3b23bb5"
+    }
+   }
+  },
+  {
+   "id": "festival-valentine-01",
+   "category": "festival",
+   "title": "鬱金香與熱可可",
+   "tags": [
+    "鬱金香",
+    "熱可可",
+    "愛心",
+    "粉紅"
+   ],
+   "themes": [
+    "valentine",
+    "happy"
+   ],
+   "season": "winter",
+   "tone": "light",
+   "ink": "#532F43",
+   "focal": {
+    "x": 0.5,
+    "y": 0.63
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-valentine-01.webp",
+    "thumb": "thumb/festival-valentine-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "柔光靜物攝影",
+    "qc": {
+     "score": 96,
+     "notes": "鬱金香與雙杯愛心可可可辨，杯具無標誌。重做後花束與雙杯更靠中，保留直裁辨識度。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/festival/festival-valentine-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3338574,
+     "sha256": "6f87fb2b61e6ab82ca06b52b6e613a80a96b2881342963eb1e31f614c59f1d33"
+    },
+    "original": {
+     "path": "originals/festival-valentine-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1860733,
+     "sha256": "324a727eac3966bf9919b6187f46b6474037e84256117626c6016e86995e9c77"
+    }
+   }
+  },
+  {
+   "id": "festival-father-01",
+   "category": "festival",
+   "title": "襯衫與領帶",
+   "tags": [
+    "襯衫",
+    "領帶",
+    "手錶",
+    "俯拍"
+   ],
+   "themes": [
+    "father",
+    "thanks"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#382C20",
+   "focal": {
+    "x": 0.5,
+    "y": 0.64
+   },
+   "safe": [
+    {
+     "x": 0.12,
+     "y": 0.05,
+     "w": 0.76,
+     "h": 0.24,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-father-01.webp",
+    "thumb": "thumb/festival-father-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "俯拍平鋪攝影",
+    "qc": {
+     "score": 96,
+     "notes": "放大確認錶盤只有指針，錶殼、眼鏡及襯衫內領未見數字、刻度、字母或品牌。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/festival/festival-father-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 5047011,
+     "sha256": "a88746ef750faed79eff5b3e14cc81499a7502c581d65aeacc053fddd3b35357"
+    },
+    "original": {
+     "path": "originals/festival-father-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2517657,
+     "sha256": "b0195e4b691848f658cfc3f746087645dc8024c645e92af0e04ead51e5fa3ec2"
+    }
+   }
+  },
+  {
+   "id": "festival-birthday-01",
+   "category": "festival",
+   "title": "生日蛋糕",
+   "tags": [
+    "生日蛋糕",
+    "草莓",
+    "蠟燭",
+    "禮物"
+   ],
+   "themes": [
+    "birthday",
+    "happy"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#563242",
+   "focal": {
+    "x": 0.5,
+    "y": 0.67
+   },
+   "safe": [
+    {
+     "x": 0.12,
+     "y": 0.04,
+     "w": 0.76,
+     "h": 0.23,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/festival-birthday-01.webp",
+    "thumb": "thumb/festival-birthday-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "明亮甜點攝影",
+    "qc": {
+     "score": 95,
+     "notes": "放大確認細長蠟燭、奶油頂面和禮盒表面，未見數字蠟燭、插牌、文字或品牌。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/festival/festival-birthday-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 3611538,
+     "sha256": "31a722ad0774caaa8b00a0ed6a122e879b1a06f2c6fea2dd1e99363d8f71d54d"
+    },
+    "original": {
+     "path": "originals/festival-birthday-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1980536,
+     "sha256": "70dadf39e49a93c6519319b3d1a54d8dc38303d074ad78350a65517fefa1571f"
+    }
+   }
+  },
+  {
+   "id": "flower-hydrangea-01",
+   "category": "flower",
+   "title": "雨中繡球花",
+   "tags": [
+    "繡球花",
+    "雨珠",
+    "微距",
+    "藍紫"
+   ],
+   "themes": [
+    "weather",
+    "care",
+    "health"
+   ],
+   "season": "summer",
+   "tone": "light",
+   "ink": "#2A3D32",
+   "focal": {
+    "x": 0.5,
+    "y": 0.64
+   },
+   "safe": [
+    {
+     "x": 0.12,
+     "y": 0.04,
+     "w": 0.76,
+     "h": 0.23,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-hydrangea-01.webp",
+    "thumb": "thumb/flower-hydrangea-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "微距攝影",
+    "qc": {
+     "score": 95,
+     "notes": "藍紫繡球和雨珠可辨，直裁保留花團及水滴細節。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/flower/flower-hydrangea-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4052073,
+     "sha256": "a739541ede03c261cca4bfdfe6e587088d8574d7123cf8c9a97d42fed4cae514"
+    },
+    "original": {
+     "path": "originals/flower-hydrangea-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2108018,
+     "sha256": "fc6e270c9bfa6d5c140ccda573c0646cfff8216bcc70c7d1b5fb1577405ab91c"
+    }
+   }
+  },
+  {
+   "id": "life-umbrella-01",
+   "category": "life",
+   "title": "雨天紙傘",
+   "tags": [
+    "油紙傘",
+    "雨天",
+    "石板巷",
+    "紅傘"
+   ],
+   "themes": [
+    "weather",
+    "care"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#263745",
+   "focal": {
+    "x": 0.5,
+    "y": 0.66
+   },
+   "safe": [
+    {
+     "x": 0.13,
+     "y": 0.04,
+     "w": 0.74,
+     "h": 0.22,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/life-umbrella-01.webp",
+    "thumb": "thumb/life-umbrella-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "電影感攝影",
+    "qc": {
+     "score": 95,
+     "notes": "放大確認紅色傘面僅有放射纖維，巷子未見招牌及門牌，傘面未見文字、數字、印章或品牌。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/life/life-umbrella-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 4675881,
+     "sha256": "0763df8e61b572c0711909f04b3e494be05e15786465e8928c034af640cffa31"
+    },
+    "original": {
+     "path": "originals/life-umbrella-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 2450854,
+     "sha256": "3aa1e6af3e1f9b65abb82d5a9149b291b28f12b2707b791865ae006b40ca0eaf"
+    }
+   }
+  },
+  {
+   "id": "flower-orchid-01",
+   "category": "flower",
+   "title": "白色蝴蝶蘭",
+   "tags": [
+    "蝴蝶蘭",
+    "白花",
+    "淡紫",
+    "柔光"
+   ],
+   "themes": [
+    "health",
+    "thanks",
+    "morning"
+   ],
+   "season": "all",
+   "tone": "light",
+   "ink": "#3E2E4F",
+   "focal": {
+    "x": 0.52,
+    "y": 0.64
+   },
+   "safe": [
+    {
+     "x": 0.11,
+     "y": 0.05,
+     "w": 0.78,
+     "h": 0.25,
+     "pos": "top"
+    }
+   ],
+   "files": {
+    "full": "full/flower-orchid-01.webp",
+    "thumb": "thumb/flower-orchid-01.webp",
+    "tall": null
+   },
+   "source": {
+    "type": "ai-generated",
+    "tool": "OpenAI ChatGPT Work / ImageGen",
+    "creator": "Nea",
+    "created": "2026-11-30",
+    "batch": "RRHT-ASSETS-VOL02"
+   },
+   "license": {
+    "status": "ai_generated_authorized",
+    "confirmed_by": "Nea",
+    "confirmed": "2026-11-30",
+    "scope": [
+     "app-bundled",
+     "offline",
+     "crop-convert-composite",
+     "user-export-share",
+     "public-release",
+     "commercial"
+    ],
+    "exclusive": false,
+    "note": "作者規劃需求並以 OpenAI ChatGPT Work 自行生成，同意用於日日好圖 App（內建、修改、散布及商業使用）；AI 生成素材，不宣稱具有排他性著作權。"
+   },
+   "review": "approved",
+   "production": {
+    "style": "高調棚拍",
+    "qc": {
+     "score": 95,
+     "notes": "高調白底與淡紫花心保留輪廓反差，直裁仍保留蝴蝶蘭識別點。"
+    },
+    "upscaled": true,
+    "resize_method": "Lanczos",
+    "delivery": {
+     "path": "images/flower/flower-orchid-01.png",
+     "format": "PNG",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 2804570,
+     "sha256": "4a49e812c415df700e3e2683fbf5223bbf3ebc946a18570c8b52c02a052a0575"
+    },
+    "original": {
+     "path": "originals/flower-orchid-01.png",
+     "format": "PNG",
+     "width": 1254,
+     "height": 1254,
+     "bytes": 1691182,
+     "sha256": "29df5a3aeb1452a21cecf5435db737d462442a207d1bfe2d423af7e4a96b9114"
+    }
+   }
+  }
+ ]
+}

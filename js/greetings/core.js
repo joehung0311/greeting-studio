@@ -167,10 +167,18 @@ window.BH = window.BH || {};
     if (!astral.length || typeof document === 'undefined') return [];
     const c = document.createElement('canvas'); c.width = c.height = 40;
     const ctx = c.getContext('2d');
-    const draw = ch => { ctx.clearRect(0, 0, 40, 40); ctx.font = '32px "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif'; ctx.fillText(ch, 2, 32); return c.toDataURL(); };
+    const draw = ch => { ctx.clearRect(0, 0, 40, 40); ctx.font = '900 32px "RR Noto Sans TC", "RR Chiron GoRound TC", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif'; ctx.fillText(ch, 2, 32); return c.toDataURL(); };
     const tofu = draw(String.fromCodePoint(0x10FFFD));
     return astral.filter(ch => { if (!(ch in glyphCache)) glyphCache[ch] = draw(ch) === tofu; return glyphCache[ch]; });
   };
+  G.resetGlyphCache = () => { Object.keys(glyphCache).forEach(k => delete glyphCache[k]); };
+  /* V1.2.3：App 內建字型（含「𠢕」等擴充字），開啟時先載入，避免誤判成缺字 */
+  G.fontsReady = (typeof document !== 'undefined' && document.fonts && document.fonts.load)
+    ? Promise.race([
+      Promise.all(['900 32px "RR Noto Sans TC"', '900 32px "RR Chiron GoRound TC"'].map(f => document.fonts.load(f, '𠢕早'))).catch(() => null),
+      new Promise(r => setTimeout(r, 3000))
+    ]).then(() => G.resetGlyphCache())
+    : Promise.resolve();
   /* 教育部辭典列出的異用字（只收已查證的詞） */
   G.VARIANTS = [['𠢕早', '賢早']];
   G.toVariant = text => G.VARIANTS.reduce((t, [a, b]) => t.split(a).join(b), text);
